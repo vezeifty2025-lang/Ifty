@@ -34,7 +34,7 @@ npx remotion render src/index.ts Eng /tmp/b.mp4 --props=specs/X.json --frames=78
 ffmpeg -f concat -safe 0 -i list.txt -c copy /tmp/raw.mp4
 bash tools/finpro48.sh /tmp/raw.mp4 vo_c.wav <vo_len> <video_len> "pop:0.3 whoosh:3.2 ..." reels/<name>_HD.mp4
 ```
-(finpro48.sh reads SFX from `/home/claude/work/sr/public/sfx`; edit its `S=` line to `public/sfx` of this folder.) Each render command must stay under 10 minutes (chunks of ≤ 800 frames).
+(finpro48.sh reads SFX from studio/public/sfx automatically.) Each render command must stay under 10 minutes (chunks of ≤ 800 frames).
 
 ## 6. Publish
 Commit + push `reels/*.mp4` and `specs/*.json` to `main`. Video URL: `https://raw.githubusercontent.com/vezeifty2025-lang/Ifty/main/reels/<file>.mp4` (check it returns 200).
