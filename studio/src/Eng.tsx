@@ -7,7 +7,7 @@ import {loadFonts} from './kit';
 
 type Wd = [string, string?];
 export type El = {k: string; at: number; [x: string]: any};
-export type Spec = {dur: number; day?: string; series?: string; words: string; breaks: number[]; scenes: {t: number; els: El[]}[]; accent?: string; footer?: string};
+export type Spec = {theme?: string; dur: number; day?: string; series?: string; words: string; breaks: number[]; scenes: {t: number; els: El[]}[]; accent?: string; footer?: string};
 export const engMeta: CalculateMetadataFunction<Spec> = ({props}) => ({durationInFrames: Math.round((props.dur || 10) * 30) + 15});
 
 const INK = '#F2F2F2', DIM = '#8A8A8A', BG = '#0A0A0B';
@@ -15,48 +15,65 @@ const COL: Record<string, string> = {c: '#3DE0C4', y: '#FFD23F', r: '#FF4D4D', g
 const col = (c?: string) => (c ? COL[c] || c : undefined);
 const F = 'Inter, InterSB', M = 'JBMono, monospace';
 const s = (sec: number) => Math.round(sec * 30);
+type Th = {glass: boolean; surf: string; bord: string; notif: string; head: string; hw: number; hl: string; me: string; shadow: string};
+const MID: Th = {glass: false, surf: '#1E1E21', bord: '2px solid rgba(255,255,255,0.06)', notif: 'rgba(38,38,42,0.95)', head: F, hw: 800, hl: '#3DE0C4', me: '#2B7FFF', shadow: '0 20px 50px rgba(0,0,0,0.6)'};
+const GLASS: Th = {glass: true, surf: 'linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05))', bord: '2px solid rgba(255,255,255,0.22)', notif: 'linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06))', head: 'Archivo, Inter', hw: 400, hl: '#8FE3FF', me: 'linear-gradient(135deg,#6D5BFF,#B44CFF)', shadow: '0 30px 70px rgba(10,0,40,0.55), inset 0 2px 0 rgba(255,255,255,0.25)'};
+let TH: Th = MID;
 
 // ---------- stage ----------
-const Stage: React.FC = () => (<>
+const GlassStage: React.FC = () => { const f = useCurrentFrame(); const t = f / 30; const blob = (x: number, y: number, r: number, c: string) => <AbsoluteFill style={{background: `radial-gradient(circle ${r}px at ${x}px ${y}px, ${c}, transparent 70%)`}} />; return (<>
+  <AbsoluteFill style={{background: 'linear-gradient(160deg, #0B0630 0%, #1A0B4A 45%, #06142E 100%)'}} />
+  {blob(540 + 380 * Math.sin(t * 0.35), 500 + 200 * Math.cos(t * 0.27), 760, 'rgba(120,70,255,0.45)')}
+  {blob(540 + 420 * Math.cos(t * 0.3 + 1), 1400 + 220 * Math.sin(t * 0.33), 820, 'rgba(0,170,255,0.32)')}
+  {blob(200 + 700 * ((t * 0.08) % 1), 300, 420, 'rgba(255,120,200,0.22)')}
+  <AbsoluteFill style={{background: `linear-gradient(${115 + 10 * Math.sin(t * 0.4)}deg, transparent 35%, rgba(255,210,170,${0.10 + 0.06 * Math.sin(t * 0.9)}) 48%, transparent 60%)`}} />
+  {Array.from({length: 40}).map((_, i) => { const x = (i * 271) % 1080, y0 = (i * 397) % 1920; const y = (y0 - f * (0.4 + (i % 5) * 0.15) + 1920 * 5) % 1920; return <div key={i} style={{position: 'absolute', left: x, top: y, width: 3 + (i % 3) * 2, height: 3 + (i % 3) * 2, borderRadius: 6, background: '#fff', opacity: 0.15 + 0.5 * Math.abs(Math.sin(f / 20 + i))}} />; })}
+  <AbsoluteFill style={{background: 'radial-gradient(ellipse 110% 85% at 50% 50%, transparent 60%, rgba(2,0,15,0.85) 100%)'}} />
+</>); };
+const Stage: React.FC = () => TH.glass ? <GlassStage /> : (<>
   <AbsoluteFill style={{background: BG}} />
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 38% at 50% 46%, rgba(255,255,255,0.065), transparent 70%)'}} />
   <AbsoluteFill style={{backgroundImage: 'radial-gradient(rgba(255,255,255,0.035) 1px, transparent 1px)', backgroundSize: '6px 6px'}} />
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(0,0,0,0.9) 100%)'}} />
 </>);
 const Tags: React.FC<{day: string; series: string; total: number; accent: string}> = ({day, series, total, accent}) => { const f = useCurrentFrame(); return (<>
-  <div style={{position: 'absolute', left: 64, top: 70, fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 3, color: '#fff', background: accent, padding: '8px 18px', borderRadius: 8, opacity: k(f, 0, 10)}}>{day}</div>
+  <div style={{position: 'absolute', left: 64, top: 70, fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 3, color: '#fff', background: TH.glass ? 'linear-gradient(135deg,#6D5BFF,#00B7FF)' : accent, padding: '8px 18px', borderRadius: TH.glass ? 30 : 8, boxShadow: TH.glass ? '0 0 30px rgba(109,91,255,0.6)' : 'none', opacity: k(f, 0, 10)}}>{day}</div>
   <div style={{position: 'absolute', right: 64, top: 78, fontFamily: F, fontWeight: 800, fontSize: 26, letterSpacing: 5, color: DIM, opacity: k(f, 4, 14)}}>{series}</div>
-  <div style={{position: 'absolute', left: 64, right: 64, top: 136, height: 3, background: 'rgba(255,255,255,0.08)'}}><div style={{width: `${(f / total) * 100}%`, height: '100%', background: accent}} /></div>
+  <div style={{position: 'absolute', left: 64, right: 64, top: 136, height: 3, background: 'rgba(255,255,255,0.08)'}}><div style={{width: `${(f / total) * 100}%`, height: '100%', background: TH.glass ? 'linear-gradient(90deg,#6D5BFF,#00D1FF)' : accent}} /></div>
 </>); };
 const Caps: React.FC<{W: [number, string][]; G: [number, number][]}> = ({W, G}) => {
   const f = useCurrentFrame(); const t = f / 30; let i = 0; W.forEach(([a], j) => { if (t >= a - 0.1) i = j; });
   const g = G.find(([a, b]) => i >= a && i < b) || G[0]; const gk = sp(f, Math.round((W[g[0]][0] - 0.1) * 30));
   return (<div style={{position: 'absolute', left: 60, right: 60, top: 1600, textAlign: 'center', opacity: Math.min(1, gk * 1.5), transform: `translateY(${(1 - Math.min(1, gk)) * 14}px)`, zIndex: 30}}>
-    {W.slice(g[0], g[1]).map(([, w], j) => { const cur = g[0] + j === i; return <span key={j} style={{display: 'inline-block', margin: '0 9px', fontFamily: F, fontWeight: 800, fontSize: w.length > 13 ? 58 : 68, letterSpacing: -1, color: cur ? COL.c : INK, opacity: cur ? 1 : 0.85, textShadow: cur ? '0 0 30px rgba(61,224,196,0.45)' : 'none'}}>{w}</span>; })}
+    {W.slice(g[0], g[1]).map(([, w], j) => { const cur = g[0] + j === i; return <span key={j} style={{display: 'inline-block', margin: '0 9px', fontFamily: F, fontWeight: 800, fontSize: w.length > 13 ? 58 : 68, letterSpacing: -1, color: cur ? TH.hl : INK, opacity: cur ? 1 : 0.85, textShadow: cur ? `0 0 30px ${TH.hl}88` : '0 4px 14px rgba(0,0,0,0.6)'}}>{w}</span>; })}
   </div>);
 };
 
 // ---------- elements ----------
 const Line: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); const words: Wd[] = e.w; return (
-  <div style={{position: 'absolute', left: 70, right: 70, top: e.y ?? 300, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: e.size ?? 74, lineHeight: 1.15, letterSpacing: -2}}>
-    {words.map(([w, c], i) => { const a = Math.min(1, sp(f, at + i * (e.gap ?? 4))); const cc = col(c); return <span key={i} style={{display: 'inline-block', margin: '0 12px', color: cc || INK, opacity: a, transform: `translateY(${(1 - a) * 40}px)`, filter: `blur(${(1 - a) * 6}px)`, textShadow: cc ? `0 0 40px ${cc}66` : 'none'}}>{w}</span>; })}
+  <div style={{position: 'absolute', left: 70, right: 70, top: e.y ?? 300, textAlign: 'center', fontFamily: TH.head, fontWeight: TH.hw, fontSize: (e.size ?? 74) * (TH.glass ? 0.92 : 1), lineHeight: 1.15, letterSpacing: TH.glass ? 0 : -2}}>
+    {words.map(([w, c], i) => { const a = Math.min(1, sp(f, at + i * (e.gap ?? 4))); const cc = col(c); return <span key={i} style={{display: 'inline-block', margin: '0 12px', color: cc || INK, opacity: a, transform: `translateY(${(1 - a) * 40}px)`, filter: `blur(${(1 - a) * 6}px)`, textShadow: cc ? `0 0 40px ${cc}66` : (TH.glass ? '0 6px 24px rgba(0,0,0,0.5)' : 'none')}}>{w}</span>; })}
   </div>); };
 const Bubble: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); if (f < at) return null; const a = Math.min(1, sp(f, at)); const me = e.me; return (
-  <div style={{position: 'absolute', left: e.x ?? (me ? 300 : 150), top: e.y, width: e.w ?? 640, background: me ? '#2B7FFF' : '#1E1E21', color: '#fff', fontFamily: F, fontWeight: 700, fontSize: e.size ?? 48, lineHeight: 1.3, padding: '28px 36px', borderRadius: me ? '40px 40px 10px 40px' : '40px 40px 40px 10px', transform: `scale(${a})`, transformOrigin: me ? 'right bottom' : 'left bottom', boxShadow: '0 20px 50px rgba(0,0,0,0.6)', border: me ? 'none' : '2px solid rgba(255,255,255,0.06)', boxSizing: 'border-box'}}>{e.text}</div>); };
-const Typing: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); if (f < s(e.at) || (e.until && f > s(e.until))) return null; return <div style={{position: 'absolute', left: e.x, top: e.y, background: '#1E1E21', borderRadius: 40, padding: '24px 30px', display: 'flex', gap: 12}}>{[0, 1, 2].map((i) => <div key={i} style={{width: 18, height: 18, borderRadius: 9, background: '#fff', opacity: 0.35 + 0.65 * Math.abs(Math.sin(f / 5 + i))}} />)}</div>; };
+  <div style={{position: 'absolute', left: e.x ?? (me ? 300 : 150), top: e.y, width: e.w ?? 640, background: me ? TH.me : TH.surf, color: '#fff', fontFamily: F, fontWeight: 700, fontSize: e.size ?? 48, lineHeight: 1.3, padding: '28px 36px', borderRadius: me ? '40px 40px 10px 40px' : '40px 40px 40px 10px', transform: `scale(${a})`, transformOrigin: me ? 'right bottom' : 'left bottom', boxShadow: TH.shadow, border: me ? 'none' : TH.bord, boxSizing: 'border-box'}}>{e.text}</div>); };
+const Typing: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); if (f < s(e.at) || (e.until && f > s(e.until))) return null; return <div style={{position: 'absolute', left: e.x, top: e.y, background: TH.surf, border: TH.bord, borderRadius: 40, padding: '24px 30px', display: 'flex', gap: 12}}>{[0, 1, 2].map((i) => <div key={i} style={{width: 18, height: 18, borderRadius: 9, background: '#fff', opacity: 0.35 + 0.65 * Math.abs(Math.sin(f / 5 + i))}} />)}</div>; };
 const Emoji: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); if (f < at) return null; const a = Math.min(1, sp(f, at)); return <div style={{position: 'absolute', left: e.x, top: e.y, fontSize: e.size ?? 200, transform: `scale(${a}) rotate(${Math.sin(f / 8) * 5}deg)`, filter: 'drop-shadow(0 20px 30px rgba(0,0,0,0.6))'}}>{e.e}</div>; };
 const Notif: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); if (f < at) return null; const a = Math.min(1, sp(f, at)); return (
-  <div style={{position: 'absolute', left: 90, right: 90, top: e.y ?? 880, background: 'rgba(38,38,42,0.95)', borderRadius: 40, padding: '30px 36px', display: 'flex', gap: 28, alignItems: 'center', fontFamily: F, color: '#fff', transform: `translateY(${(1 - a) * -160}px)`, opacity: a, boxShadow: '0 30px 60px rgba(0,0,0,0.7)', border: '2px solid rgba(255,255,255,0.07)'}}>
+  <div style={{position: 'absolute', left: 90, right: 90, top: e.y ?? 880, background: TH.notif, borderRadius: 40, padding: '30px 36px', display: 'flex', gap: 28, alignItems: 'center', fontFamily: F, color: '#fff', transform: `translateY(${(1 - a) * -160}px)`, opacity: a, boxShadow: TH.glass ? TH.shadow : '0 30px 60px rgba(0,0,0,0.7)', border: TH.glass ? TH.bord : '2px solid rgba(255,255,255,0.07)'}}>
     <div style={{width: 110, height: 110, borderRadius: 26, background: e.bg ?? 'linear-gradient(135deg,#FEDA75,#FA7E1E,#D62976,#962FBF,#4F5BD5)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 58}}>{e.icon ?? '📩'}</div>
     <div style={{flex: 1}}><div style={{fontSize: 40, fontWeight: 800}}>{e.title}</div><div style={{fontSize: 38, color: '#C9C9C9', marginTop: 6}}>{e.body}</div></div>
     <div style={{fontSize: 32, color: DIM}}>now</div></div>); };
 const Check: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); if (f < at) return null; return <div style={{position: 'absolute', left: e.x, top: e.y, width: 80, height: 80, borderRadius: 40, background: e.bad ? '#EF4444' : '#22C55E', color: '#fff', fontSize: 50, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${Math.min(1.2, sp(f, at))})`, boxShadow: '0 0 30px rgba(34,197,94,0.6)'}}>{e.bad ? '✕' : '✓'}</div>; };
-const Spot: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const a = k(f, s(e.at), s(e.at) + 20); return (<>
+const Spot: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const a = k(f, s(e.at), s(e.at) + 20);
+  if (TH.glass) { const y = e.y ?? 640; return (<div style={{position: 'absolute', left: 0, right: 0, top: y, display: 'flex', justifyContent: 'center', opacity: a, perspective: 1600}}>
+    <div style={{width: 520, height: 520, borderRadius: 120, background: 'linear-gradient(135deg, rgba(255,255,255,0.28), rgba(255,255,255,0.04))', border: '3px solid rgba(255,255,255,0.35)', boxShadow: '0 60px 120px rgba(10,0,50,0.7), 0 0 120px rgba(130,100,255,0.55), inset 0 4px 0 rgba(255,255,255,0.4)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: e.size ?? 260, transform: `translateY(${(1 - a) * 80 + 14 * Math.sin(f / 18)}px) rotateY(${18 * Math.sin(f / 30)}deg) rotateX(${10 + 6 * Math.cos(f / 25)}deg) scale(${0.7 + 0.3 * a})`, position: 'relative', overflow: 'hidden'}}>
+      <div style={{position: 'absolute', inset: 0, background: `linear-gradient(${110 + (f * 2) % 360}deg, transparent 40%, rgba(255,255,255,0.25) 50%, transparent 60%)`}} />{e.icon}</div></div>); }
+  return (<>
   <div style={{position: 'absolute', left: 240, right: 240, top: 180, height: 1050, background: 'linear-gradient(rgba(255,214,120,0.0), rgba(255,214,120,0.16) 55%, rgba(255,214,120,0.3))', clipPath: 'polygon(42% 0, 58% 0, 100% 100%, 0 100%)', opacity: a}} />
   <div style={{position: 'absolute', left: 300, right: 300, top: 1180, height: 90, borderRadius: '50%', background: 'radial-gradient(ellipse, rgba(255,214,120,0.45), transparent 70%)', opacity: a}} />
   <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 900, display: 'flex', justifyContent: 'center', opacity: a, transform: `translateY(${(1 - a) * 30}px) scale(${1 + 0.03 * Math.sin(f / 10)})`, fontSize: e.size ?? 230, filter: 'drop-shadow(0 30px 40px rgba(0,0,0,0.8))'}}>{e.icon}</div></>); };
 const Comment: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); const y = e.y ?? 640; const kw: string = e.kw; const n = Math.max(0, Math.floor((f - at) / 4)); return (<>
-  <div style={{position: 'absolute', left: 120, right: 120, top: y, height: 150, borderRadius: 75, background: '#1E1E21', border: '2px solid rgba(255,255,255,0.08)', display: 'flex', alignItems: 'center', padding: '0 50px', gap: 26, fontFamily: F, color: '#fff', fontSize: 56, fontWeight: 800, opacity: k(f, at - 12, at - 2), boxSizing: 'border-box'}}>
+  <div style={{position: 'absolute', left: 120, right: 120, top: y, height: 150, borderRadius: 75, background: TH.surf, border: TH.bord, display: 'flex', alignItems: 'center', padding: '0 50px', gap: 26, fontFamily: F, color: '#fff', fontSize: 56, fontWeight: 800, opacity: k(f, at - 12, at - 2), boxSizing: 'border-box'}}>
     <div style={{width: 90, height: 90, borderRadius: 45, background: '#bfdbfe', flexShrink: 0}} />{kw.slice(0, n)}<span style={{opacity: f % 20 < 10 ? 1 : 0, color: COL.c}}>|</span><span style={{marginLeft: 'auto', color: '#2B7FFF', fontSize: 44}}>Post</span></div>
   {f > at + kw.length * 4 + 8 && <div style={{position: 'absolute', right: 100, top: y - 40, width: 80, height: 80, borderRadius: 40, background: '#22C55E', color: '#fff', fontSize: 50, fontWeight: 800, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${Math.min(1.2, sp(f, at + kw.length * 4 + 8))})`}}>✓</div>}
 </>); };
@@ -64,10 +81,10 @@ const Follow: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const 
   <div style={{position: 'absolute', left: 0, right: 0, top: y, display: 'flex', justifyContent: 'center'}}><div style={{fontFamily: F, fontWeight: 800, fontSize: 54, color: '#fff', background: f > fl + 6 ? '#26262A' : '#0095F6', padding: '26px 90px', borderRadius: 22, transform: `scale(${Math.min(1, sp(f, fl - 10))})`}}>{f > fl + 6 ? 'Following ✓' : 'Follow'}</div></div>
   {f > fl - 4 && f < fl + 12 && <Tap x={540} y={y + 50} tap={(f - fl + 4) / 16} />}</>); };
 const Strike: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at), st = s(e.strikeAt ?? e.at + 1); return (
-  <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 560, display: 'flex', justifyContent: 'center', opacity: k(f, at, at + 10)}}><div style={{position: 'relative', fontFamily: F, fontWeight: 700, fontSize: e.size ?? 52, color: '#fff', background: '#1E1E21', padding: '28px 40px', borderRadius: 40, opacity: f > st + 10 ? 0.45 : 1}}>{e.text}{f > st && <div style={{position: 'absolute', left: 20, right: 20, top: '50%', height: 8, background: COL.r, borderRadius: 4, transform: `scaleX(${k(f, st, st + 10)})`, transformOrigin: 'left'}} />}</div></div>); };
+  <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 560, display: 'flex', justifyContent: 'center', opacity: k(f, at, at + 10)}}><div style={{position: 'relative', fontFamily: F, fontWeight: 700, fontSize: e.size ?? 52, color: '#fff', background: TH.surf, border: TH.glass ? TH.bord : 'none', padding: '28px 40px', borderRadius: 40, opacity: f > st + 10 ? 0.45 : 1}}>{e.text}{f > st && <div style={{position: 'absolute', left: 20, right: 20, top: '50%', height: 8, background: COL.r, borderRadius: 4, transform: `scaleX(${k(f, st, st + 10)})`, transformOrigin: 'left'}} />}</div></div>); };
 const StepT: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); return <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 220, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 34, letterSpacing: 8, color: col(e.c) || COL.r, opacity: k(f, s(e.at), s(e.at) + 8)}}>{e.text ?? `STEP ${e.n}`}</div>; };
 const List: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); return (<div style={{position: 'absolute', left: 110, right: 110, top: e.y ?? 460, display: 'flex', flexDirection: 'column', gap: 30}}>
-  {(e.items as {at: number; text: string; icon?: string}[]).map((it, i) => { const a = Math.min(1, sp(f, s(it.at))); return <div key={i} style={{display: 'flex', alignItems: 'center', gap: 30, background: '#17171A', border: '2px solid rgba(255,255,255,0.07)', borderRadius: 34, padding: '30px 36px', fontFamily: F, fontWeight: 800, fontSize: 50, color: INK, opacity: a, transform: `translateX(${(1 - a) * 80}px)`}}><span style={{fontSize: 60}}>{it.icon ?? '✅'}</span>{it.text}</div>; })}</div>); };
+  {(e.items as {at: number; text: string; icon?: string}[]).map((it, i) => { const a = Math.min(1, sp(f, s(it.at))); return <div key={i} style={{display: 'flex', alignItems: 'center', gap: 30, background: TH.glass ? TH.surf : '#17171A', border: TH.glass ? TH.bord : '2px solid rgba(255,255,255,0.07)', boxShadow: TH.glass ? TH.shadow : 'none', borderRadius: 34, padding: '30px 36px', fontFamily: F, fontWeight: 800, fontSize: 50, color: INK, opacity: a, transform: `translateX(${(1 - a) * 80}px)`}}><span style={{fontSize: 60}}>{it.icon ?? '✅'}</span>{it.text}</div>; })}</div>); };
 const Counter: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); const p = k(f, at, at + (e.len ?? 30), Easing.out(Easing.cubic)); const v = Math.round(e.from + (e.to - e.from) * p); return (
   <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 700, textAlign: 'center', fontFamily: F, opacity: k(f, at, at + 6)}}><div style={{fontSize: e.size ?? 220, fontWeight: 800, color: col(e.c) || COL.y, letterSpacing: -6, textShadow: `0 0 60px ${col(e.c) || COL.y}55`}}>{e.pre ?? ''}{v.toLocaleString('en-IN')}{e.suf ?? ''}</div><div style={{fontSize: 46, fontWeight: 700, color: DIM, marginTop: 10}}>{e.label}</div></div>); };
 const Pill: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const at = s(e.at); if (f < at) return null; const a = Math.min(1, sp(f, at)); return <div style={{position: 'absolute', left: 0, right: 0, top: e.y ?? 1400, display: 'flex', justifyContent: 'center'}}><div style={{fontFamily: F, fontWeight: 800, fontSize: e.size ?? 50, color: '#fff', background: col(e.c) || COL.r, padding: '18px 40px', borderRadius: 18, transform: `scale(${a}) rotate(${e.rot ?? -2}deg)`, letterSpacing: 2}}>{e.text}</div></div>; };
@@ -75,7 +92,7 @@ const Share: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const s
 
 // floating rounded screen card
 const Screen: React.FC<{children: React.ReactNode; y: number; h: number; at: number; bg?: string}> = ({children, y, h, at, bg = '#111'}) => { const f = useCurrentFrame(); const a = Math.min(1, sp(f, s(at))); return (
-  <div style={{position: 'absolute', left: 90, right: 90, top: y, height: h, borderRadius: 56, overflow: 'hidden', background: bg, border: '3px solid rgba(255,255,255,0.12)', boxShadow: '0 40px 90px rgba(0,0,0,0.8), 0 0 0 12px rgba(255,255,255,0.03)', transform: `translateY(${(1 - a) * 120}px) scale(${0.94 + 0.06 * a})`, opacity: a}}>{children}</div>); };
+  <div style={{position: 'absolute', left: 90, right: 90, top: y, height: h, borderRadius: 56, overflow: 'hidden', background: bg, border: TH.glass ? '3px solid rgba(255,255,255,0.3)' : '3px solid rgba(255,255,255,0.12)', boxShadow: TH.glass ? '0 60px 120px rgba(5,0,30,0.8), 0 0 80px rgba(120,90,255,0.35)' : '0 40px 90px rgba(0,0,0,0.8), 0 0 0 12px rgba(255,255,255,0.03)', transform: TH.glass ? `perspective(2200px) translateY(${(1 - a) * 160}px) rotateX(${(1 - a) * 25 + 5}deg) rotateY(${4 * Math.sin(f / 45)}deg) scale(${0.9 + 0.08 * a})` : `translateY(${(1 - a) * 120}px) scale(${0.94 + 0.06 * a})`, opacity: a}}>{children}{TH.glass && <div style={{position: 'absolute', inset: 0, borderRadius: 56, background: `linear-gradient(${120 + 20 * Math.sin(f / 40)}deg, transparent 40%, rgba(255,255,255,0.12) 50%, transparent 60%)`, pointerEvents: 'none'}} />}</div>); };
 
 // ---------- app recreations (fictional content, illustrative) ----------
 const APPS: Record<string, {bg: string; head: string; logo: React.ReactNode; user: string; ink: string; input: string; accent: string; font?: string}> = {
@@ -84,6 +101,7 @@ const APPS: Record<string, {bg: string; head: string; logo: React.ReactNode; use
   gemini: {bg: '#131314', head: 'Gemini', logo: <div style={{fontSize: 56, background: 'linear-gradient(135deg,#4796E3,#9177C7,#CA6673)', WebkitBackgroundClip: 'text', color: 'transparent', lineHeight: 1}}>✦</div>, user: '#282A2C', ink: '#E3E3E3', input: 'Ask Gemini', accent: '#8AB4F8'},
   notebooklm: {bg: '#1E1F20', head: 'NotebookLM', logo: <div style={{width: 54, height: 54, borderRadius: 27, background: '#fff', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 30}}>◐</div>, user: '#2D2F31', ink: '#E3E3E3', input: 'Start typing…', accent: '#A8C7FA'},
   codex: {bg: '#0D0D0D', head: 'Codex', logo: <div style={{fontFamily: M, fontSize: 40, color: '#fff', lineHeight: 1}}>{'>_'}</div>, user: '#1F1F1F', ink: '#EDEDED', input: 'Describe a task', accent: '#10A37F'},
+  edge: {bg: '#0F1417', head: 'AI Edge Gallery', logo: <div style={{width: 54, height: 54, borderRadius: 16, background: 'linear-gradient(135deg,#4285F4,#34A853)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 32, color: '#fff'}}>✦</div>, user: '#25313A', ink: '#E6EEF2', input: 'Type prompt…', accent: '#7CC4FF'},
   terminal: {bg: '#0B0E0C', head: 'Terminal', logo: <div style={{display: 'flex', gap: 10}}>{['#FF5F57', '#FEBC2E', '#28C840'].map((c) => <div key={c} style={{width: 22, height: 22, borderRadius: 11, background: c}} />)}</div>, user: '#0B0E0C', ink: '#9EF0A8', input: '$', accent: '#28C840', font: 'JBMono'},
 };
 type Msg = {at: number; me?: boolean; text?: string; kind?: string; title?: string; lines?: string[]; dur?: number};
@@ -109,7 +127,7 @@ const App: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const A =
 const R: Record<string, React.FC<{e: El}>> = {line: Line, bubble: Bubble, typing: Typing, emoji: Emoji, notif: Notif, check: Check, spot: Spot, comment: Comment, follow: Follow, strike: Strike, step: StepT, list: List, counter: Counter, pill: Pill, share: Share, app: App};
 
 export const Eng: React.FC<Spec> = (p) => {
-  loadFonts(); const f = useCurrentFrame(); const t = f / 30;
+  loadFonts(); TH = p.theme === 'glass' ? GLASS : MID; const f = useCurrentFrame(); const t = f / 30;
   const W = React.useMemo(() => parseWords(p.words), [p.words]); const G = React.useMemo(() => makeGroups(W, p.breaks), [W, p.breaks]);
   let si = 0; p.scenes.forEach((sc, i) => { if (t >= sc.t) si = i; });
   const sc = p.scenes[si]; const f0 = s(sc.t);
