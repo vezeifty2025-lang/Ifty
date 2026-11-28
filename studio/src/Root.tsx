@@ -20,6 +20,7 @@ import {Apk, APK_FRAMES} from './Apk';
 import {Live, LIVE_FRAMES} from './Live';
 import {Mid, MID_FRAMES} from './Mid';
 import {Eng, ENG_DEFAULT, engMeta} from './Eng';
+import {Toon, TOON_DEFAULT, toonMeta} from './Toon';
 import {ReelB, B_FRAMES} from './ReelB';
 import {ReelC, C_FRAMES} from './ReelC';
 import {C, FPS, p, lerp, spr, ease, easeIO, Candle, DrawPath, loadFonts} from './kit';
@@ -168,6 +169,7 @@ export const Root: React.FC = () => (<>
   <Composition id="Main" component={Main} durationInFrames={DUR * 30} fps={30} width={1080} height={1920} />
   <Composition id="Live" component={Live} durationInFrames={LIVE_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Mid" component={Mid} durationInFrames={MID_FRAMES} fps={30} width={1080} height={1920} />
+  <Composition id="Toon" component={Toon as any} durationInFrames={150} fps={30} width={1080} height={1920} defaultProps={TOON_DEFAULT as any} calculateMetadata={toonMeta} />
   <Composition id="Eng" component={Eng} durationInFrames={90} fps={30} width={1080} height={1920} defaultProps={ENG_DEFAULT} calculateMetadata={engMeta} />
   <Composition id="Apk" component={Apk} durationInFrames={APK_FRAMES} fps={30} width={1080} height={1920} />
   <Composition id="Gem" component={Gem} durationInFrames={G_FRAMES} fps={30} width={1080} height={1920} />
