@@ -13,19 +13,21 @@ export const engMeta: CalculateMetadataFunction<Spec> = ({props}) => ({durationI
 const INK = '#F2F2F2', DIM = '#8A8A8A', BG = '#0A0A0B';
 const COL: Record<string, string> = {c: '#3DE0C4', y: '#FFD23F', r: '#FF4D4D', g: '#22C55E', b: '#4D9BFF', o: '#FF9F43', p: '#B983FF'};
 const col = (c?: string) => (c ? COL[c] || c : undefined);
-const F = 'Inter, InterSB', M = 'JBMono, monospace';
+const F = 'Inter, InterSB, HindSili', M = 'JBMono, monospace';
 const s = (sec: number) => Math.round(sec * 30);
-type Th = {glass: boolean; surf: string; bord: string; notif: string; head: string; hw: number; hl: string; me: string; shadow: string};
+type Th = {st?: [string, string, string, string]; glass: boolean; surf: string; bord: string; notif: string; head: string; hw: number; hl: string; me: string; shadow: string};
 const MID: Th = {glass: false, surf: '#1E1E21', bord: '2px solid rgba(255,255,255,0.06)', notif: 'rgba(38,38,42,0.95)', head: F, hw: 800, hl: '#3DE0C4', me: '#2B7FFF', shadow: '0 20px 50px rgba(0,0,0,0.6)'};
 const GLASS: Th = {glass: true, surf: 'linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05))', bord: '2px solid rgba(255,255,255,0.22)', notif: 'linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06))', head: 'Archivo, Inter', hw: 400, hl: '#8FE3FF', me: 'linear-gradient(135deg,#6D5BFF,#B44CFF)', shadow: '0 30px 70px rgba(10,0,40,0.55), inset 0 2px 0 rgba(255,255,255,0.25)'};
+const SUNSET: Th = {...GLASS, st: ['linear-gradient(165deg, #2A0A1F 0%, #5A1430 40%, #7A2E12 75%, #1A0A05 100%)', 'rgba(255,90,90,0.42)', 'rgba(255,170,60,0.34)', 'rgba(255,220,120,0.22)'], hl: '#FFD166', me: 'linear-gradient(135deg,#FF7A45,#FF3D7F)'};
+const AURORA: Th = {...GLASS, st: ['linear-gradient(170deg, #02141A 0%, #04302E 45%, #0A1630 100%)', 'rgba(0,255,170,0.30)', 'rgba(60,140,255,0.32)', 'rgba(170,90,255,0.22)'], hl: '#5CFFC8', me: 'linear-gradient(135deg,#00C2A8,#3A7BFF)'};
 let TH: Th = MID;
 
 // ---------- stage ----------
 const GlassStage: React.FC = () => { const f = useCurrentFrame(); const t = f / 30; const blob = (x: number, y: number, r: number, c: string) => <AbsoluteFill style={{background: `radial-gradient(circle ${r}px at ${x}px ${y}px, ${c}, transparent 70%)`}} />; return (<>
-  <AbsoluteFill style={{background: 'linear-gradient(160deg, #0B0630 0%, #1A0B4A 45%, #06142E 100%)'}} />
-  {blob(540 + 380 * Math.sin(t * 0.35), 500 + 200 * Math.cos(t * 0.27), 760, 'rgba(120,70,255,0.45)')}
-  {blob(540 + 420 * Math.cos(t * 0.3 + 1), 1400 + 220 * Math.sin(t * 0.33), 820, 'rgba(0,170,255,0.32)')}
-  {blob(200 + 700 * ((t * 0.08) % 1), 300, 420, 'rgba(255,120,200,0.22)')}
+  <AbsoluteFill style={{background: TH.st ? TH.st[0] : 'linear-gradient(160deg, #0B0630 0%, #1A0B4A 45%, #06142E 100%)'}} />
+  {blob(540 + 380 * Math.sin(t * 0.35), 500 + 200 * Math.cos(t * 0.27), 760, TH.st ? TH.st[1] : 'rgba(120,70,255,0.45)')}
+  {blob(540 + 420 * Math.cos(t * 0.3 + 1), 1400 + 220 * Math.sin(t * 0.33), 820, TH.st ? TH.st[2] : 'rgba(0,170,255,0.32)')}
+  {blob(200 + 700 * ((t * 0.08) % 1), 300, 420, TH.st ? TH.st[3] : 'rgba(255,120,200,0.22)')}
   <AbsoluteFill style={{background: `linear-gradient(${115 + 10 * Math.sin(t * 0.4)}deg, transparent 35%, rgba(255,210,170,${0.10 + 0.06 * Math.sin(t * 0.9)}) 48%, transparent 60%)`}} />
   {Array.from({length: 40}).map((_, i) => { const x = (i * 271) % 1080, y0 = (i * 397) % 1920; const y = (y0 - f * (0.4 + (i % 5) * 0.15) + 1920 * 5) % 1920; return <div key={i} style={{position: 'absolute', left: x, top: y, width: 3 + (i % 3) * 2, height: 3 + (i % 3) * 2, borderRadius: 6, background: '#fff', opacity: 0.15 + 0.5 * Math.abs(Math.sin(f / 20 + i))}} />; })}
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 110% 85% at 50% 50%, transparent 60%, rgba(2,0,15,0.85) 100%)'}} />
@@ -127,7 +129,7 @@ const App: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const A =
 const R: Record<string, React.FC<{e: El}>> = {line: Line, bubble: Bubble, typing: Typing, emoji: Emoji, notif: Notif, check: Check, spot: Spot, comment: Comment, follow: Follow, strike: Strike, step: StepT, list: List, counter: Counter, pill: Pill, share: Share, app: App};
 
 export const Eng: React.FC<Spec> = (p) => {
-  loadFonts(); TH = p.theme === 'glass' ? GLASS : MID; const f = useCurrentFrame(); const t = f / 30;
+  loadFonts(); TH = p.theme === 'glass' ? GLASS : p.theme === 'sunset' ? SUNSET : p.theme === 'aurora' ? AURORA : MID; const f = useCurrentFrame(); const t = f / 30;
   const W = React.useMemo(() => parseWords(p.words), [p.words]); const G = React.useMemo(() => makeGroups(W, p.breaks), [W, p.breaks]);
   let si = 0; p.scenes.forEach((sc, i) => { if (t >= sc.t) si = i; });
   const sc = p.scenes[si]; const f0 = s(sc.t);
