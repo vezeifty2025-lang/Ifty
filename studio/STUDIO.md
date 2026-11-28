@@ -43,3 +43,9 @@ If Facebook returns "lost authorization", tell the user to refresh the channel i
 
 ## 7. Report
 Send the user a short Bangla summary: topics, hooks, times, keywords to DM, any failure.
+
+## 8. YouTube cartoons (Toon engine, added 2026-11-28)
+- `src/Toon.tsx` = data-driven 2D Bangla cartoon engine (backgrounds: home, village, street, school, office, headroom, hospital; parametric characters with expressions neutral/sad/cry/happy/smile/surprised/angry, poses down/hold/point/wipe/raise/give/hands/face, walk, lip-sync from voice amplitude, props, chips, cards, rain, camera push). Spec examples: `specs/cartoons/*.json`.
+- Voice: Zeo eleven_v3 Bangla narrator (Vidya Rg5w9usCZCJdEdW501zk, Ashwat 1JOQMQINvsOLiEu2pZFd, Vyom zx1lYyhBlNDJZ76WzkhR work; Kamal EppcM8bFS2tfl4Xu0tpj speaks too fast/drops lines). `tools/comp.py` with tempo 1.0, amplitude JSON per frame for lip-sync, caption times from silence gaps + whisper.
+- Render: `npx remotion render src/index.ts Toon out.mp4 --props=specs/cartoons/X.json --crf=16 --muted --concurrency=2` (~4 min for 55 s), then `tools/finpro48.sh`. Push to `cartoons/`.
+- **Buffer limit: max 2 YouTube posts per day.** A 3rd is rejected ("maximum number of posts YouTube allows in a day (2)"); schedule it for the next day.
