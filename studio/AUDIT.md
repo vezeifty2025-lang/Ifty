@@ -27,6 +27,12 @@
 - IG Hindi reels: sim_sanchar (Sanchar Saathi, glass), theft_lock (Android Theft protection, aurora), wa_privacy (WhatsApp Advanced chat privacy, NEW theme "cyber"). New Eng element `settings` (Android / WhatsApp / gov-app settings screens with animated toggles).
 - New Toon props: bangle, tin, karela, diary, phone; paper prop `stamp` field.
 
+### Scheduled (2026-11-29)
+- YouTube queue (2/day): today sir_shasti 12:35 (+ the off-rule trading video already used a slot); Nov 30: bala_bondhok 12:35, officer_chele 18:45; Dec 1: karela_ma 12:35 → **only ONE YouTube slot left on Dec 1 (18:45)**; tomorrow's 3 cartoons go Dec 1 18:45, Dec 2 12:35 + 18:45.
+- Facebook today: bala_bondhok 12:40, officer_chele 18:50, karela_ma 21:35.
+- Instagram today: sim_sanchar 14:00 (SIM), theft_lock 19:00 (LOCK), wa_privacy 22:00 (PRIVACY); an older queued IG reel (Instagram 90-min videos) also goes at 20:00.
+- Buffer accepted 11 scheduled posts, so the 10-post org limit was not enforced today.
+
 ### Research (2026-11-29)
 - Verified free, evergreen: Sanchar Saathi app (DoT, OTP login, "Not my number"); Android Theft protection (Android 10+, Settings > Google > All services > Theft protection; not on Go phones, some models lack Theft Detection Lock); Android Private Space (Android 15+); new UIDAI Aadhaar app (selective share, biometric lock); WhatsApp Advanced Chat Privacy (blocks export + media auto-save, NOT screenshots); biometric UPI up to ₹5,000 (PhonePe etc.).
 - Unused tech ideas: Private Space, Aadhaar app selective share, biometric UPI (add PIN/OTP safety line), Circle to Search scam check (confirm India first).
