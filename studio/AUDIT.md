@@ -1,5 +1,38 @@
 # Audit log (update every daily run, newest first)
 
+## 2026-11-29 — DAY 4 audit (Buffer metrics, last 7 days)
+
+### Instagram beyond.ifty (Hindi tech only now)
+- Winner: "Exam kal hai aur chapter shuru bhi nahi kiya? 😱" (Notebook podcast) 1,597 views / 29 shares / 39 saves / 8 comments / 6.9% eng. Panic + deadline hook + concrete promise ("poora chapter Hindi podcast mein") travels; saves+shares = utility.
+- Runner-up: Gemini Tasks "Pre-boards sar pe aur syllabus aadha baaki? 😰" 842 views / 10 saves (but avg watch 4.9 s).
+- Losers: Claude PPT 177 (4.6 s avg watch), Maths Live 143 (0 shares), apk scam 123, quiz 131, Bangla quiz trick 132 (Bangla tips on IG = dead, and now banned by rule). chatgpt_viva no metrics yet.
+- Watch-through problem: ALL Hindi tips reels hold only 4.6-7.2 s average (the old IG algorithm reel held 13.8 s). The hook stops the scroll but the "promise + intro" second beat loses people. Fix: show the RESULT screen in the first 2 s (result-before-cause), cut the intro to one line, step 1 by second 8-10.
+- Do more: exam/phone-panic hooks with a personal fear, real app screens from frame 1, "us dost ko bhejo" endings. Do less: generic "free AI tool" hooks, Bangla on IG.
+
+### Facebook ITZ Dynorix AI
+- Still near-zero: every post 0-2 reach (incl. Bangla cartoons rickshaw_beton and sir_shasti posted yesterday: 0 reach after first hours). Page has no distribution yet; Hindi reels stopped here per new rule (FB = cartoons only). Keep 3 cartoons/day; re-check in 48 h. If still 0 reach, the user should check Page status/restrictions in Meta Business Suite.
+
+### YouTube Beyond Logic By Ifty
+- Winners: HvnuUD8uirA 26,159 views / 493 likes (still growing), nx7AdShul3c 9,178, A7sj4Xcx5cM 1,112, GHJO2mO2CuA 917, khali_tiffin 551 (2 days), rickshaw_beton 420 views / 9 likes in ~12 h (best new one: "who paid the fees" question hook + concrete object rickshaw).
+- Losers: untitled long uploads 33-45 views; bhai_golpo 1 view (152 s, landscape-length, untitled).
+- RULE BREAK by another automation: a Hindi trading video ("Stop Loss Hit Hote Hi Price Upar?", liquidity sweep) was posted to this YouTube channel today 08:37 Dhaka via Buffer (created Nov 28). It also used one of the 2 daily YouTube slots. Not created by this routine; flag to user.
+- Daily limit = 2 YouTube posts/day. sir_shasti (12:35 today) shows a stale "daily posting limit" error in Buffer; it may fail today because the trading video used a slot.
+
+### Hook lessons (all platforms)
+- Winning cartoon hooks = a question about a concrete object/person ("কে দিত সাকিবের বেতন?", "খালি টিফিন") + promise of the ending. Use "?" titles with one named object.
+- Winning tips hook = personal panic with a deadline ("Exam kal hai…"). Losing = tool-name-first hooks ("Claude AI se PPT").
+
+### Made today (DAY 4)
+- Cartoons (YouTube + FB): bala_bondhok (daughter-in-law accused of stealing bangles; she pawned them for mother-in-law's cataract surgery), officer_chele (mother brags "officer son"; he is a night guard; she kept every taka in a tin "for his studies" and knew all along), karela_ma (stepmother forces bitter gourd; diary of nightly sugar tests; promise to his late mother).
+- IG Hindi reels: sim_sanchar (Sanchar Saathi, glass), theft_lock (Android Theft protection, aurora), wa_privacy (WhatsApp Advanced chat privacy, NEW theme "cyber"). New Eng element `settings` (Android / WhatsApp / gov-app settings screens with animated toggles).
+- New Toon props: bangle, tin, karela, diary, phone; paper prop `stamp` field.
+
+### Research (2026-11-29)
+- Verified free, evergreen: Sanchar Saathi app (DoT, OTP login, "Not my number"); Android Theft protection (Android 10+, Settings > Google > All services > Theft protection; not on Go phones, some models lack Theft Detection Lock); Android Private Space (Android 15+); new UIDAI Aadhaar app (selective share, biometric lock); WhatsApp Advanced Chat Privacy (blocks export + media auto-save, NOT screenshots); biometric UPI up to ₹5,000 (PhonePe etc.).
+- Unused tech ideas: Private Space, Aadhaar app selective share, biometric UPI (add PIN/OTP safety line), Circle to Search scam check (confirm India first).
+- Cartoon trend notes: why-question / injustice titles + "তারপর…" cliffhanger; reveal in last 5-8 s with freeze line; part splits with "পার্ট ২". Unused premises: grandson sells grandfather's broken radio (savings book inside); migrant father missing from daughter's wedding is the cook; miser of the village was the madrasa's anonymous donor.
+
+
 ## 2026-11-28 — DAY 3 audit (Buffer metrics, last 7 days)
 
 ### Instagram beyond.ifty

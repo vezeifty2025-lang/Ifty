@@ -19,6 +19,7 @@ type Th = {st?: [string, string, string, string]; glass: boolean; surf: string; 
 const MID: Th = {glass: false, surf: '#1E1E21', bord: '2px solid rgba(255,255,255,0.06)', notif: 'rgba(38,38,42,0.95)', head: F, hw: 800, hl: '#3DE0C4', me: '#2B7FFF', shadow: '0 20px 50px rgba(0,0,0,0.6)'};
 const GLASS: Th = {glass: true, surf: 'linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05))', bord: '2px solid rgba(255,255,255,0.22)', notif: 'linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06))', head: 'Archivo, Inter', hw: 400, hl: '#8FE3FF', me: 'linear-gradient(135deg,#6D5BFF,#B44CFF)', shadow: '0 30px 70px rgba(10,0,40,0.55), inset 0 2px 0 rgba(255,255,255,0.25)'};
 const SUNSET: Th = {...GLASS, st: ['linear-gradient(165deg, #2A0A1F 0%, #5A1430 40%, #7A2E12 75%, #1A0A05 100%)', 'rgba(255,90,90,0.42)', 'rgba(255,170,60,0.34)', 'rgba(255,220,120,0.22)'], hl: '#FFD166', me: 'linear-gradient(135deg,#FF7A45,#FF3D7F)'};
+const CYBER: Th = {...GLASS, st: ['linear-gradient(160deg, #12001F 0%, #2B0040 40%, #001F33 100%)', 'rgba(255,0,170,0.32)', 'rgba(0,229,255,0.30)', 'rgba(255,230,0,0.14)'], hl: '#00E5FF', me: 'linear-gradient(135deg,#FF2BD6,#7A2BFF)'};
 const AURORA: Th = {...GLASS, st: ['linear-gradient(170deg, #02141A 0%, #04302E 45%, #0A1630 100%)', 'rgba(0,255,170,0.30)', 'rgba(60,140,255,0.32)', 'rgba(170,90,255,0.22)'], hl: '#5CFFC8', me: 'linear-gradient(135deg,#00C2A8,#3A7BFF)'};
 let TH: Th = MID;
 
@@ -126,10 +127,31 @@ const App: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const A =
       <span style={{fontSize: 50, color: '#bbb'}}>+</span><span style={{flex: 1, whiteSpace: 'nowrap', overflow: 'hidden'}}>{inp && f >= s(inp.at) ? <Typed text={inp.text} at={inp.at} /> : A.input}</span><span style={{width: 76, height: 76, borderRadius: 38, background: A.accent, color: '#111', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 38, fontWeight: 800}}>↑</span></div>
   </Screen>); };
 
-const R: Record<string, React.FC<{e: El}>> = {line: Line, bubble: Bubble, typing: Typing, emoji: Emoji, notif: Notif, check: Check, spot: Spot, comment: Comment, follow: Follow, strike: Strike, step: StepT, list: List, counter: Counter, pill: Pill, share: Share, app: App};
+
+// ---------- settings-style app screen (Android / WhatsApp / gov app), fictional data ----------
+const SET_SK: Record<string, {bg: string; card: string; ink: string; sub: string; on: string; head: string; hbg: string; icon: string}> = {
+  android: {bg: '#101418', card: '#1B2127', ink: '#E2E8EE', sub: '#9AA5B1', on: '#A8C7FA', head: '#E2E8EE', hbg: '#101418', icon: '⚙️'},
+  whatsapp: {bg: '#0B141A', card: '#111B21', ink: '#E9EDEF', sub: '#8696A0', on: '#25D366', head: '#E9EDEF', hbg: '#1F2C34', icon: '💬'},
+  sanchar: {bg: '#F4F6FA', card: '#FFFFFF', ink: '#1A2233', sub: '#5B6577', on: '#1E6FD9', head: '#FFFFFF', hbg: '#1E4E9C', icon: '📶'},
+};
+type Row = {t: string; sub?: string; at?: number; on?: number; val?: string; bad?: boolean; hl?: number};
+const Settings: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); const S = SET_SK[e.app] || SET_SK.android; const rows: Row[] = e.rows || [];
+  return (<Screen at={e.at} y={e.y ?? 420} h={e.h ?? 1120} bg={S.bg}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 150, background: S.hbg, display: 'flex', alignItems: 'center', gap: 24, padding: '0 46px', fontFamily: F, color: S.head, fontSize: 46, fontWeight: 700}}><span style={{fontSize: 40}}>←</span><span>{e.title ?? 'Settings'}</span><span style={{marginLeft: 'auto', fontSize: 44}}>{e.icon ?? S.icon}</span></div>
+    <div style={{position: 'absolute', left: 36, right: 36, top: 180, display: 'flex', flexDirection: 'column', gap: 22}}>
+      {rows.map((r, i) => { const ra = r.at === undefined ? 1 : Math.min(1, sp(f, s(r.at))); if (ra <= 0) return null; const isOn = r.on !== undefined && f >= s(r.on); const tg = r.on !== undefined ? k(f, s(r.on), s(r.on) + 6) : 0; const hl = r.hl !== undefined && f >= s(r.hl);
+        return (<div key={i} style={{opacity: ra, transform: `translateX(${(1 - ra) * 60}px)`, background: S.card, borderRadius: 30, padding: '30px 34px', display: 'flex', alignItems: 'center', gap: 24, border: hl ? `4px solid ${S.on}` : '4px solid transparent', boxShadow: hl ? `0 0 40px ${S.on}66` : 'none'}}>
+          <div style={{flex: 1}}><div style={{fontFamily: F, fontSize: 42, fontWeight: 700, color: r.bad ? '#FF5A5A' : S.ink}}>{r.t}</div>{r.sub && <div style={{fontFamily: F, fontSize: 31, color: S.sub, marginTop: 8, lineHeight: 1.3}}>{r.sub}</div>}</div>
+          {r.val && <div style={{fontFamily: F, fontSize: 34, fontWeight: 800, color: r.bad ? '#fff' : S.on, background: r.bad ? '#E5484D' : 'transparent', padding: r.bad ? '10px 22px' : 0, borderRadius: 20}}>{r.val}</div>}
+          {r.on !== undefined && <div style={{width: 120, height: 66, borderRadius: 33, background: isOn ? S.on : '#4A525A', position: 'relative', transition: 'none'}}><div style={{position: 'absolute', top: 7, left: 7 + 54 * tg, width: 52, height: 52, borderRadius: 26, background: isOn ? '#0B1A33' : '#C9D1D9'}} />{f >= s(r.on) - 8 && f < s(r.on) + 14 && <div style={{position: 'absolute', left: 30 + 54 * tg - 50, top: -20, width: 110, height: 110, borderRadius: 55, border: `6px solid ${S.on}`, opacity: 1 - k(f, s(r.on) - 8, s(r.on) + 14), transform: `scale(${0.5 + k(f, s(r.on) - 8, s(r.on) + 14)})`}} />}</div>}
+        </div>); })}
+    </div>
+  </Screen>); };
+
+const R: Record<string, React.FC<{e: El}>> = {settings: Settings, line: Line, bubble: Bubble, typing: Typing, emoji: Emoji, notif: Notif, check: Check, spot: Spot, comment: Comment, follow: Follow, strike: Strike, step: StepT, list: List, counter: Counter, pill: Pill, share: Share, app: App};
 
 export const Eng: React.FC<Spec> = (p) => {
-  loadFonts(); TH = p.theme === 'glass' ? GLASS : p.theme === 'sunset' ? SUNSET : p.theme === 'aurora' ? AURORA : MID; const f = useCurrentFrame(); const t = f / 30;
+  loadFonts(); TH = p.theme === 'glass' ? GLASS : p.theme === 'sunset' ? SUNSET : p.theme === 'aurora' ? AURORA : p.theme === 'cyber' ? CYBER : MID; const f = useCurrentFrame(); const t = f / 30;
   const W = React.useMemo(() => parseWords(p.words), [p.words]); const G = React.useMemo(() => makeGroups(W, p.breaks), [W, p.breaks]);
   let si = 0; p.scenes.forEach((sc, i) => { if (t >= sc.t) si = i; });
   const sc = p.scenes[si]; const f0 = s(sc.t);

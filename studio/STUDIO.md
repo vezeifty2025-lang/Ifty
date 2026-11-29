@@ -2,6 +2,19 @@
 
 Goal: 3 new Hindi/Hinglish student-useful AI/study reels per day for Instagram **beyond.ifty** and Facebook page **ITZ Dynorix AI**, in the "Midnight Minimal" style (black stage, centered kinetic text, chat bubbles, notification cards, recreated app screens, DAY n/30 tag, Hinglish captions at the bottom).
 
+
+## 0. PLATFORM RULES (user, 2026-11-28) — override everything below
+- YouTube + Facebook = Bangla cartoon stories ONLY (3 new per day, Toon engine, section 8).
+- Instagram = Hindi tech-tips reels ONLY (Bunty voice, Hinglish captions). Never cartoons on IG, never tech reels on FB/YT.
+- Buffer org limit: max **10 scheduled posts at a time** (free plan). Schedule the earliest posts first; later ones may need to wait until earlier ones are sent.
+- YouTube: max 2 posts/day. Keep a rolling queue (12:35 + 18:45 slots) and push the 3rd cartoon to the next free day.
+
+## Tools added 2026-11-29
+- Eng element `settings`: {k:'settings', at, app:'android'|'whatsapp'|'sanchar', title, icon?, y, h, rows:[{t, sub?, at?, on?(toggle time), val?, bad?, hl?(highlight time)}]} for phone-settings / WhatsApp / gov-app screens.
+- Eng theme `cyber` (magenta/cyan glass). Themes now: midnight (default), glass, sunset, aurora, cyber.
+- Toon props: bangle, tin (text), karela, diary (multi-line text), phone (text, c); paper accepts `stamp` ('' hides it).
+- Cartoon voice tempo: v3 Bangla comes out 80-90 s raw; compress pauses >0.3 s (keep 0.18 s) and tempo 1.05-1.12 to land under 58 s. Caption timing without whisper: gap-based line alignment (see work scripts in AUDIT notes).
+
 ## 1. Setup (fresh workspace)
 ```bash
 git clone https://github.com/vezeifty2025-lang/Ifty.git ~/ifty && cd ~/ifty/studio
