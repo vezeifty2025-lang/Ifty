@@ -7,7 +7,8 @@ Goal: 3 new Hindi/Hinglish student-useful AI/study reels per day for Instagram *
 - YouTube + Facebook = Bangla cartoon stories ONLY (3 new per day, Toon engine, section 8).
 - Instagram = Hindi tech-tips reels ONLY (Bunty voice, Hinglish captions). Never cartoons on IG, never tech reels on FB/YT.
 - Buffer org limit: max **10 scheduled posts at a time** (free plan). Schedule the earliest posts first; later ones may need to wait until earlier ones are sent.
-- YouTube: max 2 posts/day. Keep a rolling queue (12:35 + 18:45 slots) and push the 3rd cartoon to the next free day.
+- Publish ONLY with Buffer (user, 2026-11-29). Never Metricool.
+- YouTube: Buffer free plan = max 2 Shorts per ROLLING 24 h (paid plan 100). Still make 3 cartoons/day. YouTube slots (researched 2026-11-29, Bangladesh peaks 12-2 pm and 8-10 pm): 13:00 and 20:30 Dhaka, 21:45 only if Buffer allows a 3rd. Queue extra cartoons into the next free slot.
 
 ## Tools added 2026-11-29
 - Eng element `settings`: {k:'settings', at, app:'android'|'whatsapp'|'sanchar', title, icon?, y, h, rows:[{t, sub?, at?, on?(toggle time), val?, bad?, hl?(highlight time)}]} for phone-settings / WhatsApp / gov-app screens.
