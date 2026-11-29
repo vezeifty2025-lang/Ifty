@@ -28,7 +28,7 @@
 - New Toon props: bangle, tin, karela, diary, phone; paper prop `stamp` field.
 
 ### Scheduled (2026-11-29)
-- YouTube queue (Buffer free = 2 per rolling 24 h; new slots 13:00 + 20:30 per user's 2026-11-29 request): Nov 30: bala_bondhok 13:00, officer_chele 20:30; Dec 1: karela_ma 13:00 → free next: Dec 1 20:30, then Dec 2 13:00 + 20:30.
+- YouTube queue (Buffer free = 2 per ROLLING 24 h, so every post must be >24 h after the post two before it): Nov 29 sir_shasti 21:45 (it failed at 12:35 with daily limit: rickshaw 21:34 Nov 28 + trading 08:37 Nov 29 filled the window); Nov 30 bala_bondhok 13:00, officer_chele 21:55; Dec 1 karela_ma 13:10 → next free: Dec 1 after 22:00 (officer+24h), then ~13:15 / ~22:05 daily (shift +5-10 min each day).
 - Facebook today: bala_bondhok 12:40, officer_chele 18:50, karela_ma 21:35.
 - Instagram today: sim_sanchar 14:00 (SIM), theft_lock 19:00 (LOCK), wa_privacy 22:00 (PRIVACY); an older queued IG reel (Instagram 90-min videos) also goes at 20:00.
 - Buffer accepted 11 scheduled posts, so the 10-post org limit was not enforced today.
