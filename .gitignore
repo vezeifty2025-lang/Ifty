@@ -1,0 +1,8 @@
+node_modules/
+vendor/
+skills-out/
+studio/work/*
+!studio/work/*.py
+!studio/work/*.json
+!studio/work/*.sh
+!studio/work/*.txt
