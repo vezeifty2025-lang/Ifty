@@ -20,6 +20,7 @@ import {Apk, APK_FRAMES} from './Apk';
 import {Live, LIVE_FRAMES} from './Live';
 import {Mid, MID_FRAMES} from './Mid';
 import {Eng, ENG_DEFAULT, engMeta} from './Eng';
+import {FaceEdit} from './FaceEdit';
 import {Toon, TOON_DEFAULT, toonMeta} from './Toon';
 import {ReelB, B_FRAMES} from './ReelB';
 import {ReelC, C_FRAMES} from './ReelC';
@@ -189,5 +190,6 @@ export const Root: React.FC = () => (<>
   <Composition id="Punch" component={Punch as any} durationInFrames={40*30} fps={30} width={1080} height={1920} defaultProps={{T:[0.15,5,11,17,23,30],dur:36}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
   <Composition id="IG3" component={IG3 as any} durationInFrames={40*30} fps={30} width={1080} height={1920} defaultProps={{T:[0.15,4,9,15,21,28],dur:34}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
   <Composition id="Viral" component={Viral as any} durationInFrames={60*30} fps={30} width={1080} height={1920} defaultProps={{T:[0.15,3.75,12.63,24.28,36.33,43.28,48.0,55.75],dur:63.12}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
+  <Composition id="FaceEdit" component={FaceEdit as any} durationInFrames={111} fps={30} width={1080} height={1920} defaultProps={{src:"face/f690.mp4",dur:3.7,cropTop:0.14,glow:{x:0.5,y:0.36,r:380},faceY:0.42,phrases:[]}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
   <Composition id="Rules" component={Rules as any} durationInFrames={RULES_DUR * 30} fps={30} width={1080} height={1920} defaultProps={{}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round((props.dur ?? RULES_DUR) * 30)})} />
 </>);
