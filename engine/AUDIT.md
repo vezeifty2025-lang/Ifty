@@ -1,5 +1,13 @@
 # AUDIT (newest first)
 
+## 2026-11-30 (third run, 18:00 Dhaka)
+- Data: Buffer list_posts with metrics, both channels. Still nothing new to rank. The 20 cartoons sent today 09:44-12:00 Dhaka show no metrics yet (Buffer refreshes daily). Facebook still reports reach 0-2 on everything. 40 more cartoons are scheduled for Dec 1.
+- Winners stay the same: Nov 29 single-character absurd-situation stories posted 25-40 min apart (829-1,137 views). Losers: the 10 "Why does..." explainers released in the same minute (1-4 views).
+- Hook lessons used in this batch: line 1 is a concrete paradox with a number ("bought google.com for $12", "rocket flew 37 seconds", "lived 18 months without a head"). Fewer "Why does..." openers. Varied sets and story endings because of the Jul 2026 YouTube templated-content rule.
+- Times: research (Buffer 2026) says US Shorts peak 6-11 pm ET (05:00-10:00 Dhaka) and Facebook peaks weekday mornings ET (17:00-22:00 Dhaka). Dec 1 is already full, so this batch goes to Dec 2. YouTube is clustered 05:00-09:00 plus 20:00-23:30 Dhaka. Facebook is clustered 17:30-21:30 Dhaka.
+- Repo incident: commit c083ec6 (an earlier run) deleted the whole engine/ folder except AUDIT.md. This run restored it from c083ec6^. Future runs: check `git status` for deletions before every commit.
+- Do more: number-first paradox hooks, one clear absurd situation, spaced posts. Do less: same-minute batches, explainer-style "Why does" titles. Re-check the Nov 30 batches after 48 h.
+
 ## 2026-11-30 (second run, batch 2)
 - Built 10 more videos (s11-s20): Lake Peigneur, Apollo 12, Voyager 1, Tic Tac label, Pizza Hut in space, tomato juice, Citicorp Center, Blood Falls, Great Molasses Flood, Cape Hatteras lighthouse. All 1080x1920, 30fps, 55-62s.
 - Scheduled for 2026-12-01 (Dhaka), interleaved with batch 1: YouTube 01:15, 02:45, 04:15, 05:30, 06:30, 07:45, 09:30, 19:00, 22:15, 23:45; Facebook reels 30 min later (last at 23:55).
