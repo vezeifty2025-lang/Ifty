@@ -1,5 +1,10 @@
 # AUDIT (newest first)
 
+## 2026-11-30 (second run, batch 2)
+- Built 10 more videos (s11-s20): Lake Peigneur, Apollo 12, Voyager 1, Tic Tac label, Pizza Hut in space, tomato juice, Citicorp Center, Blood Falls, Great Molasses Flood, Cape Hatteras lighthouse. All 1080x1920, 30fps, 55-62s.
+- Scheduled for 2026-12-01 (Dhaka), interleaved with batch 1: YouTube 01:15, 02:45, 04:15, 05:30, 06:30, 07:45, 09:30, 19:00, 22:15, 23:45; Facebook reels 30 min later (last at 23:55).
+- Lessons: check captions against the voiced text, not the earlier script (Peigneur opener mismatch fixed); Dec 1 now has about 40 posts, so spread future batches across more days.
+
 ## 2026-11-30 (Dhaka) audit by scheduled routine
 Data: Buffer list_posts with metrics, last 7 days, YouTube "Beyond Logic By Ifty" + Facebook "ITZ Dynorix AI". Facebook returns almost no metrics for any post (reach/impressions 0-2), so Facebook can't rank anything yet. YouTube views are the only usable signal and the sample is tiny and young.
 
