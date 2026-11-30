@@ -31,9 +31,14 @@ export const FaceEdit: React.FC<FaceProps> = (p) => {
   const f = useCurrentFrame();
   const {fps, width: W, height: H} = useVideoConfig();
   const t = f / fps;
-  const idx = Math.max(0, p.phrases.findIndex((ph) => t >= ph.start && t < ph.end));
-  const ph = p.phrases[idx] ?? p.phrases[p.phrases.length - 1];
-  const prev = p.phrases[idx - 1];
+  const found = p.phrases.findIndex((ph) => t >= ph.start && t < ph.end);
+  // between captions: keep the last level but show no caption/graphic
+  let last = -1;
+  for (let i = 0; i < p.phrases.length; i++) if (p.phrases[i].start <= t) last = i;
+  const base = p.phrases[Math.max(0, last)] ?? {start: 0, end: 0, level: 3, lines: []};
+  const ph: Phrase = found >= 0 ? p.phrases[found] : {...base, hide: true, graphic: undefined, lines: []};
+  const idx = found >= 0 ? found : last;
+  const prev = found >= 0 ? p.phrases[idx - 1] : undefined;
   const cur = LV[ph.level];
   const pl = LV[prev?.level ?? ph.level];
   // level 4 snaps (4 frames), others ease over 9 frames
@@ -55,9 +60,6 @@ export const FaceEdit: React.FC<FaceProps> = (p) => {
       <AbsoluteFill style={{transform: `translate(${shx}px,${shy}px) scale(${zoom})`, transformOrigin: `50% ${p.faceY * 100}%`}}>
         <OffthreadVideo src={staticFile(p.src)} style={{position: 'absolute', width: W * scaleCrop, height: H * scaleCrop, left: (W - W * scaleCrop) / 2, top: -H * scaleCrop * p.cropTop, objectFit: 'cover',
           filter: `brightness(${g('bri')}) contrast(${g('con')}) saturate(${g('sat')})`}} />
-        {/* extra halo (base layer already has the disc behind the person) */}
-        <div style={{position: 'absolute', left: p.glow.x * W - p.glow.r * pulse, top: p.glow.y * H - p.glow.r * pulse, width: p.glow.r * 2 * pulse, height: p.glow.r * 2 * pulse, borderRadius: '50%',
-          background: `radial-gradient(circle, ${cur.hue} 0%, rgba(255,120,30,0.55) 38%, rgba(194,87,26,0.18) 62%, rgba(0,0,0,0) 72%)`, mixBlendMode: 'screen', opacity: glowA * 0.18, filter: 'blur(18px)'}} />
       </AbsoluteFill>
       {/* warm wash + soft vignette */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(255,140,60,0.10), rgba(255,110,40,0.06) 50%, rgba(40,15,5,0.35))', mixBlendMode: 'soft-light'}} />
@@ -68,7 +70,6 @@ export const FaceEdit: React.FC<FaceProps> = (p) => {
       {ph.level >= 4 && <Sweep lf={f - ph.start * fps} W={W} H={H} />}
       <Graphic ph={ph} f={f} fps={fps} W={W} H={H} />
       {!ph.hide && <Subs ph={ph} f={f} fps={fps} W={W} H={H} lv={cur} />}
-      <Grain f={f} />
       {/* bottom fade */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 62%, rgba(15,6,2,0.45) 100%)', pointerEvents: 'none', zIndex: -0}} />
     </AbsoluteFill>
@@ -125,10 +126,28 @@ const Graphic: React.FC<{ph: Phrase; f: number; fps: number; W: number; H: numbe
     const o = interpolate(lf, [0, 18], [0.9, 0], {extrapolateRight: 'clamp'});
     return <div style={{position: 'absolute', left: W * 0.5 - r, top: H * 0.5 - r, width: r * 2, height: r * 2, borderRadius: '50%', border: '6px solid rgba(255,170,70,1)', opacity: o, boxShadow: '0 0 40px rgba(255,140,40,0.9)'}} />;
   }
+  const [kind, label] = ph.graphic.split(':');
+  const pillStyle = (bg: string, glow: string): React.CSSProperties => ({padding: '18px 34px', borderRadius: 999, background: bg, boxShadow: `0 0 44px ${glow}, inset 0 0 18px rgba(255,255,255,0.18)`, border: '2px solid rgba(255,230,190,0.55)', fontFamily: 'HindSili, Inter', fontSize: 56, color: '#fff8ec', whiteSpace: 'nowrap', textShadow: '0 2px 6px rgba(0,0,0,0.4)'});
+  const wrap = (child: React.ReactNode, side: 'right' | 'left' = 'left') => (
+    <div style={{position: 'absolute', [side]: 60, top: H * 0.15 + Math.sin(lf / 9) * 6, transform: `scale(${s}) rotate(${(1 - s) * (side === 'right' ? -10 : 10)}deg)`, transformOrigin: `${side} center`}}>{child}</div>
+  );
+  if (kind === 'pill') return wrap(<div style={pillStyle('linear-gradient(135deg, rgba(255,138,31,0.95), rgba(194,74,18,0.95))', 'rgba(255,130,40,0.7)')}>{label}</div>);
+  if (kind === 'cash') return wrap(<div style={{...pillStyle('linear-gradient(135deg, rgba(40,190,110,0.95), rgba(10,120,70,0.95))', 'rgba(60,220,130,0.7)'), fontFamily: 'Anton, HindSili', fontSize: 72, letterSpacing: 1}}>{label}</div>);
+  if (kind === 'warn') return wrap(<div style={pillStyle('linear-gradient(135deg, rgba(230,50,40,0.95), rgba(140,20,15,0.95))', 'rgba(255,60,40,0.75)')}>⚠ {label}</div>);
+  if (kind === 'check') return wrap(<div style={pillStyle('linear-gradient(135deg, rgba(255,190,70,0.95), rgba(210,120,20,0.95))', 'rgba(255,190,70,0.7)')}>✓ {label}</div>);
+  if (kind === 'chart') {
+    const pts = [0, 0.15, 0.1, 0.32, 0.27, 0.5, 0.45, 0.72, 0.66, 0.95];
+    const prog = interpolate(lf, [0, 22], [0, 1], {extrapolateRight: 'clamp'});
+    const n = Math.max(1, Math.floor(prog * pts.length));
+    return wrap(
+      <div style={{width: 300, height: 190, borderRadius: 26, padding: 18, background: 'linear-gradient(160deg, rgba(30,18,10,0.85), rgba(60,30,12,0.75))', border: '2px solid rgba(255,190,120,0.5)', boxShadow: '0 0 40px rgba(255,130,40,0.45)', display: 'flex', alignItems: 'flex-end', gap: 8}}>
+        {pts.slice(0, n).map((v, i) => { const up = i === 0 || v >= pts[i - 1]; return <div key={i} style={{flex: 1, height: `${18 + v * 78}%`, borderRadius: 5, background: up ? 'linear-gradient(180deg,#5cf0a0,#16a35a)' : 'linear-gradient(180deg,#ff8a7a,#d23a2a)', boxShadow: up ? '0 0 10px rgba(80,240,150,0.7)' : 'none'}} />; })}
+      </div>);
+  }
   if (ph.graphic === 'question') {
     const bob = Math.sin(lf / 6) * 8;
     return (
-      <div style={{position: 'absolute', right: 90, top: H * 0.17 + bob, width: 190, height: 190, borderRadius: '50%', transform: `scale(${s}) rotate(${(1 - s) * 25}deg)`,
+      <div style={{position: 'absolute', left: 90, top: H * 0.17 + bob, width: 190, height: 190, borderRadius: '50%', transform: `scale(${s}) rotate(${(1 - s) * 25}deg)`,
         background: 'radial-gradient(circle at 30% 25%, rgba(255,255,255,0.35), rgba(255,160,70,0.18) 45%, rgba(120,40,10,0.35))', border: '2px solid rgba(255,200,140,0.6)',
         boxShadow: '0 0 50px rgba(255,130,40,0.55), inset 0 0 30px rgba(255,170,90,0.35)', backdropFilter: 'blur(6px)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
         <span style={{fontFamily: 'Anton', fontSize: 130, color: '#FFE3A0', textShadow: '0 0 30px rgba(255,140,40,1)', marginTop: -6}}>?</span>
