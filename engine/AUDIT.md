@@ -1,0 +1,13 @@
+# AUDIT (newest first)
+
+## 2026-11-30 (Dhaka) audit by scheduled routine
+Data: Buffer list_posts with metrics, last 7 days, YouTube "Beyond Logic By Ifty" + Facebook "ITZ Dynorix AI". Facebook returns almost no metrics for any post (reach/impressions 0-2), so Facebook can't rank anything yet. YouTube views are the only usable signal and the sample is tiny and young.
+
+Winners (YouTube views): Bangla story shorts 28,834 / 9,358 views (Nov 22) are the channel's best ever. English stickman shorts posted individually on Nov 29, 16:37-17:20 UTC: "man jumped, parachute failed, called customer service" 1,137; "escaped prison by becoming ..." 961; "deserted island 1% battery" 982; "broke into most secure bank vault" 829. All were story-twist hooks with a concrete absurd situation in the first sentence.
+Losers: the 10 fact-style cartoons published in ONE batch on Nov 29 at 18:25 UTC got 1-4 views each (Apple 9:41 2, wombat 3, hanoi rats 4, Okene 1, penny 0). Newest batch (Nov 30 03:44-06:00 UTC) had no metrics yet (too fresh) - not judged.
+Hook lessons: (1) the 1,000-view posts opened with a vivid single-character absurd situation; the 1-4 view batch opened with "Why does ..." explainers. (2) Ten uploads at the same minute likely cannibalised each other; the earlier spaced posts did ~250x better. Treat as a hypothesis, n is small.
+Best times: no reliable per-slot data. Best performers went out 16:37-17:20 UTC (= 22:37-23:20 Dhaka = ~11:30-12:20 ET). External evidence (Buffer 2026 study, viewer-local): weekday evenings 7-9pm and Fri/Sat; Facebook midday. So slots now cluster at 23:00 Dhaka (noon ET), 06:00-07:30 Dhaka (7-8:30pm ET) and 20:00 Dhaka (9am ET); dead zone 10:00-18:00 Dhaka (midnight-7am ET) is no longer used.
+Do more: concrete absurd one-person situation + number in line 1; paradox with payoff promised; staggered spaced posting. Do less: "Why does X ..." openers, same-minute batches, posting in 10:00-18:00 Dhaka.
+Policy note: YouTube (Jul 2026) demonetises repetitive template content - vary structure, sets, hooks.
+Caveat: only 5 days of data; re-check after 48 h of views on the Nov 30 batch.
+
