@@ -7,7 +7,7 @@ import {loadFonts} from './kit';
 
 type Wd = [string, string?];
 export type El = {k: string; at: number; [x: string]: any};
-export type Spec = {theme?: string; dur: number; day?: string; series?: string; words: string; breaks: number[]; scenes: {t: number; els: El[]}[]; accent?: string; footer?: string};
+export type Spec = {theme?: string; dur: number; day?: string; series?: string; words: string; breaks: number[]; scenes: {t: number; els: El[]}[]; accent?: string; footer?: string; nocaps?: boolean};
 export const engMeta: CalculateMetadataFunction<Spec> = ({props}) => ({durationInFrames: Math.round((props.dur || 10) * 30) + 15});
 
 const INK = '#F2F2F2', DIM = '#8A8A8A', BG = '#0A0A0B';
@@ -15,7 +15,7 @@ const COL: Record<string, string> = {c: '#3DE0C4', y: '#FFD23F', r: '#FF4D4D', g
 const col = (c?: string) => (c ? COL[c] || c : undefined);
 const F = 'Inter, InterSB, HindSili', M = 'JBMono, monospace';
 const s = (sec: number) => Math.round(sec * 30);
-type Th = {st?: [string, string, string, string]; glass: boolean; surf: string; bord: string; notif: string; head: string; hw: number; hl: string; me: string; shadow: string};
+type Th = {st?: [string, string, string, string]; glass: boolean; surf: string; bord: string; notif: string; head: string; hw: number; hl: string; me: string; shadow: string; warm?: boolean};
 const MID: Th = {glass: false, surf: '#1E1E21', bord: '2px solid rgba(255,255,255,0.06)', notif: 'rgba(38,38,42,0.95)', head: F, hw: 800, hl: '#3DE0C4', me: '#2B7FFF', shadow: '0 20px 50px rgba(0,0,0,0.6)'};
 const GLASS: Th = {glass: true, surf: 'linear-gradient(135deg, rgba(255,255,255,0.16), rgba(255,255,255,0.05))', bord: '2px solid rgba(255,255,255,0.22)', notif: 'linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06))', head: 'Archivo, Inter', hw: 400, hl: '#8FE3FF', me: 'linear-gradient(135deg,#6D5BFF,#B44CFF)', shadow: '0 30px 70px rgba(10,0,40,0.55), inset 0 2px 0 rgba(255,255,255,0.25)'};
 const SUNSET: Th = {...GLASS, st: ['linear-gradient(165deg, #2A0A1F 0%, #5A1430 40%, #7A2E12 75%, #1A0A05 100%)', 'rgba(255,90,90,0.42)', 'rgba(255,170,60,0.34)', 'rgba(255,220,120,0.22)'], hl: '#FFD166', me: 'linear-gradient(135deg,#FF7A45,#FF3D7F)'};
@@ -27,6 +27,7 @@ const ROSE: Th = {...GLASS, st: ['linear-gradient(170deg, #3A0A2C 0%, #8F1F63 45
 const EMERALD: Th = {...GLASS, st: ['linear-gradient(170deg, #031F1A 0%, #0B7355 45%, #04201C 100%)', 'rgba(40,255,170,0.46)', 'rgba(60,200,255,0.38)', 'rgba(220,255,120,0.28)'], hl: '#9CFFD6', me: 'linear-gradient(135deg,#00C98D,#00A3FF)'};
 const GOLD: Th = {...GLASS, st: ['linear-gradient(170deg, #1E1405 0%, #6B430C 45%, #170E03 100%)', 'rgba(255,190,60,0.50)', 'rgba(255,120,60,0.42)', 'rgba(255,240,170,0.30)'], hl: '#FFE08A', me: 'linear-gradient(135deg,#FFB020,#FF6A3D)'};
 const SUNRISE: Th = {...GLASS, st: ['linear-gradient(170deg, #2A0B45 0%, #A32D63 50%, #D9642F 100%)', 'rgba(255,120,90,0.52)', 'rgba(255,190,80,0.44)', 'rgba(255,90,200,0.32)'], hl: '#FFE9A8', me: 'linear-gradient(135deg,#FF7A45,#FF3D7F)'};
+const WARM: Th = {...GLASS, warm: true, surf: 'linear-gradient(135deg, #1c130f, #140d0a)', bord: '1px solid rgba(255,170,110,0.16)', notif: 'linear-gradient(135deg, #1c130f, #140d0a)', hw: 800, hl: '#ff7a2f', me: 'linear-gradient(135deg,#ff7a2f,#c24a12)', shadow: '0 30px 80px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,200,150,0.10)', st: ['linear-gradient(170deg, #0a0605 0%, #120a07 60%, #0a0605 100%)', 'rgba(255,122,47,0.20)', 'rgba(110,50,20,0.55)', 'rgba(255,138,61,0.10)']};
 let TH: Th = MID;
 
 // ---------- stage ----------
@@ -50,9 +51,9 @@ const Stage: React.FC = () => TH.glass ? <GlassStage /> : (<>
   <AbsoluteFill style={{background: 'radial-gradient(ellipse 120% 90% at 50% 50%, transparent 55%, rgba(0,0,0,0.9) 100%)'}} />
 </>);
 const Tags: React.FC<{day: string; series: string; total: number; accent: string}> = ({day, series, total, accent}) => { const f = useCurrentFrame(); return (<>
-  <div style={{position: 'absolute', left: 64, top: 70, fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 3, color: '#fff', background: TH.glass ? 'linear-gradient(135deg,#6D5BFF,#00B7FF)' : accent, padding: '8px 18px', borderRadius: TH.glass ? 30 : 8, boxShadow: TH.glass ? '0 0 30px rgba(109,91,255,0.6)' : 'none', opacity: k(f, 0, 10)}}>{day}</div>
+  <div style={{position: 'absolute', left: 64, top: 70, fontFamily: F, fontWeight: 800, fontSize: 30, letterSpacing: 3, color: '#fff', background: TH.warm ? 'linear-gradient(135deg,#ff7a2f,#c24a12)' : TH.glass ? 'linear-gradient(135deg,#6D5BFF,#00B7FF)' : accent, padding: '8px 18px', borderRadius: TH.glass ? 30 : 8, boxShadow: TH.glass ? '0 0 30px rgba(109,91,255,0.6)' : 'none', opacity: k(f, 0, 10)}}>{day}</div>
   <div style={{position: 'absolute', right: 64, top: 78, fontFamily: F, fontWeight: 800, fontSize: 26, letterSpacing: 5, color: DIM, opacity: k(f, 4, 14)}}>{series}</div>
-  <div style={{position: 'absolute', left: 64, right: 64, top: 136, height: 3, background: 'rgba(255,255,255,0.08)'}}><div style={{width: `${(f / total) * 100}%`, height: '100%', background: TH.glass ? 'linear-gradient(90deg,#6D5BFF,#00D1FF)' : accent}} /></div>
+  <div style={{position: 'absolute', left: 64, right: 64, top: 136, height: 3, background: 'rgba(255,255,255,0.08)'}}><div style={{width: `${(f / total) * 100}%`, height: '100%', background: TH.warm ? 'linear-gradient(90deg,#ff7a2f,#ffb36b)' : TH.glass ? 'linear-gradient(90deg,#6D5BFF,#00D1FF)' : accent}} /></div>
 </>); };
 const Caps: React.FC<{W: [number, string][]; G: [number, number][]}> = ({W, G}) => {
   const f = useCurrentFrame(); const t = f / 30; let i = 0; W.forEach(([a], j) => { if (t >= a - 0.1) i = j; });
@@ -161,7 +162,7 @@ const Settings: React.FC<{e: El}> = ({e}) => { const f = useCurrentFrame(); cons
 const R: Record<string, React.FC<{e: El}>> = {settings: Settings, line: Line, bubble: Bubble, typing: Typing, emoji: Emoji, notif: Notif, check: Check, spot: Spot, comment: Comment, follow: Follow, strike: Strike, step: StepT, list: List, counter: Counter, pill: Pill, share: Share, app: App};
 
 export const Eng: React.FC<Spec> = (p) => {
-  loadFonts(); TH = p.theme === 'royal' ? ROYAL : p.theme === 'ocean' ? OCEAN : p.theme === 'rose' ? ROSE : p.theme === 'emerald' ? EMERALD : p.theme === 'gold' ? GOLD : p.theme === 'sunrise' ? SUNRISE : p.theme === 'glass' ? GLASS : p.theme === 'sunset' ? SUNSET : p.theme === 'aurora' ? AURORA : p.theme === 'cyber' ? CYBER : MID; const f = useCurrentFrame(); const t = f / 30;
+  loadFonts(); TH = p.theme === 'warm' ? WARM : p.theme === 'royal' ? ROYAL : p.theme === 'ocean' ? OCEAN : p.theme === 'rose' ? ROSE : p.theme === 'emerald' ? EMERALD : p.theme === 'gold' ? GOLD : p.theme === 'sunrise' ? SUNRISE : p.theme === 'glass' ? GLASS : p.theme === 'sunset' ? SUNSET : p.theme === 'aurora' ? AURORA : p.theme === 'cyber' ? CYBER : MID; const f = useCurrentFrame(); const t = f / 30;
   const W = React.useMemo(() => parseWords(p.words), [p.words]); const G = React.useMemo(() => makeGroups(W, p.breaks), [W, p.breaks]);
   let si = 0; p.scenes.forEach((sc, i) => { if (t >= sc.t) si = i; });
   const sc = p.scenes[si]; const f0 = s(sc.t);
@@ -170,7 +171,7 @@ export const Eng: React.FC<Spec> = (p) => {
   return (<AbsoluteFill style={{background: BG}}>
     <Stage />
     <AbsoluteFill style={{transform: `scale(${(1.03 - 0.03 * inK) * drift})`, opacity: Math.min(1, inK * 1.5)}}>{sc.els.map((e, i) => { const C = R[e.k]; return C ? <C key={i} e={e} /> : null; })}</AbsoluteFill>
-    <Tags day={p.day ?? 'DAY 1/30'} series={p.series ?? 'STUDY HACKS CHALLENGE'} total={total} accent={p.accent ?? '#FF4D4D'} /><Caps W={W} G={G} />
+    <Tags day={p.day ?? 'DAY 1/30'} series={p.series ?? 'STUDY HACKS CHALLENGE'} total={total} accent={p.accent ?? '#FF4D4D'} />{p.nocaps ? null : <Caps W={W} G={G} />}
     <div style={{position: 'absolute', left: 0, right: 0, top: 1850, textAlign: 'center', fontFamily: F, fontSize: 22, color: DIM}}>{p.footer ?? '@beyond.ifty · app screens recreated for illustration'}</div>
   </AbsoluteFill>);
 };
