@@ -7,3 +7,5 @@ studio/work/*
 !studio/work/*.sh
 !studio/work/*.txt
 studio/public/face/
+engine/out/
+engine/cache/

@@ -1,0 +1,19 @@
+{
+  "name": "engine",
+  "version": "1.0.0",
+  "description": "Pipeline: Three.js (SwiftShader) bakes each set ONCE to a 1512x2688 still (+ optional transparent foreground layer, cached in `cache/sets/`) -> canvas 2D stage draws bg (camera push/pan/tilt/shake/whip/dissolve/flash), 2D bean characters, foreground layer (extra parallax), captions -> JPEG frames piped to ffmpeg (libx264 crf 17, yuv420p) in N parallel Chrome workers -> audio.py (music + ducking + Foley) -> AAC 192k mux.",
+  "main": "bake.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "puppeteer-core": "^25.19.0",
+    "three": "^0.187.0"
+  }
+}
