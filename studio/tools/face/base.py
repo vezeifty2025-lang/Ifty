@@ -25,6 +25,8 @@ c1 = np.array([255,138,31],np.float32); c2 = np.array([194,87,26],np.float32)
 k = np.clip(d,0,1)[...,None]
 col[:] = c1*(1-k)+c2*k
 col = col + (core[...,None]**2)*np.array([0,40,30],np.float32)
+bloom = cv2.GaussianBlur((alpha_base[...,None]*col).astype(np.float32),(0,0),60)*0.55
+side = np.clip(1.6-d,0,1)[...,None]
 LVG = {1:0.45,2:0.65,3:0.8,4:0.95,5:1.0,6:1.0}
 def lvl_at(t):
     for p in spec['phrases']:
@@ -49,10 +51,21 @@ while True:
     t = n/fps
     g = LVG[lvl_at(t)]; g_prev = g if g_prev is None else g_prev+(g-g_prev)*0.18
     a = (alpha_base*g_prev)[...,None]
-    bg = fr*(1-a) + col*a
-    # warm spill of the lamp onto the edge of the person
-    spill = (np.clip(1.25-d,0,1)**2)[...,None]*0.18*g_prev
-    person = fr*(1-spill) + np.minimum(255, fr*np.array([1.18,1.0,0.82]))*spill
+    # moody room: darker + warmer background so the lamp disc pops (tasho look)
+    dim = spec.get('roomDim',0.58)
+    room = fr*dim*np.array([1.0,0.84,0.68],np.float32)
+    bg = room*(1-a) + col*a
+    # bloom of the disc light on the room
+    bg = bg + bloom*g_prev
+    # rim light: warm edge on the person, strongest on the side facing the disc
+    er = cv2.erode(mask_prev,np.ones((15,15),np.uint8))
+    rim = np.clip(mask_prev-er,0,1)
+    rim = cv2.GaussianBlur(rim,(0,0),6)[...,None]*side*1.6*g_prev
+    # person: gentle warm grade + lamp spill
+    spill = (np.clip(1.3-d,0,1)**2)[...,None]*0.22*g_prev
+    person = fr*np.array([1.03,1.0,0.95],np.float32)
+    person = person*(1-spill) + np.minimum(255, fr*np.array([1.22,1.0,0.8]))*spill
+    person = person + rim*np.array([255,150,60],np.float32)
     o = person*M + bg*(1-M)
     enc.stdin.write(np.clip(o,0,255).astype(np.uint8).tobytes()); n+=1
 enc.stdin.close(); enc.wait(); print('frames',n)

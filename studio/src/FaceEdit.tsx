@@ -54,7 +54,7 @@ export const FaceEdit: React.FC<FaceProps> = (p) => {
       {/* video layer, top cropped (removes PiP), zoom anchored on face */}
       <AbsoluteFill style={{transform: `translate(${shx}px,${shy}px) scale(${zoom})`, transformOrigin: `50% ${p.faceY * 100}%`}}>
         <OffthreadVideo src={staticFile(p.src)} style={{position: 'absolute', width: W * scaleCrop, height: H * scaleCrop, left: (W - W * scaleCrop) / 2, top: -H * scaleCrop * p.cropTop, objectFit: 'cover',
-          filter: `brightness(${g('bri')}) contrast(${g('con')}) saturate(${g('sat')}) sepia(0.18)`}} />
+          filter: `brightness(${g('bri')}) contrast(${g('con')}) saturate(${g('sat')})`}} />
         {/* extra halo (base layer already has the disc behind the person) */}
         <div style={{position: 'absolute', left: p.glow.x * W - p.glow.r * pulse, top: p.glow.y * H - p.glow.r * pulse, width: p.glow.r * 2 * pulse, height: p.glow.r * 2 * pulse, borderRadius: '50%',
           background: `radial-gradient(circle, ${cur.hue} 0%, rgba(255,120,30,0.55) 38%, rgba(194,87,26,0.18) 62%, rgba(0,0,0,0) 72%)`, mixBlendMode: 'screen', opacity: glowA * 0.18, filter: 'blur(18px)'}} />
@@ -64,8 +64,11 @@ export const FaceEdit: React.FC<FaceProps> = (p) => {
       <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 42%, rgba(0,0,0,0) 55%, rgba(10,4,2,${ph.level === 1 ? 0.55 : 0.38}) 100%)`}} />
       {/* light leak at turns */}
       <AbsoluteFill style={{background: 'radial-gradient(circle at 85% 15%, rgba(255,170,80,1), rgba(255,120,40,0) 60%)', opacity: flash, mixBlendMode: 'screen'}} />
+      <Dust f={f} W={W} H={H} a={glowA} />
+      {ph.level >= 4 && <Sweep lf={f - ph.start * fps} W={W} H={H} />}
       <Graphic ph={ph} f={f} fps={fps} W={W} H={H} />
       {!ph.hide && <Subs ph={ph} f={f} fps={fps} W={W} H={H} lv={cur} />}
+      <Grain f={f} />
       {/* bottom fade */}
       <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0) 62%, rgba(15,6,2,0.45) 100%)', pointerEvents: 'none', zIndex: -0}} />
     </AbsoluteFill>
@@ -89,10 +92,11 @@ const Subs: React.FC<{ph: Phrase; f: number; fps: number; W: number; H: number; 
             const c = isKey ? lv.keyc : lv.sub;
             const sc = on ? (0.55 + 0.45 * s) * (isKey ? 1.15 : 1) : 0.55;
             return (
-              <span key={wi} style={{display: 'inline-block', margin: '0 0.3em', fontFamily: 'Galada, HindSili', fontSize: fsz, color: c, opacity: on ? 1 : 0.0,
+              <span key={wi} style={{display: 'inline-block', fontFamily: 'Galada, HindSili', fontSize: fsz * (isKey ? 1.08 : 1), opacity: on ? 1 : 0,
                 transform: `scale(${sc}) rotate(${wobble * 0.6}deg) translateY(${wobble}px)`,
-                WebkitTextStroke: '2px rgba(140,52,10,0.9)',
-                textShadow: `0 0 ${isKey ? 34 : 22}px rgba(255,140,40,${isKey ? 0.95 : 0.75}), 0 0 6px rgba(255,170,70,0.8), 0 4px 10px rgba(0,0,0,0.55)`}}>{w.w}</span>
+                backgroundImage: isKey ? `linear-gradient(180deg, #FFF6C8 0%, ${c} 45%, #FF8A1F 100%)` : `linear-gradient(180deg, #FFE2A8 0%, ${c} 50%, #D9661A 100%)`,
+                WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', padding: '0.12em 0.3em', margin: '0 0.02em',
+                filter: `drop-shadow(0 0 ${isKey ? 18 : 10}px rgba(255,140,40,${isKey ? 0.95 : 0.7})) drop-shadow(0 3px 3px rgba(60,20,0,0.85))`}}>{w.w}</span>
             );
           })}
         </div>
@@ -116,13 +120,44 @@ const Graphic: React.FC<{ph: Phrase; f: number; fps: number; W: number; H: numbe
     );
   }
   if (ph.graphic === 'ring') {
+    return null;
     const r = interpolate(lf, [0, 20], [400, 700], {extrapolateRight: 'clamp'});
     const o = interpolate(lf, [0, 18], [0.9, 0], {extrapolateRight: 'clamp'});
     return <div style={{position: 'absolute', left: W * 0.5 - r, top: H * 0.5 - r, width: r * 2, height: r * 2, borderRadius: '50%', border: '6px solid rgba(255,170,70,1)', opacity: o, boxShadow: '0 0 40px rgba(255,140,40,0.9)'}} />;
   }
   if (ph.graphic === 'question') {
     const bob = Math.sin(lf / 6) * 8;
-    return <div style={{position: 'absolute', right: 110, top: H * 0.2 + bob, fontFamily: 'Anton, HindSili', fontSize: 170, color: '#FFD27A', transform: `scale(${s})`, textShadow: '0 0 40px rgba(255,140,40,0.9)'}}>?</div>;
+    return (
+      <div style={{position: 'absolute', right: 90, top: H * 0.17 + bob, width: 190, height: 190, borderRadius: '50%', transform: `scale(${s}) rotate(${(1 - s) * 25}deg)`,
+        background: 'radial-gradient(circle at 30% 25%, rgba(255,255,255,0.35), rgba(255,160,70,0.18) 45%, rgba(120,40,10,0.35))', border: '2px solid rgba(255,200,140,0.6)',
+        boxShadow: '0 0 50px rgba(255,130,40,0.55), inset 0 0 30px rgba(255,170,90,0.35)', backdropFilter: 'blur(6px)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+        <span style={{fontFamily: 'Anton', fontSize: 130, color: '#FFE3A0', textShadow: '0 0 30px rgba(255,140,40,1)', marginTop: -6}}>?</span>
+      </div>
+    );
   }
   return null;
 };
+
+const Dust: React.FC<{f: number; W: number; H: number; a: number}> = ({f, W, H, a}) => (
+  <AbsoluteFill style={{pointerEvents: 'none', mixBlendMode: 'screen'}}>
+    {Array.from({length: 26}).map((_, i) => {
+      const r1 = Math.sin(i * 91.7) * 0.5 + 0.5, r2 = Math.sin(i * 47.3) * 0.5 + 0.5, r3 = Math.sin(i * 13.1) * 0.5 + 0.5;
+      const x = (r1 * W + Math.sin(f / (40 + i) + i) * 30) % W;
+      const y = (H * (1 - ((r2 + f * (0.0006 + r3 * 0.0012)) % 1)));
+      const sz = 3 + r3 * 9;
+      return <div key={i} style={{position: 'absolute', left: x, top: y, width: sz, height: sz, borderRadius: '50%', background: 'rgba(255,190,120,1)', opacity: (0.25 + 0.5 * r1) * a, filter: `blur(${r3 * 2.5}px)`, boxShadow: '0 0 12px rgba(255,150,60,0.9)'}} />;
+    })}
+  </AbsoluteFill>
+);
+
+const Sweep: React.FC<{lf: number; W: number; H: number}> = ({lf, W, H}) => {
+  const x = interpolate(lf, [0, 14], [-W * 0.6, W * 1.2], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  const o = interpolate(lf, [0, 3, 12, 16], [0, 0.55, 0.4, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+  return <div style={{position: 'absolute', left: x, top: -H * 0.1, width: W * 0.45, height: H * 1.2, transform: 'rotate(18deg)', background: 'linear-gradient(90deg, rgba(255,170,80,0), rgba(255,200,130,0.9), rgba(255,170,80,0))', filter: 'blur(30px)', opacity: o, mixBlendMode: 'screen'}} />;
+};
+
+const Grain: React.FC<{f: number}> = ({f}) => (
+  <AbsoluteFill style={{opacity: 0.07, mixBlendMode: 'overlay', pointerEvents: 'none'}}>
+    <svg width="100%" height="100%"><filter id={`gn${f % 6}`}><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={f % 6} /></filter><rect width="100%" height="100%" filter={`url(#gn${f % 6})`} /></svg>
+  </AbsoluteFill>
+);
