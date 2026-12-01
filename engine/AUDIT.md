@@ -1,5 +1,11 @@
 # AUDIT (newest first)
 
+## 2026-12-01 (evening run, 17:50 Dhaka) - NO NEW VIDEOS BUILT
+- Data: Buffer list_posts with metrics (YouTube, last ~10 days, 50 posts). Top: Bangla shorts 29,391 and 9,452 views (Nov 22); English stickman story-twist hooks 1,048-1,205 views (Nov 29-30: parachute failed, prison escape, "alive in court ruled dead", bank vault). Fact-style batch posts and Dec 1 posts have 0-2 reactions so far (too fresh). Facebook still ~0 reach.
+- Decision: next Dhaka day (2026-12-02) already holds 10 scheduled YouTube + 10 scheduled Facebook posts (from the earlier batch). Rule "only add enough to reach 6" = add 0. Nothing rendered, no voice credits spent, no repo files changed besides this entry.
+- Note for the owner: Dec 2 is already ABOVE the 6/day target (10 per channel). Lowest-priority posts could be moved/deleted by hand if 6/day is a hard cap; this run never deletes posts.
+- Repeat of lesson: concrete one-person absurd situation + number in line 1 wins; "Why does..." explainers and same-minute batches lose.
+
 ## 2026-11-30 (third run, 18:00 Dhaka)
 - Data: Buffer list_posts with metrics, both channels. Still nothing new to rank. The 20 cartoons sent today 09:44-12:00 Dhaka show no metrics yet (Buffer refreshes daily). Facebook still reports reach 0-2 on everything. 40 more cartoons are scheduled for Dec 1.
 - Winners stay the same: Nov 29 single-character absurd-situation stories posted 25-40 min apart (829-1,137 views). Losers: the 10 "Why does..." explainers released in the same minute (1-4 views).
