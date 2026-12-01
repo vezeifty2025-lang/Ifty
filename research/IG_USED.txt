@@ -1,3 +1,7 @@
 6  (2026-12-01 ig169_watermark)
 tech 4 (2026-12-01 MoneyPrinterTurbo)
 fresh: OpenScreen (siddharthvaddem/openscreen) 2026-12-01
+tech 5 (2026-12-02 DeepTutor)
+tech 6 (2026-12-02 auto-editor)
+tech 7 (2026-12-02 Postiz)
+fresh-check 2026-12-02: no verified brand-new repo; used bank. next: OpenCut
