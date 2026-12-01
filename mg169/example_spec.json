@@ -1,0 +1,22 @@
+{"duration":54.8,
+"scenes":[
+{"block":"bigtext","start":0,"end":9.9,"label":"Tumhari reel ke kone mein…","lines":[{"text":"*1 chhota LOGO*"},{"text":"= _0 REACH_"}],"card":"End tak dekho — *free fix* milega 👇"},
+{"block":"igreel","start":9.9,"end":16.7,"title":"Instagram ka *apna rule*","sub":"Doosre app ka *watermark* dikha = recommend nahi","inner":"Meri reel 🔥<div style='position:absolute;right:-6px;top:-230px;font-size:20px;background:rgba(255,255,255,.85);color:#111;padding:6px 10px;border-radius:6px'>◉ watermark</div>","counts":[118,2,0,1]},
+{"block":"lock","start":16.7,"end":20.2,"views":"Reels tab / Explore","q":"recommend hogi?","line":"*Nahi* — watermark hai","bottom":"Non-followers tak _pahunchti hi nahi_"},
+{"block":"twocards","start":20.2,"end":27.9,"label":"ye bhi ineligible","title":"Sirf logo nahi… *ye bhi* ❌","cards":["\"Comment *YES*\" wala bait","Bina badlav *repost*"],"at":[20.2,20.3,23.1,25.3]},
+{"block":"bigtext","start":27.9,"end":33.0,"label":"abhi karo ➤","lines":[{"text":"Editor dost ko"},{"text":"*ye reel bhejo* ➤"}],"pill":"usse bhi pata hona chahiye 😅"},
+{"block":"steps","start":33.0,"end":46.0,"label":"free fix","title":"*3 step* fix","items":["Export se pehle *watermark OFF*","Instagram ka free *Edits app* — no watermark","End card *apna khud* ka"],"at":[33.0,33.1,33.4,37.1,42.7],"checks_at":[36.5,42.2,45.3]},
+{"block":"strike","start":46.0,"end":48.6,"small":"rule yaad rakho","before":"Logo","struck":"rakho","after":"hatao","pill":"reach wapas ✅"},
+{"block":"follow","start":48.6,"end":50.7,"handle":"@beyond.ifty","line":"Aise aur *rules* ke liye follow"},
+{"block":"teaser","start":50.7,"end":54.8,"line":"Reach girane wali *doosri galti*","pre":"Part","part":"2"}
+],
+"caps":[
+[0,2.5,"Tumhari reel ke kone mein ek chhota *logo*"],[2.5,5.3,"jo use kabhi *viral* nahi hone dega"],[5.9,9.8,"End tak dekho — *free tarika* bataunga"],
+[10.3,12.0,"Instagram ka *apna rule* hai"],[12.0,16.5,"doosre app ka *watermark* = recommend nahi"],
+[16.9,20.1,"matlab *non-followers* tak pahunchti hi nahi"],
+[20.2,22.2,"Aur sirf logo nahi…"],[23.1,25.0,"*\"comment YES\"* jaisa engagement bait"],[25.3,27.7,"aur bina badlav ki *repost* bhi!"],
+[28.1,30.2,"Apne *editor dost* ko ye reel bhejo"],[30.2,32.3,"usse bhi *pata* hona chahiye!"],
+[33.4,37.0,"1: export se pehle *watermark off*"],[37.1,42.3,"2: free *Edits app* — watermark nahi aata"],[42.7,45.9,"3: *end card* apna khud ka"],
+[46.2,48.6,"Logo hatao, *reach* wapas lao!"],
+[48.6,50.7,"Aise aur rules ke liye *follow* karo"],[50.7,54.6,"*Part 2*: reach girane wali doosri galti"]
+]}
