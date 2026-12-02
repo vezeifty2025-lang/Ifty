@@ -5,3 +5,7 @@ tech 5 (2026-12-02 DeepTutor)
 tech 6 (2026-12-02 auto-editor)
 tech 7 (2026-12-02 Postiz)
 fresh-check 2026-12-02: no verified brand-new repo; used bank. next: OpenCut
+tech 8 (2026-12-04) LocalSend
+tech 9 (2026-12-04) OpenCut
+tech 10 (2026-12-04) Upscayl
+fresh-check 2026-12-03: no verified brand-new repo/tool found via search; used bank. next: pyVideoTrans, Maya 2 Native
