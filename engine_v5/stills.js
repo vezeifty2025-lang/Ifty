@@ -1,0 +1,7 @@
+const p=require('/home/claude/batch3/engine/node_modules/puppeteer-core'),http=require('http'),fs=require('fs'),path=require('path');
+const srv=http.createServer((q,r)=>{const fp=path.join('/home/claude/bus',q.url.split('?')[0]);fs.readFile(fp,(e,d)=>{if(e){r.writeHead(404);r.end();return}r.writeHead(200,{'content-type':fp.endsWith('.js')?'text/javascript':'text/html'});r.end(d)})}).listen(8420,async()=>{
+ const b=await p.launch({executablePath:'/usr/bin/google-chrome',headless:'new',args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+ const pg=await b.newPage();pg.on('pageerror',e=>console.log('ERR',e.message));pg.on('console',m=>{if(/rror|arn/.test(m.text()))console.log('C',m.text().slice(0,200))});
+ await pg.setViewport({width:700,height:1200});await pg.goto('http://localhost:8420/test.html');await pg.waitForFunction('window.__ready',{timeout:120000});
+ for(const t of process.argv.slice(2).map(Number)){const d=await pg.evaluate(t=>{window.__seek(t);return document.getElementById('composite-canvas').toDataURL('image/jpeg',.85)},t);fs.writeFileSync('/home/claude/bus/s_'+t+'.jpg',Buffer.from(d.split(',')[1],'base64'))}
+ await b.close();srv.close()});
