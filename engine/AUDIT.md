@@ -1,5 +1,15 @@
 # AUDIT (newest first)
 
+## 2026-12-02 (evening run, Dhaka) - 6 NEW v5 cartoons for 2026-12-03
+- Data: Buffer list_posts with metrics, YouTube sent posts 25 Nov - 2 Dec (49 posts, 10,775 views, 173 likes, 4 comments, 1.64% eng.). Facebook same window: 58 posts, reach 42, impressions 51, 0 reactions (still no usable signal).
+- Winners (YouTube views): Bangla stories 1,206 / 1,031 / 669; English one-person absurd-situation stories 1,207 (parachute failed), 1,168 (prison escape), 1,146 (alive in court, ruled dead), 1,049 (bank vault), 1,022 (island 1% battery). All 38-59 s. Likes 15-24 each.
+- Flops: the 29 Nov 18:25 UTC same-minute fact batch (1-28 views; penny 2, wombat 2, Apple 9:41 4, Okene 8), 'Why does...' explainers, and 30 Nov-1 Dec fact titles (22-120 views, best: octopus hearts 120). McDonald's Monopoly 2, Pepsi jet 1, Hubble/rocket-style space-error stories 1-4.
+- Hours: best performer of all English posts, 1,146 views, went out at 04:00 UTC (10:00 Dhaka = 11 pm ET), so the old 'dead zone 10:00-18:00 Dhaka' rule is NOT supported by data; 15:45-17:20 UTC (21:45-23:20 Dhaka) also won. 04:45 UTC 465 views, 05:15 UTC 107. Spacing (25-40 min or more) mattered more than the hour. n is small.
+- Length: no signal inside 38-59 s. The 2 Dec v5 shorts (school bus yellow, airplane windows, Eiffel summer; 17-21 s) had not published yet at audit time, so there are no numbers for the 15-25 s format.
+- Decision for 3 Dec: number-first or absurd-ownership hooks ('17 submarines', '$800 for 10% of Apple', 'sold the Eiffel Tower twice', bombs made of bats), 6 distinct stories, 2 h+ gaps, strongest (Apple $800) at 23:30 Dhaka. Slots: 02:30, 06:30, 09:30, 19:00, 21:15, 23:30 (US afternoon/evening plus the one proven 10:00-Dhaka-type window).
+- Do more: concrete person + number in line 1. Do less: same-minute batches, 'Why does' openers, plain explainers.
+
+
 ## 2026-12-01 (evening run, 17:50 Dhaka) - NO NEW VIDEOS BUILT
 - Data: Buffer list_posts with metrics (YouTube, last ~10 days, 50 posts). Top: Bangla shorts 29,391 and 9,452 views (Nov 22); English stickman story-twist hooks 1,048-1,205 views (Nov 29-30: parachute failed, prison escape, "alive in court ruled dead", bank vault). Fact-style batch posts and Dec 1 posts have 0-2 reactions so far (too fresh). Facebook still ~0 reach.
 - Decision: next Dhaka day (2026-12-02) already holds 10 scheduled YouTube + 10 scheduled Facebook posts (from the earlier batch). Rule "only add enough to reach 6" = add 0. Nothing rendered, no voice credits spent, no repo files changed besides this entry.
