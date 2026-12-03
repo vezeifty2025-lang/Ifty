@@ -1,5 +1,14 @@
 # Instagram audit log (@beyond.ifty), newest on top
 
+## 2026-12-04 (for posts on 2026-12-05)
+Window: 2026-11-27 to 2026-12-04 (67 sent posts, 65 with metrics). Metrics lag about a day.
+- 16:9 (/mg169/): 6 sent, avg 58 views (median 58), reach 297 total, 0 shares, 1 save, avg watch 3.2 s (4 measured). Best 16:9: watermark tip 118 views, OpenScreen 114, auto-editor 111; MoneyPrinterTurbo 5 views (13:30 slot, probably not pushed). DeepTutor and Postiz not measured yet.
+- 9:16: 61 sent, median 124 views, avg 225, 120 shares, 165 saves, avg watch 4.8 s. Top: exam-pain NotebookLM 1620 views / 29 shares / 38 saves (11-27 21:21), Bangla study-trick 1437 views / 30 saves, phone-snatch lock tip 1229 views / 46 shares / 33 saves.
+- Worked: student/exam or personal-pain hook plus a payoff, real tool name, share CTA aimed at one friend. 16:9 has not yet beaten 9:16 (about half the views, shorter watch time).
+- Choice for 12-05: student hook first (Google AI Plus free year, deadline 31 Dec), then two creator tools (pyVideoTrans dubbing, Maya 2 Native voice). Honest limitation in each. Zeo voice 51-53 s.
+- Slots (Dhaka): 13:30 pyVideoTrans, 16:30 Maya 2 Native, 19:30 Google AI Plus (strongest, student hook). 22:00 dropped (weak slot in earlier audits).
+- Fresh check 12-04: trending repos found (MiniMind, CLI-Anything, Superpowers) but no verified brand-new student/creator tool; MiniMind used as the Part 2 teaser and kept for a later video.
+
 ## 2026-12-03 (for posts on 2026-12-04)
 Window: 2026-11-26 to 2026-12-03 (66 sent posts with metrics). Buffer metrics lag about a day.
 - 16:9 (/mg169/): 2 measured so far (12-01 22:00 watermark: 112 views, reach 105, 0 shares; 12-02 13:00 screen-recording tip: 49 views, reach 33). Median 80 views, avg watch 4.2 s, 0 shares/saves. The 12-02 tech batch (MoneyPrinterTurbo, DeepTutor, auto-editor, Postiz, OpenScreen) is not measured yet, too fresh to judge.
