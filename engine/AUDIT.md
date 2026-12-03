@@ -1,5 +1,14 @@
 # AUDIT (newest first)
 
+## 2026-12-03 (evening run, Dhaka) - 6 NEW v5 cartoons for 2026-12-04
+- Data: Buffer list_posts with metrics, YouTube "Beyond Logic By Ifty", sent posts 26 Nov - 3 Dec (58 posts, 17,358 views, 235 likes). Facebook still reports no usable reach, so only YouTube ranks anything. The 3 Dec v5 batch (AAirpass, bat bombs, space pen) had 0 views at audit time (too fresh).
+- Winners (views): v5 airplane windows 1,281 (19 s, 20:45 Dhaka), v5 school bus yellow 1,213 (21 s, 19:30 Dhaka) - both 15-25 s everyday-curiosity hooks ("Ever notice...", "Why are ... always the same"). Older English stories 1,000-1,207 (parachute, prison escape, alive in court, bank vault, island battery), appendicitis surgeon 1,019, rocks 1,002, google.com 962, Bangla stories 1,251 / 1,029 / 670.
+- Flops: v5 Eiffel summer 73 (mild trivia, no person/number/stakes, 21:45 Dhaka), Hubble 5, 'one number destroys a rocket' 16, Pepsi jet 1, McDonald's 2, same-minute 29 Nov fact batch 1-29, 'Why does...' explainers 2-120.
+- Hours (UTC, n small): 14:45 = 1,281; 13:30 = 1,213; 03:00 = 1,019; 17:30 = 1,002; 00:00 = 962 vs 15:45 = 73; 14:00 = 16; 16:30 = 5. Hour alone does not decide it, topic does; spacing 2 h+ kept.
+- Length: the two 19-21 s v5 shorts out-viewed most 45-60 s posts, so 15-25 s is confirmed fine (this batch is 22-25 s).
+- Decision for 4 Dec: person or object + number in line 1, a clear paradox, no mild trivia: Bitcoin pizza (10,000 BTC), Kinder egg ban, maple syrup heist ($18M), Onoda (29 years), Gangnam Style vs the 32-bit counter, Roy Sullivan (7 lightning strikes). Slots (Dhaka): 07:30, 10:30, 13:30, 19:30, 21:45, 23:30; strongest (pizza) at 23:30. 19:30 and 20:45 style evening slots kept because the two winners went out there.
+- Do more: everyday curiosity or person+number paradox, 15-25 s. Do less: mild trivia without stakes, space/rocket-error stories, "Why does" openers.
+
 ## 2026-12-02 (evening run, Dhaka) - 6 NEW v5 cartoons for 2026-12-03
 - Data: Buffer list_posts with metrics, YouTube sent posts 25 Nov - 2 Dec (49 posts, 10,775 views, 173 likes, 4 comments, 1.64% eng.). Facebook same window: 58 posts, reach 42, impressions 51, 0 reactions (still no usable signal).
 - Winners (YouTube views): Bangla stories 1,206 / 1,031 / 669; English one-person absurd-situation stories 1,207 (parachute failed), 1,168 (prison escape), 1,146 (alive in court, ruled dead), 1,049 (bank vault), 1,022 (island 1% battery). All 38-59 s. Likes 15-24 each.
