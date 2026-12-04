@@ -13,3 +13,7 @@ tech 11 (2026-12-05) Google AI Plus student offer (India, redeem by 31 Dec)
 tech 12 (2026-12-05) pyVideoTrans
 tech 13 (2026-12-05) Maya 2 Native
 fresh-check 2026-12-04: no verified brand-new tool; next: MiniMind (jingyaogong/minimind), Windows 11 Cloud Rebuild, WhatsApp scheduled messages
+tech 14 (2026-12-06) WhatsApp scheduled messages
+tech 15 (2026-12-06) Windows 11 Cloud Rebuild
+tech 16 (2026-12-06) Android 17 QPR2 custom colors + status bar
+fresh-check 2026-12-05: December Android Drop (7 features) = next Part 2; GitHub repos unverifiable this run (fetch blocked)

@@ -1,5 +1,15 @@
 # Instagram audit log (@beyond.ifty), newest on top
 
+
+## 2026-12-05 (for posts on 2026-12-06)
+Window: 2026-11-28 to 2026-12-05 (last 25 sent posts read with metrics; Buffer metrics lag about a day).
+- 16:9 (/mg169/): 9 measured. Views 196 (LocalSend, 2 shares, 5 saves, reach 164), 119, 119, 117, 115, 7, 3, 3 (the last 3 came from the old 22:00 and 16:00 UTC slots, 22:00 Dhaka). Avg about 85 views, 2 shares, 9 saves in total. The 13:30 Dhaka slot is the only one that repeatedly reaches 115-196 views.
+- 9:16 (same window, growth-tip batch of 11-30/12-01): 15 posts, 47-137 views (median about 118), 3 shares total, 0-2 saves each. 16:9 tech now matches or beats the old growth-tip reels, and LocalSend (daily-pain hook plus real tool) is the best 16:9 so far (196 views).
+- 22:00 Dhaka slot is dead (3 and 3 views): dropped again. 13:30 works. Evening 19:30 and 16:30 kept.
+- Choice for 12-06: pain-point hook, verified feature, one honest limitation each. Topics: WhatsApp scheduled messages (Android rollout, strongest, 19:30), Windows 11 Cloud Rebuild (13:30), Android 17 QPR2 custom colors and status bar (16:30).
+- Fresh check 12-05: December Android Drop (7 features, 12-01) and WhatsApp scheduled messages (rolling out since late Nov) confirmed by several outlets. GitHub repos could NOT be verified this run (GitHub and github.com fetches were blocked in the scheduled session), so no repo video today; MiniMind, Velorn and scrcpy stay in the bank.
+- Zeo voice 44-54 s (two a little over 50 s).
+
 ## 2026-12-04 (for posts on 2026-12-05)
 Window: 2026-11-27 to 2026-12-04 (67 sent posts, 65 with metrics). Metrics lag about a day.
 - 16:9 (/mg169/): 6 sent, avg 58 views (median 58), reach 297 total, 0 shares, 1 save, avg watch 3.2 s (4 measured). Best 16:9: watermark tip 118 views, OpenScreen 114, auto-editor 111; MoneyPrinterTurbo 5 views (13:30 slot, probably not pushed). DeepTutor and Postiz not measured yet.
