@@ -1,5 +1,14 @@
 # AUDIT (newest first)
 
+## 2026-12-04 (evening run, Dhaka) - 6 NEW v5 cartoons for 2026-12-05
+- Data: Buffer list_posts with metrics, YouTube "Beyond Logic By Ifty", sent posts 27 Nov - 4 Dec (63 posts, 16,705 views, 228 likes). Facebook same window: 73 posts, reach 1,073, impressions 1,288, 4 reactions, 0 shares (still no usable ranking). The 3-4 Dec v5 batches are too fresh (0-31 views so far).
+- Winners (YouTube views): v5 airplane windows 1,373 (19 s, 20:45 Dhaka), v5 school bus yellow 1,241 (19:30 Dhaka), English one-person absurd stories 1,208 / 1,180 / 1,146 / 1,049 / 1,033 (parachute, prison escape, alive in court, bank vault, island battery), appendicitis surgeon 1,029, rocks 1,019, google.com 967, Bangla stories 1,320 / 1,030 / 673.
+- Flops: v5 Eiffel summer 74 (mild trivia), Hubble 8, 'one number destroys a rocket' 16, Pepsi jet 1, McDonald's 2, same-minute 29 Nov fact batch 1-29, 3 Dec person+number batch 18-31 after ~1 day (AAirpass 31, Pepsi submarines 20, Lustig 18; not final).
+- Hours (Dhaka): 20:45 = 1,373; 19:30 = 1,241; 21:45 = 1,320 (Bangla); 22:37-23:20 = 1,033-1,208; 10:00 = 1,146; 09:00 = 1,029; 23:30 = 1,019; 21:45 (Eiffel) = 74, so topic beats hour. Length: 15-25 s v5 shorts hold up against 40-60 s ones.
+- Decision for 5 Dec: everyday-curiosity or one-object paradox with a plain-words payoff (train 20 s early apology, stolen Mona Lisa, Pringles can burial, fake London houses, thrown-away hard drive, Fanta origin), 18-25 s, no like/subscribe line. Slots (Dhaka): 10:30, 13:30, 19:30, 21:45, 23:30, 01:30; strongest (Mona Lisa) at 23:30; 19:30 and 21:45 kept because the two best v5 posts went out there.
+- Do more: "Ever notice / how can X be true" hooks, one clear object or person, spaced posts. Do less: mild trivia, space-error stories, number-only hooks without a visible paradox.
+- Verification: each story checked against 2+ opened sources (Wikipedia, NPR copy, J-CAST, The Week, History.com, Snopes, Time, Atlas Obscura, urban75, ITV, Forbes AU); disputed items softened (Mona Lisa entry timing and "smock", Leinster Gardens "painted windows", Howells current value, Fanta country count dropped).
+
 ## 2026-12-03 (evening run, Dhaka) - 6 NEW v5 cartoons for 2026-12-04
 - Data: Buffer list_posts with metrics, YouTube "Beyond Logic By Ifty", sent posts 26 Nov - 3 Dec (58 posts, 17,358 views, 235 likes). Facebook still reports no usable reach, so only YouTube ranks anything. The 3 Dec v5 batch (AAirpass, bat bombs, space pen) had 0 views at audit time (too fresh).
 - Winners (views): v5 airplane windows 1,281 (19 s, 20:45 Dhaka), v5 school bus yellow 1,213 (21 s, 19:30 Dhaka) - both 15-25 s everyday-curiosity hooks ("Ever notice...", "Why are ... always the same"). Older English stories 1,000-1,207 (parachute, prison escape, alive in court, bank vault, island battery), appendicitis surgeon 1,019, rocks 1,002, google.com 962, Bangla stories 1,251 / 1,029 / 670.
