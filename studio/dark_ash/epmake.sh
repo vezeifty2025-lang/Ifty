@@ -12,7 +12,7 @@ cd /home/claude/work/sr
 DUR=$(python3 -c "import json;print(round(json.load(open('specs_ep$N.json'))['dur']*30))")
 i=0; rm -f /tmp/ep${N}_*.mp4
 while [ $i -lt $DUR ]; do e=$((i+899)); [ $e -ge $DUR ] && e=$((DUR-1))
-  npx remotion render src/index.ts Ash /tmp/ep${N}_$(printf %05d $i).mp4 --props=specs_ep$N.json --frames=$i-$e --crf=14 --muted --concurrency=2 --log=error
+  npx remotion render src/index.ts Ash /tmp/ep${N}_$(printf %05d $i).mp4 --props=specs_ep$N.json --frames=$i-$e --crf=14 --muted --concurrency=1 --log=error
   i=$((e+1)); done
 ls /tmp/ep${N}_*.mp4 | sed "s#^#file '#;s#\$#'#" > /tmp/ep${N}_list.txt
 ffmpeg -v error -y -f concat -safe 0 -i /tmp/ep${N}_list.txt -c copy /tmp/ep${N}_raw.mp4
