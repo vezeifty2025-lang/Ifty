@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Aarav ki Kahani – EP 1</title>
+<style>html,body{margin:0;background:#000}canvas{display:block;width:100%;max-width:540px;margin:auto}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="ct2.js"></script>
+<script>
+const WORDS = %%WORDS%%;
+const SECS = %%SECS%%;
+const wt = (sec, w, n = 0) => { const m = WORDS.filter(x => x.sec === sec && x.w.replace(/[^A-Z0-9₹,%:-]/g, '').startsWith(w)); return (m[n] || m[0] || { s: SECS[sec][0] }).s; };
+const SS = i => i === 0 ? 0 : SECS[i][0] - .12;  // section start (cut slightly before speech)
+const DUR = SECS[12][1] + 1.0;
+const AR = o => Object.assign({ who: 'aarav' }, o);
+const crashScreen = (prog, glow) => (c, x, y, w, h, t) => chartPanel(c, x, y, w, h, prog, 'crash', t);
+const shots = [];
+const add = (s, e, o) => shots.push(Object.assign({ s, e }, o));
+
+// ---- 0 HOOK ----
+add(0, wt(0, 'SIRF'), { cam: [540, 600, 1.0, 540, 640, 1.12], grade: 'rgba(255,40,60,.35)', draw(c, lt, t) {
+  bedroom(c, t, { laptop: false, lampA: .1 }); c.fillStyle = 'rgba(40,0,10,.45)'; c.fillRect(0, 0, W, H);
+  glow(c, 540, 700, 700, '#ff3046', .4);
+  person(c, 540, 1900, 2.35, AR({ mood: 'shocked', pose: 'idle', look: 0, lookY: .4, sweat: true, rim: '#ff4a5a', shockLines: lt > .3 }), t);
+  hero(c, '10 MINUTE', 540, 300, { lt: lt - .15, size: 170, grad: REDG, glow: '#ff2a40' }); } });
+add(wt(0, 'SIRF'), wt(0, 'AUR'), { tr: 'flash', cam: [540, 1000, 1.0, 500, 1060, 1.12], grade: 'rgba(255,40,60,.3)', draw(c, lt, t) {
+  bedroom(c, t, { screen: crashScreen(1), screenGlow: '#ff3046', lampA: .15, clock: [11, 58] });
+  person(c, 640, 1560, 1.0, AR({ mood: 'sad', pose: 'headhold', sit: 'chair', tear: true, rim: '#ff4a5a', headDown: 8 }), t);
+  hero(c, '₹25,000', 540, 360, { lt: lt - .1, size: 150, grad: GOLD, strike: true });
+  if (lt > 1.2) hero(c, '₹0', 540, 560, { lt: lt - 1.2, size: 190, grad: REDG, glow: '#ff2a40' }); } });
+add(wt(0, 'AUR'), SS(1), { tr: 'dip', cam: [540, 960, 1.02, 540, 940, 1.1], draw(c, lt, t) {
+  studio(c, t); glow(c, 540, 1000, 600, B.amber, .25);
+  person(c, 540, 1800, 1.35, AR({ mood: 'worried', pose: 'think', look: -.6, rim: B.amber }), t);
+  hero(c, 'ASLI GALTI', 540, 330, { lt: lt - .2, size: 160, grad: GOLD, glow: '#ffb83d' });
+  hero(c, '?', 860, 560, { lt: lt - .6, size: 220, color: '#fff', rot: .15 });
+  tag(c, 'END MEIN BATAUNGA 👇', 450, 560, { lt: lt - 1.2, theme: 'white', rot: -.06, size: 40 }); } });
+
+// ---- 1 INTRO ----
+add(SS(1), wt(1, 'MAHINE'), { tr: 'flash', cam: [540, 1100, 1.0, 540, 1060, 1.08], draw(c, lt, t) {
+  town(c, t); person(c, 540, 1780, 1.25, AR({ mood: 'happy', pose: lt < 1.5 ? 'wave' : 'hips', poseFrom: lt < 1.5 ? 'idle' : 'wave', poseW: lt < 1.5 ? lt / .3 : (lt - 1.5) / .35, rim: '#fff0c0' }), t);
+  tag(c, 'AARAV', 270, 470, { lt: lt - .1, theme: 'gold', rot: -.08, size: 56 });
+  tag(c, '23 SAAL', 820, 560, { lt: lt - .8, theme: 'white', rot: .06 });
+  tag(c, 'CHHOTA SHEHAR', 300, 680, { lt: lt - 1.5, theme: 'white', rot: -.04 });
+  tag(c, 'BADE SAPNE ✨', 780, 800, { lt: lt - 2.6, theme: 'gold', rot: .05 }); } });
+add(wt(1, 'MAHINE'), SS(2), { cam: [540, 960, 1.0, 540, 900, 1.1], draw(c, lt, t) {
+  town(c, t); c.fillStyle = 'rgba(0,0,0,.45)'; c.fillRect(0, 0, W, H);
+  phoneUI(c, 240, 330, 600, 1050, 'sms', lt - .2, t);
+  if (lt > 1.6) moneyRain(c, t, 10, .8); } });
+
+// ---- 2 TELEGRAM ----
+add(SS(2), wt(2, 'GOLD'), { tr: 'dip', cam: [700, 1150, 1.0, 760, 1120, 1.12], draw(c, lt, t) {
+  bedroom(c, t, { screen: (c, x, y, w, h) => { c.fillStyle = '#0b1220'; c.fillRect(x, y, w, h); }, screenGlow: '#223', lampA: .25, clock: [11, 45] });
+  person(c, 820, 1480, .95, AR({ mood: lt > 2.2 ? 'shocked' : 'tired', pose: 'phone', prop: 'phone', sit: 'chair', look: -.2, lookY: .3, rim: '#5eb5f7' }), t);
+  if (lt > 2.0) tag(c, '🔔 NEW MESSAGE', 760, 820, { lt: lt - 2.0, theme: 'dark', size: 40 });
+  hero(c, '11:45 PM', 760, 640, { lt: lt - .2, size: 110, color: '#cfe3ff' }); } });
+add(wt(2, 'GOLD'), SS(3), { tr: 'flash', cam: [540, 900, 1.0, 540, 860, 1.12], draw(c, lt, t) {
+  c.fillStyle = '#05070c'; c.fillRect(0, 0, W, H); glow(c, 540, 900, 800, '#2b5278', .5);
+  phoneUI(c, 170, 230, 740, 1300, 'chat', lt, t, { msgs: [{ text: 'GOLD KAL PAKKA UP 🚀', sub: '11:45 PM  •  100% SURE', at: .1 }, { text: 'FULL LOT LAGAO!! 💰', sub: '11:46 PM  •  VIP ONLY', at: wt(2, 'FULL') - wt(2, 'GOLD') }, { text: 'Jo nahi lega, pachtayega 😎', sub: '11:46 PM', at: wt(2, 'LAGAO') - wt(2, 'GOLD') + .3, size: 42, h: 150 }, { text: '✅ 3,214 log already IN', sub: '11:47 PM', at: wt(2, 'LAGAO') - wt(2, 'GOLD') + .9, size: 42, h: 150 }] }); } });
+
+// ---- 3 DREAM ----
+add(SS(3), wt(3, 'ZINDAGI'), { tr: 'dip', cam: [540, 900, 1.05, 540, 860, 1.12], draw(c, lt, t) {
+  bedroom(c, t, { laptop: false, lampA: .3, clock: [11, 47] }); glow(c, 540, 700, 700, '#ffd27a', .25);
+  person(c, 360, 1960, 1.9, AR({ mood: 'dreamy', pose: 'think', look: .7, lookY: -.6, rim: '#ffd27a' }), t);
+  thought(c, 720, 520, 250, lt - .3, (c, r) => { c.fillStyle = '#fff6dd'; c.fillRect(-r * 2, -r, r * 4, r * 2);
+    if (lt > wt(3, 'BIKE') - SS(3) - .1) bike(c, -110, 10, 1.1 * back((lt - (wt(3, 'BIKE') - SS(3))) / .35));
+    if (lt > wt(3, 'PHONE') - SS(3) - .1) giftPhone(c, 140, 10, 1.3 * back((lt - (wt(3, 'PHONE') - SS(3))) / .35));
+    if (lt > .5) { c.fillStyle = B.amber2; c.font = `56px ${FH}`; c.textAlign = 'center'; c.fillText('BAS EK TRADE...', 0, -95); } }); } });
+add(wt(3, 'ZINDAGI'), SS(4), { tr: 'flash', cam: [540, 1000, 1.0, 540, 980, 1.08], draw(c, lt, t) {
+  dreamBg(c, t); moneyRain(c, t, 28, 1);
+  person(c, 540, 1760, 1.3, AR({ mood: 'happy', pose: 'cheer', poseFrom: 'idle', poseW: lt / .3, rim: '#fff' }), t);
+  hero(c, 'ZINDAGI BADAL!', 540, 400, { lt: lt - .1, size: 140, grad: GOLD, glow: '#fff1b0' }); } });
+
+// ---- 4 ALL IN ----
+add(SS(4), wt(4, 'NA'), { tr: 'dip', cam: [540, 860, 1.0, 540, 820, 1.08], draw(c, lt, t) {
+  laptopClose(c, t, (c, x, y, w, h, t) => { chartPanel(c, x, y, w, h * .55, .3, 'up', t);
+    c.fillStyle = '#101826'; c.fillRect(x, y + h * .55, w, h * .45); c.fillStyle = '#8fa3bb'; c.font = `700 34px ${FB}`; c.textAlign = 'left'; c.fillText('ORDER · GOLD', x + 50, y + h * .62);
+    c.fillStyle = '#fff'; c.font = `90px ${FH}`; c.fillText('LOT: FULL  ₹25,000', x + 50, y + h * .72);
+    const press = lt > 1.6 ? 1 - .08 * Math.max(0, 1 - Math.abs(lt - 1.75) / .15) : 1; c.save(); c.translate(x + w / 2, y + h * .86); c.scale(press, press);
+    c.fillStyle = lt > 1.75 ? '#1fbf62' : B.green; c.shadowColor = B.green; c.shadowBlur = lt > 1.75 ? 60 : 20; rr(c, -360, -80, 720, 160, 40); c.fill(); c.shadowBlur = 0; c.fillStyle = '#04140a'; c.font = `96px ${FH}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(lt > 1.75 ? 'BOUGHT ✓' : 'BUY ALL IN', 0, 6); c.restore();
+    // cursor
+    const cx = lerp(x + w * .85, x + w * .55, eo(lt / 1.5)), cy = lerp(y + h * .62, y + h * .87, eo(lt / 1.5)); c.fillStyle = '#fff'; c.strokeStyle = '#000'; c.lineWidth = 3; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + 30, cy + 70); c.lineTo(cx + 44, cy + 44); c.lineTo(cx + 74, cy + 40); c.closePath(); c.fill(); c.stroke(); }, B.green);
+  hero(c, 'ALL IN', 540, 180, { lt: lt - .1, size: 150, grad: GOLD, glow: '#ffb83d' }); } });
+add(wt(4, 'NA'), SS(5), { tr: 'redflash', shake: lt => lt < .3 ? 1 : 0, cam: [540, 820, 1.0, 540, 800, 1.06], draw(c, lt, t) {
+  studio(c, t, B.red); glow(c, 540, 900, 600, B.red, .25);
+  person(c, 540, 2050, 2.0, AR({ mood: 'determined', pose: 'fist', rim: B.red }), t);
+  stamp(c, 'NO STOP LOSS', 540, 330, lt - .05, -.1); stamp(c, 'NO PLAN', 560, 560, lt - (wt(4, 'PLAN') - wt(4, 'NA')), .08); } });
+
+// ---- 5 PROFIT ----
+add(SS(5), wt(5, 'DIL'), { tr: 'dip', cam: [540, 860, 1.0, 540, 820, 1.08], grade: 'rgba(47,224,122,.15)', draw(c, lt, t) {
+  laptopClose(c, t, (c, x, y, w, h, t) => chartPanel(c, x, y, w, h, clamp01(.3 + lt / 3.2), 'up', t, { entry: true }), B.green);
+  const v = lt < wt(5, 'PLUS') - SS(5) ? 0 : 3000 * eo((lt - (wt(5, 'PLUS') - SS(5))) / .9); pnlCard(c, 540, 1130, v, lt - (wt(5, 'PLUS') - SS(5)) + .2, 1); } });
+add(wt(5, 'DIL'), SS(6), { tr: 'flash', cam: [540, 880, 1.0, 540, 860, 1.12], draw(c, lt, t) {
+  studio(c, t, B.green); const beat = Math.pow(Math.max(0, Math.sin(t * 1.6 * 6.283)), 8); heartRings(c, 540, 1180, t);
+  c.save(); c.translate(540, 960); c.scale(1 + beat * .03, 1 + beat * .03); c.translate(-540, -960);
+  person(c, 540, 2100, 2.2, AR({ mood: 'happy', pose: 'idle', sweat: true, rim: B.green }), t); c.restore();
+  hero(c, '+₹3,000', 540, 330, { lt: lt - .05, size: 170, grad: GREENG, glow: '#2fe07a' });
+  tag(c, 'DHAK DHAK 💓', 540, 540, { lt: lt - .5, theme: 'red', rot: -.05 }); } });
+
+// ---- 6 NEWS + CRASH ----
+add(SS(6), wt(6, 'AUR'), { tr: 'redflash', shake: lt => lt < .4 ? .8 : 0, cam: [540, 900, 1.0, 540, 900, 1.06], draw(c, lt, t) {
+  laptopClose(c, t, (c, x, y, w, h, t) => { chartPanel(c, x, y, w, h, .4, 'crash', t, { entry: true });
+    c.fillStyle = 'rgba(0,0,0,.45)'; c.fillRect(x, y, w, h); const a = back(lt / .3); c.save(); c.translate(x + w / 2, y + h * .45); c.scale(a, a);
+    c.fillStyle = B.red; rr(c, -420, -150, 840, 110, 14); c.fill(); c.fillStyle = '#fff'; c.font = `76px ${FH}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('⚠ BREAKING NEWS', 0, -92);
+    c.fillStyle = '#fff'; rr(c, -420, -30, 840, 170, 14); c.fill(); c.fillStyle = '#111'; c.font = `800 52px ${FB}`; c.fillText('US DATA SHOCK', 0, 26); c.font = `700 40px ${FB}`; c.fillStyle = B.red; c.fillText('GOLD MEIN BHAARI GIRAWAT', 0, 92); c.restore(); }, '#ff3046');
+  if (Math.floor(t * 4) % 2) { c.fillStyle = 'rgba(255,0,30,.12)'; c.fillRect(0, 0, W, H); } } });
+add(wt(6, 'AUR'), SS(7), { cam: [540, 860, 1.0, 540, 900, 1.12], grade: 'rgba(255,40,60,.3)', shake: .25, draw(c, lt, t) {
+  laptopClose(c, t, (c, x, y, w, h, t) => chartPanel(c, x, y, w, h, clamp01(.38 + lt / 3.4), 'crash', t, { entry: true }), '#ff3046');
+  hero(c, '📉 GIRNE LAGA', 540, 180, { lt: lt - (wt(6, 'GIRNE') - wt(6, 'AUR')), size: 120, grad: REDG }); } });
+
+// ---- 7 PANIC ----
+add(SS(7), wt(7, 'WAPAS'), { tr: 'redflash', dutch: .05, shake: .35, cam: [540, 960, 1.0, 540, 980, 1.1], grade: 'rgba(255,30,50,.4)', draw(c, lt, t) {
+  bedroom(c, t, { screen: crashScreen(1), screenGlow: '#ff3046', lampA: .05 }); c.fillStyle = 'rgba(60,0,10,.35)'; c.fillRect(0, 0, W, H);
+  person(c, 640, 1700, 1.25, AR({ mood: 'panic', pose: 'headhold', sweat: true, rim: '#ff4a5a', shockLines: true }), t);
+  const t2 = wt(7, '₹12', 0) - SS(7), v = lt < t2 ? -5000 * eo((lt - .1) / .5) : -5000 - 7000 * eo((lt - t2) / .6); pnlCard(c, 540, 420, v, lt, .95); } });
+add(wt(7, 'WAPAS'), SS(8), { cam: [540, 760, 1.0, 540, 700, 1.15], grade: 'rgba(255,30,50,.3)', draw(c, lt, t) {
+  studio(c, t, B.red); glow(c, 540, 700, 600, '#ff3046', .3);
+  person(c, 540, 2150, 2.4, AR({ mood: 'worried', pose: 'pray', talk: true, sweat: true, tear: lt > 1.5, look: 0, lookY: -.5, rim: '#ff6a7a' }), t);
+  hero(c, 'WAPAS AAYEGA...?', 540, 260, { lt: lt - .2, size: 110, color: '#fff', slam: false, alpha: .9 }); } });
+
+// ---- 8 ZERO ----
+add(SS(8), SS(9), { tr: 'dip', cam: [540, 1150, 1.15, 560, 1050, 1.0], grade: 'rgba(60,110,255,.35)', draw(c, lt, t) {
+  bedroom(c, t, { rain: true, screen: crashScreen(1), screenGlow: '#ff3046', lampA: 0 }); c.fillStyle = 'rgba(8,16,48,.5)'; c.fillRect(0, 0, W, H);
+  person(c, 640, 1400, 1.05, AR({ mood: 'sad', pose: 'hug', sit: 'floor', tear: true, headDown: 22, tilt: -.08, rim: '#7aa8ff' }), t);
+  c.save(); c.translate(330, 1300); c.rotate(-.25); c.scale(.32, .32); phoneUI(c, -300, -520, 600, 1040, 'zero', lt, t); c.restore(); glow(c, 330, 1300, 200, '#ff3046', .3);
+  }, fx(c, lt, t) { hero(c, '-₹25,000', 540, 330, { lt: lt - .1, size: 150, grad: REDG, glow: '#ff2a40' });
+  hero(c, 'ACCOUNT: ZERO', 540, 520, { lt: lt - (wt(8, 'ACCOUNT') - SS(8)), size: 110, color: '#dfe8ff' }); } });
+
+// ---- 9 GALTI ----
+add(SS(9), SS(10), { tr: 'flash', cam: [540, 900, 1.0, 540, 900, 1.05], draw(c, lt, t) {
+  studio(c, t); const o = wt(9, 'GALTI', 1) - SS(9);
+  hero(c, 'GALTI KYA THI?', 540, 260, { lt: lt - .05, size: 130, grad: GOLD });
+  tag(c, 'MARKET KI NAHI ✗', 540, 430, { lt: lt - .5, theme: 'white', rot: -.03, size: 42 });
+  card(c, 90, 560, 900, 520, B.red);
+  checkRow(c, 160, 680, 'POORA PAISA, EK TRADE', 'x', lt - (wt(9, 'POORA') - SS(9)));
+  checkRow(c, 160, 820, 'NO STOP LOSS', 'x', lt - (wt(9, 'STOP') - SS(9)));
+  checkRow(c, 160, 960, 'TELEGRAM KI TIP', 'x', lt - (wt(9, 'KE') - SS(9)) - .2);
+  person(c, 830, 1880, 1.0, AR({ mood: 'sad', pose: 'sad', look: -.5, rim: B.amber }), t); } });
+
+// ---- 10 RULE ----
+add(SS(10), SS(11), { tr: 'flash', cam: [540, 900, 1.0, 540, 900, 1.05], grade: 'rgba(255,184,61,.12)', draw(c, lt, t) {
+  studio(c, t); glow(c, 540, 300, 500, B.amber, .3);
+  hero(c, 'RULE NO. 1', 540, 250, { lt: lt - .05, size: 170, grad: GOLD, glow: '#ffb83d' });
+  card(c, 80, 420, 920, 640, B.amber); const p = eo((lt - (wt(10, '1-2') - SS(10))) / .8);
+  c.fillStyle = '#fff'; c.font = `800 42px ${FB}`; c.textAlign = 'left'; c.fillText('ACCOUNT ₹25,000', 140, 510);
+  c.fillStyle = '#26324a'; rr(c, 140, 550, 800, 80, 20); c.fill(); c.fillStyle = B.amber; rr(c, 140, 550, Math.max(40, 800 * .02 * p * 2.5), 80, 20); c.fill();
+  c.fillStyle = B.amber; c.font = `800 40px ${FB}`; if (p > 0) c.fillText('← SIRF 1-2% RISK', 260, 605);
+  c.fillStyle = '#fff'; c.font = `110px ${FH}`; c.textAlign = 'center'; if (p > 0) { c.globalAlpha = p; c.fillText('= ₹250 – ₹500', 540, 790); c.globalAlpha = 1; }
+  checkRow(c, 160, 900, 'STOP LOSS HAMESHA', 'check', lt - (wt(10, 'RISK') - SS(10)));
+  checkRow(c, 160, 1000, 'ZYADA? KABHI NAHI', 'check', lt - (wt(10, 'KABHI') - SS(10)));
+  person(c, 830, 1880, 1.0, AR({ mood: 'determined', pose: 'point', poseFrom: 'idle', poseW: lt / .4, rim: B.amber }), t); } });
+
+// ---- 11 MUSIBAT ----
+add(SS(11), wt(11, 'SAB'), { tr: 'dip', cam: [540, 1050, 1.0, 540, 1000, 1.08], grade: 'rgba(255,150,60,.15)', draw(c, lt, t) {
+  kitchen(c, t);
+  person(c, 300, 1720, 1.15, { who: 'maa', mood: 'worried', pose: 'hold', prop: 'medicine', look: .8, seed: 1.3, rim: '#ffc76b' }, t);
+  person(c, 790, 1740, 1.2, AR({ mood: 'sad', pose: 'sad', look: -.8, lookY: .5, headDown: 10, rim: '#ffc76b' }), t);
+  tag(c, 'KIRAYA ₹8,000', 640, 640, { lt: lt - (wt(11, 'KIRAYA') - SS(11)), theme: 'red', rot: .05, size: 46 });
+  tag(c, 'MAA KI DAWAI ₹2,500', 380, 790, { lt: lt - (wt(11, 'DAWAI') - SS(11)), theme: 'red', rot: -.05, size: 42 }); } });
+add(wt(11, 'SAB'), SS(12), { cam: [790, 950, 1.5, 800, 900, 1.75], grade: 'rgba(255,150,60,.12)', punch: false, draw(c, lt, t) {
+  kitchen(c, t);
+  person(c, 300, 1720, 1.15, { who: 'maa', mood: 'worried', pose: 'hold', prop: 'medicine', look: .8, seed: 1.3, rim: '#ffc76b' }, t);
+  person(c, 790, 1740, 1.2, AR({ mood: 'sad', pose: 'sad', look: -.8, lookY: .5, headDown: 10, tear: true, rim: '#ffc76b' }), t);
+  c.save(); c.translate(800, 620); c.globalAlpha = clamp01(lt / .3); c.fillStyle = 'rgba(10,16,28,.85)'; rr(c, -230, -50, 460, 100, 50); c.fill(); c.fillStyle = B.red; c.font = `64px ${FH}`; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('BALANCE: ₹0', 0, 4); c.restore(); } });
+
+// ---- 12 CLIFF ----
+add(SS(12), DUR, { tr: 'dip', cam: [330, 700, 1.25, 330, 640, 1.4], punch: false, grade: 'rgba(60,110,255,.3)', draw(c, lt, t, dur) {
+  bedroom(c, t, { rain: true, laptop: false, lampA: 0 }); c.fillStyle = 'rgba(8,16,48,.45)'; c.fillRect(0, 0, W, H);
+  person(c, 330, 1500, 1.0, AR({ back: true, pose: 'sad' }), t); },
+  fx(c, lt, t, dur) { const p = lt - (wt(12, 'PART') - SS(12)); if (p < 0) return; c.fillStyle = `rgba(4,8,16,${clamp01(p / .3) * .8})`; c.fillRect(0, 0, W, H);
+    hero(c, 'PART 2', 540, 820, { lt: p, size: 220, grad: GOLD, glow: '#ffb83d' }); tag(c, 'AARAV AB KYA KAREGA?', 540, 1030, { lt: p - .3, theme: 'white', size: 44 });
+    c.globalAlpha = clamp01((p - .5) / .4); c.fillStyle = '#8f9bb3'; c.font = `600 30px ${FB}`; c.textAlign = 'center'; c.fillText('Fictional story · Not financial advice · Trading mein risk hai', 540, 1760); c.globalAlpha = 1; } });
+
+runStory({ duration: DUR, ep: 'EP 1', epTitle: 'PEHLI GALTI', words: WORDS, shots });
+</script></body></html>
