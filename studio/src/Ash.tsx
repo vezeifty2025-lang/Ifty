@@ -296,8 +296,10 @@ const Cover: React.FC<{p: AshProps}> = ({p}) => (<AbsoluteFill style={{backgroun
   <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 62%, ${RD}33, transparent 55%)`}} />
   <div style={{position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 44, letterSpacing: 12, color: TX2}}>{p.txt.series}</div>
   <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center'}}><div style={{padding: '18px 54px', borderRadius: 60, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 64, letterSpacing: 4}}>{p.txt.epLabel}</div></div>
-  <div style={{position: 'absolute', left: 50, right: 50, top: 360, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 128, lineHeight: 1.0, color: TX, letterSpacing: -3, textTransform: 'uppercase', textShadow: '0 10px 30px rgba(0,0,0,0.8)'}}>{p.txt.coverTopic}</div>
-  <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: MONO, fontSize: 96, color: RD, textShadow: `0 0 50px ${RD}`}}>{p.txt.coverMoney}</div>
+  <div style={{position: 'absolute', left: 50, right: 50, top: 360, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+    <div style={{textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: (p.txt.coverTopic || '').length > 14 ? 108 : 128, lineHeight: 1.0, color: TX, letterSpacing: -3, textTransform: 'uppercase', textShadow: '0 10px 30px rgba(0,0,0,0.8)'}}>{p.txt.coverTopic}</div>
+    <div style={{marginTop: 36, textAlign: 'center', whiteSpace: 'nowrap', fontFamily: MONO, fontSize: Math.min(96, Math.floor(1450 / Math.max(1, (p.txt.coverMoney || '').length))), color: RD, textShadow: `0 0 50px ${RD}`}}>{p.txt.coverMoney}</div>
+  </div>
   <Guy expr="shock" x={540} y={820} sc={1.45} sweat />
 </AbsoluteFill>);
 export const Ash: React.FC<AshProps> = (p) => {
