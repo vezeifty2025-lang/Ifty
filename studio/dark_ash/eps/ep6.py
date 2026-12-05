@@ -9,10 +9,10 @@ LINES = [
  ('sad','एक लॉस, और खेल ख़त्म।','Ek LOSS, aur khel KHATAM.',None),
  ('whispers','और दूसरा अकाउंट? पहले लाइक और फ़ॉलो कर लो।','Aur doosra account? Pehle LIKE aur FOLLOW kar lo.',None),
  ('amazed','दूसरा, एक परसेंट वाला। लगातार दस लॉस, फिर भी नौ हज़ार बचे!','Doosra, ek percent wala. Lagaatar das LOSS, phir bhi nau hazaar bache!','App',{'appTitle':'1% RULE wala trader 🛡️','appSub':'Har trade mein sirf 1% risk','appBig':'₹9,044','appBigColor':'g','appRows':'10 loss lagaatar|-₹956|r;Account|ZINDA ✓|g;Agla mauka|HAAN ✓|g'}),
- ('excited','और एक जीत में दो सौ रुपये। तीन जीत, और लॉस रिकवर!','Aur ek jeet mein do sau rupaye. Teen jeet, aur loss recover!','S12',{},{'floatProfit':600}),
+ ('excited','और एक जीत में लगभग दो सौ रुपये। पाँच जीत, और लॉस लगभग रिकवर!','Aur ek jeet mein lagbhag do sau rupaye. Paanch jeet, aur loss lagbhag recover!','S12',{},{'floatProfit':941}),
  ('serious','यही है असली नियम। पहले पैसा बचाओ, फिर बनाओ।','Yahi hai asli niyam. Pehle paisa bachao, phir banao.','S1b',{'promise1':'ASLI NIYAM','promise2':'1% RULE','promise3':'pehle bachao, phir kamao'}),
  ('sinister','फिर अंकल ने एक चैलेंज दिया। तीस दिन सिर्फ़ डेमो। एक भी नियम टूटा, तो...','Phir uncle ne ek challenge diya. Tees din sirf DEMO. Ek bhi niyam toota, toh...','S7',{'calMonth':'CHALLENGE','calA':'DAY 1','calB':'DAY 30','dream':'30 DIN DEMO. 0 NIYAM TODNA.'},{'stake':0}),
  ('curious','क्या रोहन तीस दिन टिक पाएगा? कमेंट करो हाँ या ना। पार्ट सेवन के लिए फ़ॉलो करो।','Kya Rohan tees din tik paayega? Comment karo haan ya na. Part 7 ke liye FOLLOW karo.','S21',{'partLabel':'PART 7','question':'Kya Rohan 30 din DEMO challenge tik paayega? HAAN ya NA?'}),
 ]
 TXT = {'cur':'₹','series':"ROHAN'S TRADING STORY",'likePill':'Doosra account? LIKE &','promise1':'AAKHIR MEIN','promise2':'1 GALTI','tapri':'CHAI TAPRI ☕','caller':'Papa ❤','epLabel':'EPISODE 6','coverTopic':'The 1% Rule','coverMoney':'10 LOSS = STILL ALIVE'}
-NUM = {'stake':10000,'left':9044,'demo':290,'extra':0,'floatProfit':600}
+NUM = {'stake':10000,'left':9044,'demo':290,'extra':0,'floatProfit':941}
