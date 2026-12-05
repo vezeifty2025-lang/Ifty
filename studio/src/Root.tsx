@@ -1,4 +1,5 @@
 import React from 'react';
+import {Ash, ASH_DEFAULT, ashMeta} from './Ash';
 import {Composition, AbsoluteFill, useCurrentFrame, Img, staticFile} from 'remotion';
 import {Rules, RULES_DUR} from './Rules';
 import {Viral} from './Viral';
@@ -192,4 +193,5 @@ export const Root: React.FC = () => (<>
   <Composition id="Viral" component={Viral as any} durationInFrames={60*30} fps={30} width={1080} height={1920} defaultProps={{T:[0.15,3.75,12.63,24.28,36.33,43.28,48.0,55.75],dur:63.12}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
   <Composition id="FaceEdit" component={FaceEdit as any} durationInFrames={111} fps={30} width={1080} height={1920} defaultProps={{src:"face/f690.mp4",dur:3.7,cropTop:0.14,glow:{x:0.5,y:0.36,r:380},faceY:0.42,phrases:[]}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round(props.dur * 30)})} />
   <Composition id="Rules" component={Rules as any} durationInFrames={RULES_DUR * 30} fps={30} width={1080} height={1920} defaultProps={{}} calculateMetadata={({props}: any) => ({durationInFrames: Math.round((props.dur ?? RULES_DUR) * 30)})} />
+  <Composition id="Ash" component={Ash as any} durationInFrames={90} fps={30} width={1080} height={1920} defaultProps={ASH_DEFAULT} calculateMetadata={ashMeta as any} />
 </>);

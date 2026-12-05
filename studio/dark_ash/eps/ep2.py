@@ -1,0 +1,28 @@
+LINES = [
+ ('panicked','लोन ऐप से पचास हज़ार उठाए... और अगले दिन पूरी कॉन्टैक्ट लिस्ट में मैसेज!','Loan app se pachaas hazaar uthaaye... aur agle din poori contact list mein message!','S1',{'hookSub':'LOAN APP KA JAAL'}),
+ ('serious','आख़िर में जो गलती दिखेगी, वो ट्रेडर्स को सबसे ज़्यादा बर्बाद करती है।','Aakhir mein jo galti dikhegi, woh traders ko sabse zyada barbaad karti hai.','S1b',{'promise3':'jo traders ko barbaad karti hai'}),
+ ('sad','पिछले पार्ट में रोहन ने माँ के ऑपरेशन के चालीस हज़ार गँवा दिए थे।','Pichhle part mein Rohan ne Maa ke operation ke chaalis hazaar ganwa diye the.','S17',{'khatam':'PART 1','envelope':'HOSPITAL BILL'},{'left':1240}),
+ ('sinister','और फिर उसे आया वो ख़तरनाक आइडिया... इंस्टेंट लोन ऐप।','Aur phir use aaya woh khatarnak idea... instant loan app.','S20',{'ideaLabel':'INSTANT LOAN APP'}),
+ ('excited','पाँच मिनट में अप्रूवल! पचास हज़ार सीधे अकाउंट में!','Paanch minute mein approval! Pachaas hazaar seedhe account mein!','App',{'appTitle':'QuickCash Loan ⚡','appSub':'Instant approval · No documents','appBig':'₹50,000','appBigColor':'g','appRows':'Interest|3% / day|r;Repay in|7 days|r;Processing fee|₹6,500|r','appBtn':'GET MONEY','appBtnDone':'✓ CREDITED','appTap':'1'}),
+ ('worried','पर किसी ने नहीं पढ़ा... रोज़ का तीन परसेंट ब्याज, और सात दिन में वापसी।','Par kisi ne nahi padha... roz ka teen percent byaaj, aur saat din mein waapsi.',None),
+ ('angry','रोहन ने सोचा, आज सारा लॉस एक ही ट्रेड में वापस!','Rohan ne socha, aaj saara loss ek hi trade mein waapas!','S3',{'boast':'"AAJ SAB WAAPAS!"'}),
+ ('calm','अमन का मैसेज आया,','Aman ka message aaya,','Chat',{'chatName':'Aman 🧢','msgs':'them|Bhai, loss ke baad turant trade mat kar!;them|Ye REVENGE TRADING hai 🚫;me|Bas ek trade bhai...'}),
+ ('warning','भाई, लॉस के बाद तुरंत ट्रेड मत कर। ये रिवेंज ट्रेडिंग है!','Bhai, loss ke baad turant trade mat kar. Ye revenge trading hai!',None),
+ ('whispers','पर रोहन ने फ़ोन उल्टा रख दिया... पचास का सीधा एक लाख!','Par Rohan ne phone ulta rakh diya... pachaas ka seedha ek lakh!','S7',{'calMonth':'TONIGHT','calA':'50K','calB':'1L','dream':'Ek trade = 1 LAKH?'},{'stake':50000}),
+ ('tense','गोल्ड गिर रहा था। रोहन ने बिना सोचे सेल दबाया।','Gold gir raha tha. Rohan ne bina soche SELL dabaya.','S10',{'swingTxt':'Bina plan ke SELL...'}),
+ ('urgent','लॉट पिछली बार से तीन गुना। स्टॉप लॉस... फिर से नहीं।','Lot pichhli baar se teen guna. STOP LOSS... phir se NAHI.','S11',{'orderRows':'Volume|6.00 LOT|w;Direction|SELL ↓|r;STOP LOSS|NONE|r','orderBtn':'SELL'}),
+ ('whispers','क्या रोहन इस बार बचेगा? पहले लाइक और फ़ॉलो कर लो।','Kya Rohan is baar bachega? Pehle LIKE aur FOLLOW kar lo.',None),
+ ('shocked','लेकिन मार्केट पलट गया! एक झटके में सब उल्टा!','Lekin market palat gaya! Ek jhatke mein sab ulta!','S14',{'newsLabel':'GOLD REVERSAL · 9:15 PM'}),
+ ('panicked','बैलेंस पिघल रहा है... मार्जिन कॉल... ऑटो क्लोज़!','Balance pighal raha hai... MARGIN CALL... auto close!','S15',{'equityLabel':'EQUITY','slLabel':'MARGIN CALL'},{'left':400}),
+ ('crying','रोहन के हाथ से फ़ोन गिर गया...','Rohan ke haath se phone gir gaya...','S16'),
+ ('crying','पचास हज़ार... ज़ीरो।','Pachaas hazaar... ZERO.','S17',{'khatam':'ZERO','envelope':'LOAN ₹50,000'},{'left':0}),
+ ('scared','सात दिन बाद... लोन ऐप वालों के मैसेज आने लगे।','Saat din baad... loan app waalon ke message aane lage.','Chat',{'chatName':'QuickCash Recovery','chatIcon':'⚠','chatColor':'#EF4444','chatSub':'recovery agent','msgs':'warn|Payment overdue: ₹71,400;warn|Aaj nahi diya toh contacts ko message jayega;warn|Papa ko bhi bhej diya.'}),
+ ('sobbing','और फिर... पापा का फ़ोन आया।','Aur phir... Papa ka phone aaya.','S18b',{'parentLine':'"Beta... ye kaun log mujhe message kar rahe hain?"'}),
+ ('shocked','बेटा... ये कौन लोग मुझे मैसेज कर रहे हैं?','"Beta... ye kaun log mujhe message kar rahe hain?"',None),
+ ('sad','अब रोहन के पास दो ही रास्ते थे...','Ab Rohan ke paas do hi raaste the...','S19',{'howLine1':'Ab sirf','howLine2':'2 RAASTE...'}),
+ ('sinister','सच बताना... या एक और बड़ा रिस्क।','Sach batana... ya ek aur bada RISK.','S20',{'ideaLabel':'SACH YA RISK?'}),
+ ('serious','याद रखो, लॉस के बाद रिवेंज ट्रेड और लोन का पैसा, दोनों ज़हर हैं।','Yaad rakho, loss ke baad revenge trade aur loan ka paisa, dono zeher hain.','S13',{'trapLabel':'REVENGE TRADING'}),
+ ('curious','तुम रोहन होते तो क्या करते? सच या रिस्क? कमेंट में बताओ। पार्ट थ्री के लिए फ़ॉलो करो।','Tum Rohan hote toh kya karte? Sach ya risk? Comment mein batao. Part 3 ke liye FOLLOW karo.','S21',{'partLabel':'PART 3','question':'Tum Rohan hote toh kya karte — SACH ya RISK?'}),
+]
+TXT = {'cur':'₹','series':"ROHAN'S TRADING STORY",'likePill':'Kya Rohan bachega? LIKE &','promise1':'AAKHIR MEIN','promise2':'1 GALTI','tapri':'CHAI TAPRI ☕','caller':'Papa ❤'}
+NUM = {'stake':50000,'left':900,'demo':290,'extra':0,'floatProfit':0}

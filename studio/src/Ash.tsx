@@ -16,7 +16,7 @@ const F = 'Inter', MONO = 'JBMono';
 
 export type AshProps = {
   dur: number; words: string; breaks: number[]; T: number[]; // 21 scene start times
-  likeAt: number; likeEnd: number;
+  likeAt: number; likeEnd: number; seq?: {k: string; t: number; o?: {[key: string]: string}; n?: {[key: string]: number}}[];
   txt: {[key: string]: string};
   num: {[key: string]: number};
 };
@@ -163,10 +163,10 @@ const S1: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f
     <Txt y={460} t={p.txt.hookSub} size={52} c={TX2} a={k(f, f0 + 15, f0 + 25)} /></>); };
 const S2: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f - f0; const v = interpolate(t, [5, 70], [0, p.num.demo], CL); return (<><Bg />
   <PhoneUI x={220} y={170} a={k(f, f0, f0 + 12)} glow={GR} tilt={6 - 6 * k(f, f0, f0 + 60)}>
-    <div style={{position: 'absolute', left: 40, top: 90, fontSize: 34, color: TX2, fontWeight: 700}}>XAUUSD · DEMO</div>
+    <div style={{position: 'absolute', left: 40, top: 90, fontSize: 34, color: TX2, fontWeight: 700}}>{p.txt.demoLabel || 'XAUUSD · DEMO'}</div>
     <div style={{position: 'absolute', left: 40, top: 140, fontFamily: MONO, fontSize: 96, color: GR, textShadow: `0 0 40px ${GR}`}}>+${v.toFixed(0)}</div>
     <div style={{position: 'absolute', left: 40, top: 300}}><Candles n={22} seed={3} drawTo={Math.floor(t / 2.5) + 4} trend={2.4} w={540} h={560} /></div>
-    <div style={{position: 'absolute', left: 40, bottom: 60, right: 40, height: 100, borderRadius: 24, background: GR, color: '#03150a', fontWeight: 800, fontSize: 44, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>DEMO ACCOUNT</div>
+    <div style={{position: 'absolute', left: 40, bottom: 60, right: 40, height: 100, borderRadius: 24, background: GR, color: '#03150a', fontWeight: 800, fontSize: 44, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{p.txt.demoBtn || 'DEMO ACCOUNT'}</div>
   </PhoneUI></>); };
 const S3: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); return (<><Bg /><div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 45%, ${GR}22, transparent 50%)`}} />
   <Guy expr="greedy" x={540} y={520 - 30 * k(f, f0, f0 + 40)} sc={1.45} armR={[-210, -20]} armL={[20, 10]} look={0.5} />
@@ -176,9 +176,9 @@ const S4: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const a1 = 
     <Card x={90} y={240} w={900} h={420} a={a1}><div style={{padding: 50}}><div style={{fontSize: 36, color: TX2, fontWeight: 700}}>{p.txt.billLabel}</div><div style={{fontSize: 62, fontWeight: 800, marginTop: 14}}>{p.txt.billTitle}</div><div style={{fontFamily: MONO, fontSize: 110, color: RD, marginTop: 30}}>{money(p.num.stake, p.txt.cur)}</div><div style={{fontSize: 36, color: TX2, marginTop: 10}}>{p.txt.billDue}</div></div>
       <div style={{position: 'absolute', left: 36, top: 228, width: 520 * box, height: 150, border: `6px solid ${RD}`, borderRadius: 20, boxShadow: `0 0 40px ${RD}`}} /></Card>
     <Card x={90} y={720} w={900} h={330} a={a2}><div style={{padding: 50}}><div style={{fontSize: 36, color: TX2, fontWeight: 700}}>{p.txt.bankLabel}</div><div style={{fontFamily: MONO, fontSize: 100, marginTop: 20}}>{money(p.num.stake + p.num.extra, p.txt.cur)}</div><div style={{fontSize: 34, color: TX2}}>{p.txt.bankSub}</div></div></Card></>); };
-const S5: React.FC<SP> = ({f0}) => { const f = useCurrentFrame(); return (<><Bg slate />
+const S5: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); return (<><Bg slate />
   <div style={{position: 'absolute', left: 0, right: 0, top: 1100, height: 820, background: '#262B35'}} />
-  <svg style={{position: 'absolute', left: 60, top: 520}} width={960} height={600}><rect x={0} y={0} width={960} height={80} rx={14} fill="#3B4252" stroke={OUT} strokeWidth={5} /><text x={480} y={56} fill={TX} fontFamily={F} fontWeight={800} fontSize={44} textAnchor="middle">CHAI TAPRI ☕</text><rect x={40} y={80} width={20} height={520} fill="#2B303B" /><rect x={900} y={80} width={20} height={520} fill="#2B303B" /><rect x={80} y={430} width={800} height={30} rx={8} fill="#3B4252" stroke={OUT} strokeWidth={4} />{[0, 1, 2].map((i) => <g key={i}><rect x={300 + i * 140} y={370} width={50} height={60} rx={8} fill="#E5E7EB" stroke={OUT} strokeWidth={4} /><path d={`M${310 + i * 140} ${350 - ((f + i * 10) % 30)} q10 -15 0 -30`} stroke="#9CA3AF" strokeWidth={4} fill="none" opacity={0.6} /></g>)}</svg>
+  <svg style={{position: 'absolute', left: 60, top: 520}} width={960} height={600}><rect x={0} y={0} width={960} height={80} rx={14} fill="#3B4252" stroke={OUT} strokeWidth={5} /><text x={480} y={56} fill={TX} fontFamily={F} fontWeight={800} fontSize={44} textAnchor="middle">{p.txt.tapri || 'CHAI TAPRI ☕'}</text><rect x={40} y={80} width={20} height={520} fill="#2B303B" /><rect x={900} y={80} width={20} height={520} fill="#2B303B" /><rect x={80} y={430} width={800} height={30} rx={8} fill="#3B4252" stroke={OUT} strokeWidth={4} />{[0, 1, 2].map((i) => <g key={i}><rect x={300 + i * 140} y={370} width={50} height={60} rx={8} fill="#E5E7EB" stroke={OUT} strokeWidth={4} /><path d={`M${310 + i * 140} ${350 - ((f + i * 10) % 30)} q10 -15 0 -30`} stroke="#9CA3AF" strokeWidth={4} fill="none" opacity={0.6} /></g>)}</svg>
   <Guy expr="smile" x={330} y={840 - 20 * k(f, f0, f0 + 20)} sc={1.0} hoodie="#2A2E36" armR={[-30, -60]} />
   <Guy expr="neutral" x={760} y={860 - 20 * k(f, f0, f0 + 20)} sc={0.98} hoodie="#4B5263" hair="side" look={-1} armL={[30, 60]} /></>); };
 const S6: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); return (<><Bg slate />
@@ -192,7 +192,7 @@ const S7: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const flip 
     <Txt y={1080} t={p.txt.dream} size={66} c={TX} a={k(f, f0 + 30, f0 + 42)} /></>); };
 const S8: React.FC<SP> = ({f0, f1, p}) => { const f = useCurrentFrame(); const tapAt = f0 + Math.min(45, Math.round((f1 - f0) * 0.55)); const paid = f > tapAt + 6;
   return (<><Bg /><PhoneUI x={220} y={170} a={k(f, f0, f0 + 12)}>
-    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 42, fontWeight: 800}}>UPI Pay</div><div style={{position: 'absolute', left: 40, top: 160, fontSize: 30, color: TX2}}>to: TradeX Wallet (demo → live)</div>
+    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 42, fontWeight: 800}}>{p.txt.payTitle || 'UPI Pay'}</div><div style={{position: 'absolute', left: 40, top: 160, fontSize: 30, color: TX2}}>{p.txt.payTo || 'to: TradeX Wallet (demo → live)'}</div>
     <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: MONO, fontSize: 120}}>{money(p.num.stake, p.txt.cur)}</div>
     <div style={{position: 'absolute', left: 40, right: 40, top: 620, padding: 30, borderRadius: 24, background: A1, border: `2px solid ${BRD}`, fontSize: 32, color: TX2}}>{p.txt.payNote}</div>
     {paid ? <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 130, borderRadius: 30, background: GR, color: '#03150a', fontWeight: 800, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>✓ PAID</div>
@@ -203,15 +203,15 @@ const S9: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f
     <line x1={300} y1={300} x2={300} y2={150} stroke={TX} strokeWidth={14} strokeLinecap="round" transform={`rotate(${255 + t * 0.05} 300 300)`} /><line x1={300} y1={300} x2={300} y2={95} stroke={TX} strokeWidth={9} strokeLinecap="round" transform={`rotate(${180 + t * 0.6} 300 300)`} /><line x1={300} y1={300} x2={300} y2={80} stroke={RD} strokeWidth={4} transform={`rotate(${sec} 300 300)`} /><circle cx={300} cy={300} r={16} fill={TX} /></svg>
   <div style={{position: 'absolute', left: 0, right: 0, top: 1000, height: 90, overflow: 'hidden', background: A1, borderTop: `2px solid ${BRD}`, borderBottom: `2px solid ${BRD}`}}><div style={{whiteSpace: 'nowrap', fontFamily: MONO, fontSize: 52, color: TX, lineHeight: '90px', transform: `translateX(${1080 - t * 14}px)`}}>{(p.txt.ticker + '   •   ').repeat(4)}</div></div></>); };
 const S10: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f - f0; return (<><Bg />
-  <Card x={60} y={220} w={960} h={1000}><div style={{position: 'absolute', left: 40, top: 30, fontSize: 40, fontWeight: 800}}>XAUUSD · 1m <span style={{color: GR}}>LIVE</span></div>
+  <Card x={60} y={220} w={960} h={1000}><div style={{position: 'absolute', left: 40, top: 30, fontSize: 40, fontWeight: 800}}>{p.txt.pair || 'XAUUSD'} · 1m <span style={{color: GR}}>LIVE</span></div>
     <div style={{position: 'absolute', left: 40, top: 130, transform: `scale(${1 + 0.06 * k(f, f0, f0 + 90)})`, transformOrigin: '90% 30%'}}><Candles n={26} seed={7} drawTo={Math.floor(t / 2) + 8} trend={1.6} swing={0.86} w={880} h={800} /></div></Card>
   <Txt y={1260} t={p.txt.swingTxt} size={56} c={RD} a={k(f, f0 + 20, f0 + 30)} /></>); };
 const S11: React.FC<SP> = ({f0, f1, p}) => { const f = useCurrentFrame(); const oval = k(f, f0 + 18, f0 + 36); const tapAt = f1 - 14;
   return (<><Bg /><PhoneUI x={220} y={170} a={k(f, f0, f0 + 10)}>
-    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 40, fontWeight: 800}}>New Order · XAUUSD</div>
-    {[['Volume', p.txt.lot, TX], ['Take Profit', 'DOUBLE 🤑', GR], ['STOP LOSS', 'NONE', RD]].map(([l, v, c], i) => <div key={i} style={{position: 'absolute', left: 40, right: 40, top: 220 + i * 170, height: 140, borderRadius: 24, background: A1, border: `2px solid ${BRD}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 36px', fontSize: 40, fontWeight: 800}}><span style={{color: TX2}}>{l}</span><span style={{color: c as string, fontFamily: MONO}}>{v}</span></div>)}
+    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 40, fontWeight: 800}}>New Order · {p.txt.pair || 'XAUUSD'}</div>
+    {(p.txt.orderRows ? p.txt.orderRows.split(';').map((r) => { const [a, b, c] = r.split('|'); return [a, b, c === 'g' ? GR : c === 'r' ? RD : TX]; }) : [['Volume', p.txt.lot, TX], ['Take Profit', 'DOUBLE 🤑', GR], ['STOP LOSS', 'NONE', RD]]).map(([l, v, c], i) => <div key={i} style={{position: 'absolute', left: 40, right: 40, top: 220 + i * 170, height: 140, borderRadius: 24, background: A1, border: `2px solid ${BRD}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 36px', fontSize: 40, fontWeight: 800}}><span style={{color: TX2}}>{l}</span><span style={{color: c as string, fontFamily: MONO}}>{v}</span></div>)}
     <svg style={{position: 'absolute', left: 20, top: 545}} width={600} height={180}><ellipse cx={300} cy={90} rx={280} ry={78} fill="none" stroke={RD} strokeWidth={8} strokeDasharray={1800} strokeDashoffset={1800 * (1 - oval)} transform="rotate(-3 300 90)" /></svg>
-    <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 140, borderRadius: 30, background: GR, color: '#03150a', fontWeight: 800, fontSize: 60, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: f > tapAt ? `0 0 60px ${GR}` : 'none'}}>BUY</div>
+    <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 140, borderRadius: 30, background: p.txt.orderBtn === 'SELL' ? RD : GR, color: '#03150a', fontWeight: 800, fontSize: 60, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: f > tapAt ? `0 0 60px ${GR}` : 'none'}}>{p.txt.orderBtn || 'BUY'}</div>
   </PhoneUI><Tap x={540} y={1330} at={tapAt} /></>); };
 const S12: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const v = interpolate(f - f0, [0, 90], [0, p.num.floatProfit], CL); return (<><Bg />
   <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 40%, ${GR}20, transparent 55%)`}} />
@@ -219,16 +219,16 @@ const S12: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const v = 
   <div style={{position: 'absolute', left: 0, right: 0, top: 240, textAlign: 'center', fontFamily: MONO, fontSize: 130, color: GR, textShadow: `0 0 50px ${GR}`}}>+{money(v, p.txt.cur)}</div></>); };
 const S13: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f - f0; return (<><Bg />
   <div style={{position: 'absolute', left: -200, top: 200, transform: `scale(${1.6 + 0.2 * k(f, f0, f0 + 80)})`, transformOrigin: '80% 20%'}}><Candles n={26} seed={7} drawTo={30} trend={1.6} swing={0.86} w={880} h={800} /></div>
-  <div style={{position: 'absolute', left: 120, right: 120, top: 1180, padding: '26px 30px', borderRadius: 20, background: 'rgba(239,68,68,0.12)', border: `4px solid ${RD}`, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 76, color: RD, opacity: k(f, f0 + 18, f0 + 26), transform: `scale(${1 + 0.05 * Math.sin(t / 3)})`, boxShadow: `0 0 50px ${RD}66`}}>⚠ LIQUIDITY TRAP</div></>); };
-const S14: React.FC<SP> = ({f0}) => { const f = useCurrentFrame(); const t = f - f0; const sh = t > 10 && t < 40 ? Math.sin(t * 3) * 14 : 0; return (<><Bg red={1} />
-  <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center'}}><div style={{padding: '20px 40px', borderRadius: 18, background: RD, color: '#fff', fontFamily: F, fontWeight: 800, fontSize: 50, opacity: Math.floor(t / 5) % 2 ? 1 : 0.7}}>🚨 US NEWS · 8:30 AM ET</div></div>
+  <div style={{position: 'absolute', left: 120, right: 120, top: 1180, padding: '26px 30px', borderRadius: 20, background: 'rgba(239,68,68,0.12)', border: `4px solid ${RD}`, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 76, color: RD, opacity: k(f, f0 + 18, f0 + 26), transform: `scale(${1 + 0.05 * Math.sin(t / 3)})`, boxShadow: `0 0 50px ${RD}66`}}>⚠ {p.txt.trapLabel || 'LIQUIDITY TRAP'}</div></>); };
+const S14: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t = f - f0; const sh = t > 10 && t < 40 ? Math.sin(t * 3) * 14 : 0; return (<><Bg red={1} />
+  <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center'}}><div style={{padding: '20px 40px', borderRadius: 18, background: RD, color: '#fff', fontFamily: F, fontWeight: 800, fontSize: 50, opacity: Math.floor(t / 5) % 2 ? 1 : 0.7}}>🚨 {p.txt.newsLabel || 'US NEWS · 8:30 AM ET'}</div></div>
   <div style={{position: 'absolute', left: 90 + sh, top: 360}}><Candles n={26} seed={7} drawTo={30} trend={1.6} crashFrom={20} crashK={k(f, f0 + 8, f0 + 30)} swing={0.86} w={900} h={1000} /></div></>); };
 const S15: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const v = interpolate(f - f0, [0, 100], [p.num.stake, p.num.left * 2.2], {...CL, easing: Easing.in(Easing.quad)}); return (<><Bg red={0.8} />
   <PhoneUI x={220} y={170} glow={RD} tilt={0}>
-    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 38, color: TX2, fontWeight: 700}}>LIVE EQUITY</div>
+    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 38, color: TX2, fontWeight: 700}}>{p.txt.equityLabel || 'LIVE EQUITY'}</div>
     <div style={{position: 'absolute', left: 40, top: 160, fontFamily: MONO, fontSize: 110, color: RD, textShadow: `0 0 40px ${RD}`}}>{money(v, p.txt.cur)}</div>
     <div style={{position: 'absolute', left: 40, top: 330}}><Candles n={18} seed={11} drawTo={18} trend={1} crashFrom={6} crashK={0.5} w={540} h={520} /></div>
-    <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 120, borderRadius: 24, border: `4px solid ${RD}`, color: RD, fontWeight: 800, fontSize: 50, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>SL: NONE</div>
+    <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 120, borderRadius: 24, border: `4px solid ${RD}`, color: RD, fontWeight: 800, fontSize: 50, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{p.txt.slLabel || 'SL: NONE'}</div>
   </PhoneUI></>); };
 const S16: React.FC<SP> = () => { const f = useCurrentFrame(); return (<><Bg red={1} />
   <div style={{position: 'absolute', left: 540 - 560, top: 120, transform: `scale(${1 + 0.02 * Math.sin(f / 2)})`}}><Guy expr="shock" x={560} y={0} sc={2.8} sweat shake={3} /></div>
@@ -253,13 +253,13 @@ const S20: React.FC<SP> = ({f0, f1, p}) => { const f = useCurrentFrame(); const 
   <Guy expr={f < mid ? 'fear' : 'smirk'} x={540} y={700} sc={1.4} look={f < mid ? 0 : 0.6} />
   <div style={{position: 'absolute', left: 440, top: 200, width: 200, height: 260, opacity: bulb, transform: `scale(${0.6 + 0.4 * bulb})`, filter: `drop-shadow(0 0 ${40 + 20 * Math.sin(f / 3)}px ${RD})`}}>
     <svg viewBox="0 0 200 260" width={200} height={260}><path d="M100 10 a80 80 0 0 1 46 146 v30 h-92 v-30 a80 80 0 0 1 46 -146 z" fill={RD} stroke={OUT} strokeWidth={6} /><rect x={58} y={190} width={84} height={40} rx={8} fill="#6B7280" stroke={OUT} strokeWidth={5} /></svg></div>
-  <Txt y={480} t="DANGEROUS IDEA" size={74} c={RD} a={bulb} glow /></>); };
+  <Txt y={480} t={p.txt.ideaLabel || "DANGEROUS IDEA"} size={74} c={RD} a={bulb} glow /></>); };
 const S21: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const a = k(f, f0, f0 + 14); return (<><Bg />
   <div style={{position: 'absolute', left: 0, right: 0, top: 300, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 44, letterSpacing: 10, color: TX2, opacity: a}}>{p.txt.series}</div>
-  <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 200, color: TX, opacity: a, letterSpacing: -4}}>PART 2</div>
+  <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 200, color: TX, opacity: a, letterSpacing: -4}}>{p.txt.partLabel || 'PART 2'}</div>
   <div style={{position: 'absolute', left: 240, right: 240, top: 640, height: 3, background: '#9CA3AF', transform: `scaleX(${a})`}} />
   <div style={{position: 'absolute', left: 100, right: 100, top: 700, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 54, lineHeight: 1.25, color: TX, opacity: k(f, f0 + 10, f0 + 22)}}>{p.txt.question}</div>
-  <div style={{position: 'absolute', left: 0, right: 0, top: 1040, display: 'flex', justifyContent: 'center', opacity: k(f, f0 + 20, f0 + 30)}}><div style={{padding: '30px 60px', borderRadius: 80, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 48, transform: `scale(${1 + 0.04 * Math.sin(f / 5)})`}}>♥ LIKE & FOLLOW FOR PART 2</div></div></>); };
+  <div style={{position: 'absolute', left: 0, right: 0, top: 1040, display: 'flex', justifyContent: 'center', opacity: k(f, f0 + 20, f0 + 30)}}><div style={{padding: '30px 60px', borderRadius: 80, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 48, transform: `scale(${1 + 0.04 * Math.sin(f / 5)})`}}>♥ LIKE & FOLLOW FOR {p.txt.partLabel || 'PART 2'}</div></div></>); };
 
 const S1b: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const a = sp(f, f0 + 4); return (<><Bg />
   <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 42%, ${RD}26, transparent 50%)`}} />
@@ -276,15 +276,39 @@ const S18b: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const t =
     <div style={{position: 'absolute', right: 70, bottom: 120, width: 140, height: 140, borderRadius: 70, background: GR, display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 60, transform: `scale(${1 + 0.08 * Math.abs(Math.sin(t / 5))})`}}>✆</div>
   </PhoneUI>
   <Bubble x={90} y={1180} w={900} t={p.txt.parentLine} a={Math.min(1, sp(f, f0 + 40))} tail="l" light /></>); };
+const Chat: React.FC<SP> = ({f0, f1, p}) => { const f = useCurrentFrame(); const msgs = (p.txt.msgs || '').split(';').filter(Boolean).map((m) => { const i = m.indexOf('|'); return [m.slice(0, i), m.slice(i + 1)]; }); const step = Math.max(14, Math.floor((f1 - f0 - 20) / Math.max(1, msgs.length)));
+  return (<><Bg /><PhoneUI x={190} y={150} w={700} a={k(f, f0, f0 + 10)}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 70, height: 120, background: A2, borderBottom: `2px solid ${BRD}`, display: 'flex', alignItems: 'center', gap: 22, padding: '0 34px'}}><div style={{width: 76, height: 76, borderRadius: 38, background: p.txt.chatColor || '#3B82F6', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: 40}}>{p.txt.chatIcon || '👥'}</div><div><div style={{fontSize: 38, fontWeight: 800}}>{p.txt.chatName}</div><div style={{fontSize: 26, color: TX2}}>{p.txt.chatSub || 'online'}</div></div></div>
+    <div style={{position: 'absolute', left: 30, right: 30, top: 230, display: 'flex', flexDirection: 'column', gap: 22}}>{msgs.map(([who, t], i) => { const at = f0 + 10 + i * step; if (f < at) return null; const a = Math.min(1, sp(f, at)); const me = who === 'me'; return (
+      <div key={i} style={{alignSelf: me ? 'flex-end' : 'flex-start', maxWidth: '82%', padding: '22px 28px', borderRadius: 28, background: me ? '#14532D' : A2, border: `2px solid ${BRD}`, fontSize: 36, fontWeight: 700, lineHeight: 1.3, color: who === 'warn' ? RD : TX, transform: `scale(${a})`, transformOrigin: me ? 'right' : 'left'}}>{t}</div>); })}</div>
+  </PhoneUI></>); };
+const App: React.FC<SP> = ({f0, f1, p}) => { const f = useCurrentFrame(); const rows = (p.txt.appRows || '').split(';').filter(Boolean).map((r) => r.split('|')); const tapAt = p.txt.appTap ? f0 + Math.round((f1 - f0) * 0.6) : -999; const bc = p.txt.appBigColor === 'g' ? GR : p.txt.appBigColor === 'r' ? RD : TX;
+  return (<><Bg red={p.txt.appRed ? 0.6 : 0} /><PhoneUI x={220} y={170} a={k(f, f0, f0 + 10)} glow={p.txt.appRed ? RD : undefined}>
+    <div style={{position: 'absolute', left: 40, top: 100, fontSize: 42, fontWeight: 800}}>{p.txt.appTitle}</div><div style={{position: 'absolute', left: 40, top: 160, fontSize: 30, color: TX2}}>{p.txt.appSub}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 260, textAlign: 'center', fontFamily: MONO, fontSize: 110, color: bc, textShadow: `0 0 40px ${bc}66`, transform: `scale(${Math.min(1, sp(f, f0 + 6))})`}}>{p.txt.appBig}</div>
+    {rows.map(([a, b, c], i) => <div key={i} style={{position: 'absolute', left: 40, right: 40, top: 470 + i * 130, height: 110, borderRadius: 22, background: A1, border: `2px solid ${BRD}`, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 30px', fontSize: 34, fontWeight: 800, opacity: k(f, f0 + 12 + i * 8, f0 + 22 + i * 8)}}><span style={{color: TX2}}>{a}</span><span style={{fontFamily: MONO, color: c === 'g' ? GR : c === 'r' ? RD : TX}}>{b}</span></div>)}
+    {p.txt.appBtn && <div style={{position: 'absolute', left: 40, right: 40, bottom: 80, height: 130, borderRadius: 30, background: p.txt.appBtnColor === 'r' ? RD : GR, color: '#03150a', fontWeight: 800, fontSize: 52, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>{f > tapAt + 6 && p.txt.appBtnDone ? p.txt.appBtnDone : p.txt.appBtn}</div>}
+  </PhoneUI>{p.txt.appTap && <Tap x={540} y={1300} at={tapAt} />}</>); };
+const MAP: {[k: string]: React.FC<SP>} = {S1, S1b, S2, S3, S4, S5, S6, S7, S8, S9, S10, S11, S12, S13, S14, S15, S16, S17, S18b, S19, S20, S21, Chat, App};
 const SC = [S1, S1b, S2, S3, S4, S5, S6, S7, S9, S8, S10, S11, S12, S13, S14, S15, S16, S17, S18b, S19, S20, S21];
+const Cover: React.FC<{p: AshProps}> = ({p}) => (<AbsoluteFill style={{background: BG0}}>
+  <Bg red={0.5} />
+  <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 62%, ${RD}33, transparent 55%)`}} />
+  <div style={{position: 'absolute', left: 0, right: 0, top: 120, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 44, letterSpacing: 12, color: TX2}}>{p.txt.series}</div>
+  <div style={{position: 'absolute', left: 0, right: 0, top: 200, display: 'flex', justifyContent: 'center'}}><div style={{padding: '18px 54px', borderRadius: 60, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 64, letterSpacing: 4}}>{p.txt.epLabel}</div></div>
+  <div style={{position: 'absolute', left: 50, right: 50, top: 360, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 128, lineHeight: 1.0, color: TX, letterSpacing: -3, textTransform: 'uppercase', textShadow: '0 10px 30px rgba(0,0,0,0.8)'}}>{p.txt.coverTopic}</div>
+  <div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: MONO, fontSize: 96, color: RD, textShadow: `0 0 50px ${RD}`}}>{p.txt.coverMoney}</div>
+  <Guy expr="shock" x={540} y={820} sc={1.45} sweat />
+</AbsoluteFill>);
 export const Ash: React.FC<AshProps> = (p) => {
-  loadFonts(); const f = useCurrentFrame(); const t = f / FPS;
-  let i = 0; p.T.forEach((st, j) => { if (t >= st) i = j; });
-  const f0 = s(p.T[i]); const f1 = i < p.T.length - 1 ? s(p.T[i + 1]) : s(p.dur);
-  const C = SC[i]; const inK = k(f, f0, f0 + 7); const push = 1 + 0.03 * k(f, f0, f1, Easing.linear);
+  loadFonts(); if ((p as any).coverOnly) return <Cover p={p} />; const f = useCurrentFrame(); const t = f / FPS;
+  const seq = p.seq || p.T.map((tt, j) => ({k: '', t: tt, o: {}, j}));
+  let i = 0; seq.forEach((sc, j) => { if (t >= sc.t) i = j; });
+  const f0 = s(seq[i].t); const f1 = i < seq.length - 1 ? s(seq[i + 1].t) : s(p.dur);
+  const C = p.seq ? MAP[seq[i].k] : SC[i]; const pp = p.seq ? {...p, txt: {...p.txt, ...(seq[i].o || {})}, num: {...p.num, ...((seq[i] as any).n || {})}} : p; const inK = k(f, f0, f0 + 7); const push = 1 + 0.03 * k(f, f0, f1, Easing.linear);
   const W = React.useMemo(() => parseWords(p.words), [p.words]);
   return (<AbsoluteFill style={{background: BG0, overflow: 'hidden'}}>
-    <AbsoluteFill style={{transform: `scale(${(1.04 - 0.04 * inK) * push})`}}><C f0={f0} f1={f1} p={p} /></AbsoluteFill>
+    <AbsoluteFill style={{transform: `scale(${(1.04 - 0.04 * inK) * push})`}}><C f0={f0} f1={f1} p={pp} /></AbsoluteFill>
     <AbsoluteFill style={{background: '#fff', opacity: 0.12 * (1 - k(f, f0, f0 + 4))}} />
     <LikePill at={s(p.likeAt)} end={s(p.likeEnd)} txt={p.txt.likePill} />
     <Caps W={W} breaks={p.breaks} />
