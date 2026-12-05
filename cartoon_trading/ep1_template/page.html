@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Aarav Trading Story – Episode 1</title>
+<style>html,body{margin:0;background:#000}canvas{display:block;width:100%;max-width:540px;margin:auto}</style></head>
+<body><canvas id="c" width="1080" height="1920"></canvas>
+<script src="ct_engine.js"></script>
+<script>
+const WORDS = [{"w": "EK", "s": 0.05, "e": 0.239, "k": 0}, {"w": "TRADE", "s": 0.259, "e": 0.604, "k": 0}, {"w": "NE", "s": 0.624, "e": 0.813, "k": 0}, {"w": "AARAV", "s": 0.833, "e": 1.178, "k": 0}, {"w": "KI", "s": 1.198, "e": 1.387, "k": 0}, {"w": "POORI", "s": 1.407, "e": 1.752, "k": 0}, {"w": "SALARY,", "s": 1.772, "e": 2.17, "k": 1}, {"w": "SIRF", "s": 2.55, "e": 2.786, "k": 0}, {"w": "DAS", "s": 2.806, "e": 2.999, "k": 1}, {"w": "MINUTE", "s": 3.019, "e": 3.34, "k": 1}, {"w": "MEIN", "s": 3.36, "e": 3.595, "k": 0}, {"w": "KHATAM", "s": 3.615, "e": 3.936, "k": 0}, {"w": "KAR", "s": 3.956, "e": 4.15, "k": 0}, {"w": "DI…", "s": 4.17, "e": 4.32, "k": 0}, {"w": "AUR", "s": 5.07, "e": 5.226, "k": 0}, {"w": "END", "s": 5.246, "e": 5.402, "k": 0}, {"w": "TAK", "s": 5.422, "e": 5.578, "k": 0}, {"w": "DEKHNA,", "s": 5.598, "e": 5.86, "k": 0}, {"w": "MAIN", "s": 6.26, "e": 6.533, "k": 0}, {"w": "BATAUNGA", "s": 6.553, "e": 7.02, "k": 0}, {"w": "ASLI", "s": 7.35, "e": 7.601, "k": 0}, {"w": "GALTI", "s": 7.621, "e": 7.918, "k": "r"}, {"w": "KYA", "s": 7.938, "e": 8.144, "k": 0}, {"w": "THI.", "s": 8.164, "e": 8.37, "k": 0}, {"w": "AARAV,", "s": 9.52, "e": 9.82, "k": 1}, {"w": "23", "s": 10.37, "e": 10.561, "k": 1}, {"w": "SAAL", "s": 10.581, "e": 10.879, "k": 0}, {"w": "KA,", "s": 10.899, "e": 11.09, "k": 0}, {"w": "CHHOTE", "s": 11.33, "e": 11.618, "k": 0}, {"w": "SHEHAR", "s": 11.638, "e": 11.926, "k": 0}, {"w": "SE.", "s": 11.946, "e": 12.08, "k": 0}, {"w": "MAHINE", "s": 12.74, "e": 13.247, "k": 0}, {"w": "KI", "s": 13.267, "e": 13.511, "k": 0}, {"w": "SALARY,", "s": 13.531, "e": 14.039, "k": 0}, {"w": "₹25,000.", "s": 14.059, "e": 14.5, "k": "r"}, {"w": "EK", "s": 15.41, "e": 15.571, "k": 0}, {"w": "TELEGRAM", "s": 15.591, "e": 16.022, "k": 1}, {"w": "GROUP", "s": 16.042, "e": 16.338, "k": 0}, {"w": "NE", "s": 16.358, "e": 16.519, "k": 0}, {"w": "KAHA,", "s": 16.539, "e": 16.79, "k": 0}, {"w": "\"GOLD", "s": 17.53, "e": 17.83, "k": 0}, {"w": "KAL", "s": 17.85, "e": 18.097, "k": 0}, {"w": "PAKKA", "s": 18.117, "e": 18.47, "k": 1}, {"w": "UPAR", "s": 18.49, "e": 18.79, "k": 0}, {"w": "JAAYEGA.", "s": 18.81, "e": 19.27, "k": 0}, {"w": "FULL", "s": 19.58, "e": 19.83, "k": 1}, {"w": "LOT", "s": 19.85, "e": 20.055, "k": 1}, {"w": "LAGAO.\"", "s": 20.075, "e": 20.37, "k": 0}, {"w": "AARAV", "s": 21.29, "e": 21.612, "k": 0}, {"w": "NE", "s": 21.632, "e": 21.808, "k": 0}, {"w": "SOCHA,", "s": 21.828, "e": 22.15, "k": 0}, {"w": "BAS", "s": 22.62, "e": 22.897, "k": 0}, {"w": "EK", "s": 22.917, "e": 23.134, "k": 0}, {"w": "TRADE…", "s": 23.154, "e": 23.55, "k": 1}, {"w": "AUR", "s": 24.13, "e": 24.313, "k": 0}, {"w": "ZINDAGI", "s": 24.333, "e": 24.679, "k": 0}, {"w": "BADAL", "s": 24.699, "e": 24.964, "k": 1}, {"w": "JAAYEGI.", "s": 24.984, "e": 25.33, "k": 0}, {"w": "USNE", "s": 26.25, "e": 26.562, "k": 0}, {"w": "POORE", "s": 26.582, "e": 26.949, "k": 0}, {"w": "₹25,000", "s": 26.969, "e": 27.336, "k": 1}, {"w": "LAGA", "s": 27.356, "e": 27.668, "k": 0}, {"w": "DIYE.", "s": 27.688, "e": 28.0, "k": 0}, {"w": "NA", "s": 28.5, "e": 28.732, "k": 0}, {"w": "STOP", "s": 28.752, "e": 29.111, "k": "r"}, {"w": "LOSS,", "s": 29.131, "e": 29.489, "k": "r"}, {"w": "NA", "s": 29.509, "e": 29.742, "k": 0}, {"w": "PLAN.", "s": 29.762, "e": 30.12, "k": "r"}, {"w": "PEHLE", "s": 31.06, "e": 31.314, "k": 0}, {"w": "PAANCH", "s": 31.334, "e": 31.627, "k": 0}, {"w": "MINUTE,", "s": 31.647, "e": 31.94, "k": 0}, {"w": "PLUS", "s": 32.35, "e": 32.815, "k": 1}, {"w": "₹3,000.", "s": 32.835, "e": 33.3, "k": 1}, {"w": "DIL", "s": 34.08, "e": 34.285, "k": 0}, {"w": "ZOR", "s": 34.305, "e": 34.51, "k": 0}, {"w": "SE", "s": 34.53, "e": 34.69, "k": 0}, {"w": "DHADAKNE", "s": 34.71, "e": 35.14, "k": 0}, {"w": "LAGA.", "s": 35.16, "e": 35.41, "k": 0}, {"w": "PHIR", "s": 36.2, "e": 36.406, "k": 0}, {"w": "EK", "s": 36.426, "e": 36.557, "k": 0}, {"w": "NEWS", "s": 36.577, "e": 36.784, "k": "r"}, {"w": "AAYI…", "s": 36.804, "e": 37.01, "k": 0}, {"w": "AUR", "s": 37.68, "e": 37.935, "k": 0}, {"w": "CHART", "s": 37.955, "e": 38.32, "k": 0}, {"w": "NEECHE", "s": 38.53, "e": 38.864, "k": 0}, {"w": "GIRNE", "s": 38.884, "e": 39.174, "k": "r"}, {"w": "LAGA.", "s": 39.194, "e": 39.44, "k": 0}, {"w": "MINUS", "s": 40.3, "e": 40.829, "k": 0}, {"w": "₹5,000…", "s": 40.849, "e": 41.3, "k": "r"}, {"w": "MINUS", "s": 42.02, "e": 42.6, "k": 0}, {"w": "₹12,000…", "s": 42.62, "e": 43.2, "k": "r"}, {"w": "AARAV", "s": 44.08, "e": 44.44, "k": 0}, {"w": "NE", "s": 44.46, "e": 44.657, "k": 0}, {"w": "SOCHA,", "s": 44.677, "e": 45.036, "k": 0}, {"w": "WAPAS", "s": 45.056, "e": 45.416, "k": 0}, {"w": "AAYEGA.", "s": 45.436, "e": 45.85, "k": 0}, {"w": "MINUS", "s": 46.61, "e": 47.305, "k": 0}, {"w": "₹25,000.", "s": 47.325, "e": 48.02, "k": "r"}, {"w": "ACCOUNT,", "s": 48.8, "e": 49.39, "k": 0}, {"w": "ZERO.", "s": 49.77, "e": 50.1, "k": "r"}, {"w": "GALTI", "s": 50.6, "e": 50.862, "k": 0}, {"w": "MARKET", "s": 50.882, "e": 51.185, "k": 1}, {"w": "KI", "s": 51.205, "e": 51.346, "k": 0}, {"w": "NAHI", "s": 51.366, "e": 51.588, "k": 0}, {"w": "THI.", "s": 51.608, "e": 51.79, "k": 0}, {"w": "GALTI", "s": 52.27, "e": 52.634, "k": 0}, {"w": "THI,", "s": 52.654, "e": 52.909, "k": 0}, {"w": "EK", "s": 52.929, "e": 53.128, "k": 0}, {"w": "HI", "s": 53.148, "e": 53.348, "k": 0}, {"w": "TRADE", "s": 53.368, "e": 53.732, "k": 0}, {"w": "MEIN", "s": 53.752, "e": 54.061, "k": 0}, {"w": "POORA", "s": 54.081, "e": 54.446, "k": 1}, {"w": "PAISA,", "s": 54.466, "e": 54.83, "k": 1}, {"w": "BINA", "s": 55.18, "e": 55.471, "k": 0}, {"w": "STOP", "s": 55.491, "e": 55.782, "k": "r"}, {"w": "LOSS", "s": 55.802, "e": 56.093, "k": "r"}, {"w": "KE.", "s": 56.113, "e": 56.3, "k": 0}, {"w": "RULE", "s": 57.41, "e": 57.627, "k": 0}, {"w": "NUMBER", "s": 57.647, "e": 57.942, "k": 0}, {"w": "EK:", "s": 57.962, "e": 58.1, "k": 1}, {"w": "EK", "s": 58.87, "e": 59.105, "k": 0}, {"w": "TRADE", "s": 59.125, "e": 59.552, "k": 0}, {"w": "MEIN", "s": 59.572, "e": 59.935, "k": 0}, {"w": "ACCOUNT", "s": 59.955, "e": 60.51, "k": 0}, {"w": "KA", "s": 60.53, "e": 60.765, "k": 0}, {"w": "1-2%", "s": 60.785, "e": 61.02, "k": 1}, {"w": "SE", "s": 61.04, "e": 61.276, "k": 0}, {"w": "ZYADA", "s": 61.296, "e": 61.722, "k": 0}, {"w": "RISK", "s": 61.742, "e": 62.105, "k": 1}, {"w": "MAT", "s": 62.126, "e": 62.425, "k": 0}, {"w": "LO.", "s": 62.445, "e": 62.68, "k": 0}, {"w": "PAR", "s": 63.78, "e": 63.936, "k": 0}, {"w": "ASLI", "s": 63.956, "e": 64.148, "k": 0}, {"w": "MUSIBAT", "s": 64.168, "e": 64.466, "k": "r"}, {"w": "AB", "s": 64.486, "e": 64.607, "k": 0}, {"w": "SHURU", "s": 64.627, "e": 64.854, "k": 0}, {"w": "HUI…", "s": 64.874, "e": 65.03, "k": 0}, {"w": "KYUNKI", "s": 65.95, "e": 66.302, "k": 0}, {"w": "GHAR", "s": 66.322, "e": 66.582, "k": 0}, {"w": "KA", "s": 66.602, "e": 66.768, "k": 0}, {"w": "KIRAYA,", "s": 66.788, "e": 67.14, "k": "r"}, {"w": "AUR", "s": 67.44, "e": 67.677, "k": 0}, {"w": "MAA", "s": 67.697, "e": 67.935, "k": 0}, {"w": "KI", "s": 67.955, "e": 68.141, "k": 0}, {"w": "DAWAI,", "s": 68.161, "e": 68.501, "k": "r"}, {"w": "SAB", "s": 68.521, "e": 68.759, "k": 0}, {"w": "ISI", "s": 68.779, "e": 69.016, "k": 0}, {"w": "SALARY", "s": 69.036, "e": 69.428, "k": 0}, {"w": "SE", "s": 69.448, "e": 69.634, "k": 0}, {"w": "AANA", "s": 69.654, "e": 69.943, "k": 0}, {"w": "THA.", "s": 69.963, "e": 70.2, "k": 0}, {"w": "AARAV", "s": 71.15, "e": 71.398, "k": 0}, {"w": "AB", "s": 71.418, "e": 71.552, "k": 0}, {"w": "KYA", "s": 71.572, "e": 71.743, "k": 0}, {"w": "KAREGA?", "s": 71.763, "e": 72.05, "k": 1}, {"w": "PART", "s": 73.23, "e": 73.518, "k": 1}, {"w": "2", "s": 73.538, "e": 73.672, "k": 1}, {"w": "MEIN.", "s": 73.692, "e": 73.98, "k": 0}];
+const AARAV = { shirt: '#5f6b8a', pants: '#1c2433', hair: 'boy', skin: '#e0a067', seed: 0 };
+const MAA = { shirt: '#1f6f86', saree: true, sareeAccent: '#e3a83c', hair: 'bun', bindi: true, skin: '#d99a62', seed: 1.7 };
+const talking = t => WORDS.some(w => t >= w.s && t <= w.e + .03);
+const A = (o) => Object.assign({}, AARAV, o);
+
+const STORY = {
+  duration: 75, badge: 'EP 1 · PEHLI GALTI', badgeUntil: 9.4, watermark: 'AARAV · TRADING STORY', words: WORDS,
+  scenes: [
+    { s: 0, e: 5.0, zoom: .08, draw(ctx, lt, t) { bgGreenGlow(ctx, t);
+        bigText(ctx, '₹25,000', 540, 700, { lt, size: 190, color: '#7ddc2f', glow: '#39ff6a' });
+        if (lt > 2.4) bigText(ctx, '10 MINUTE', 540, 900, { lt: lt - 2.4, size: 120, color: '#fff' });
+        if (lt > 2.4) sticker(ctx, 'KHATAM', 540, 1060, { lt: lt - 3.2, theme: 'red', rot: -4, size: 60 });
+        puppet(ctx, 900, 1880, .9, A({ mood: 'shocked', pose: 'idle', bust: true }), t); } },
+    { s: 5.0, e: 9.4, zoom: .1, draw(ctx, lt, t) { bgNavy(ctx, t, 'dark'); glowSpot(ctx, 540, 900, 600, 'rgba(241,199,91,A)', .25);
+        bigText(ctx, 'ASLI GALTI', 540, 520, { lt, size: 140, color: '#f1c75b', glow: '#f1c75b' });
+        bigText(ctx, '?', 540, 720, { lt: lt - .3, size: 200, color: '#fff' });
+        puppet(ctx, 540, 1600, 1.15, A({ mood: 'worried', pose: 'think', bust: false, look: -1 }), t); } },
+    { s: 9.4, e: 14.9, zoom: .07, draw(ctx, lt, t) { bgNavy(ctx, t, 'navy');
+        puppet(ctx, 540, 1350, 1.3, A({ mood: 'neutral', pose: lt < 1 ? 'wave' : 'idle', poseFrom: lt < 1 ? 'idle' : 'wave', poseW: lt < 1 ? clamp01(lt / .3) : clamp01((lt - 1) / .3) }), t);
+        sticker(ctx, 'AARAV', 270, 380, { lt: lt - .1, theme: 'white', rot: -5, size: 56 });
+        sticker(ctx, 'AGE 23', 800, 470, { lt: lt - 1.0, theme: 'gold', rot: 4 });
+        sticker(ctx, 'CHHOTA SHEHAR', 300, 600, { lt: lt - 1.9, theme: 'white', rot: -3 });
+        sticker(ctx, 'SALARY ₹25,000', 720, 720, { lt: lt - 3.4, theme: 'green', rot: 3, size: 50 }); } },
+    { s: 14.9, e: 21.0, zoom: .05, draw(ctx, lt, t) { bgRoom(ctx, t, { dim: .55, clock: '11:48' });
+        ctx.save(); ctx.translate(600, 250); ctx.scale(1.35, 1.35); phoneChat(ctx, 0, 0, lt, [{ text: 'GOLD KAL PAKKA UP', sub: '100% SURE  11:48 PM', at: 2.6 }, { text: 'FULL LOT LAGAO!!', sub: 'VIP ONLY  11:49 PM', at: 4.7 }], { group: 'GOLD SIGNALS VIP', members: '48,210 members' }); ctx.restore();
+        puppet(ctx, 230, 1820, .95, A({ mood: lt > 2.6 ? 'shocked' : 'neutral', pose: 'phone', bust: true, look: 1 }), t);
+        if (lt > 1) sticker(ctx, 'TELEGRAM GROUP', 300, 1400, { lt: lt - 1, theme: 'gold', rot: -4, size: 40 }); } },
+    { s: 21.0, e: 25.9, zoom: .12, draw(ctx, lt, t) { bgNavy(ctx, t, 'plum'); glowSpot(ctx, 540, 1100, 700, 'rgba(241,170,80,A)', .35);
+        bigText(ctx, 'BAS EK TRADE', 540, 420, { lt, size: 120, color: '#fff', underline: '#7ddc2f' });
+        puppet(ctx, 540, 1700, 1.45, A({ mood: lt > 2.4 ? 'happy' : 'neutral', pose: 'idle', bust: true }), t);
+        if (lt > 2.4) { sticker(ctx, '₹₹₹ DREAM CAR', 260, 700, { lt: lt - 2.4, theme: 'gold', rot: -6, size: 40 }); sticker(ctx, 'NEW PHONE', 820, 780, { lt: lt - 2.8, theme: 'gold', rot: 5, size: 40 }); } } },
+    { s: 25.9, e: 30.6, zoom: .08, draw(ctx, lt, t) { bgNavy(ctx, t, 'dark');
+        bigText(ctx, 'ALL IN', 540, 560, { lt, size: 200, color: '#f1c75b', glow: '#f1c75b' });
+        sticker(ctx, '₹25,000', 540, 780, { lt: lt - .5, theme: 'gold', size: 60 });
+        if (lt > 2.6) { bigText(ctx, 'STOP LOSS', 540, 1000, { lt: lt - 2.6, size: 110, color: '#ff4d3d', strike: true }); sticker(ctx, 'NO PLAN', 540, 1180, { lt: lt - 3.6, theme: 'red', rot: -4, size: 54 }); }
+        puppet(ctx, 880, 1880, .8, A({ mood: 'determined', pose: 'idle', bust: true }), t); } },
+    { s: 30.6, e: 35.9, zoom: .05, draw(ctx, lt, t) { bgNavy(ctx, t, 'dark');
+        candleChart(ctx, 90, 300, 900, 760, clamp01(lt / 4), 'up', t);
+        if (lt > 1.6) pnlCard(ctx, 540, 1230, 3000 * clamp01((lt - 1.6) / .9), lt - 1.6);
+        puppet(ctx, 170, 1880, .8, A({ mood: 'happy', pose: 'idle', bust: true }), t);
+        if (lt > 3.4) sticker(ctx, 'DHAK DHAK', 820, 1500, { lt: lt - 3.4, theme: 'green', rot: 6 }); } },
+    { s: 35.9, e: 40.0, zoom: .04, shake: .8, draw(ctx, lt, t) { bgNavy(ctx, t, 'dark');
+        candleChart(ctx, 90, 420, 900, 760, clamp01(.25 + lt / 4), 'crash', t);
+        newsBanner(ctx, 220, lt, 'FED SHOCK: GOLD GIRA');
+        puppet(ctx, 900, 1880, .8, A({ mood: 'shocked', pose: 'idle', bust: true }), t); } },
+    { s: 40.0, e: 46.4, zoom: .06, draw(ctx, lt, t) { bgNavy(ctx, t, 'redDark'); glowSpot(ctx, 540, 600, 600, 'rgba(255,60,50,A)', .25);
+        const v = lt < 2.1 ? -5000 * clamp01(lt / .6) : -5000 - 7000 * clamp01((lt - 2.1) / .7);
+        pnlCard(ctx, 540, 450, v, lt);
+        puppet(ctx, 540, 1450, 1.2, A({ mood: 'panic', pose: lt < 4 ? 'panic' : 'hold', poseFrom: lt < 4 ? 'idle' : 'panic', poseW: lt < 4 ? clamp01(lt / .3) : clamp01((lt - 4) / .3), sweat: true }), t);
+        if (lt > 4.1) sticker(ctx, 'WAPAS AAYEGA?', 540, 800, { lt: lt - 4.1, theme: 'white', rot: -3, size: 54 }); } },
+    { s: 46.4, e: 50.4, zoom: .1, shake: 1.0, draw(ctx, lt, t) { bgNavy(ctx, t, 'dark'); glowSpot(ctx, 540, 760, 650, 'rgba(255,40,40,A)', .35);
+        bigText(ctx, '-₹25,000', 540, 560, { lt, size: 150, color: '#ff4d3d', glow: '#ff2a2a' });
+        if (lt > 2.4) bigText(ctx, 'ACCOUNT: ₹0', 540, 820, { lt: lt - 2.4, size: 110, color: '#fff' });
+        puppet(ctx, 540, 1750, 1.1, A({ mood: 'sad', pose: 'headhold', bust: false }), t); } },
+    { s: 50.4, e: 57.0, zoom: .05, draw(ctx, lt, t) { bgGreenGlow(ctx, t);
+        checklist(ctx, 'GALTI KYA THI?', [{ text: 'POORA PAISA, EK TRADE', state: 'x', at: 2.0 }, { text: 'NO STOP LOSS', state: 'x', at: 4.9 }, { text: 'TELEGRAM KI TIP', state: 'x', at: 5.6 }], 540, 360, lt, { border: '#ff4d3d' });
+        puppet(ctx, 880, 1880, .85, A({ mood: 'sad', pose: 'idle', bust: true }), t); } },
+    { s: 57.0, e: 63.6, zoom: .05, draw(ctx, lt, t) { bgGreenGlow(ctx, t);
+        bigText(ctx, 'RULE #1', 540, 360, { lt, size: 150, color: '#7ddc2f', glow: '#39ff6a' });
+        checklist(ctx, 'HAR TRADE MEIN', [{ text: 'RISK SIRF 1-2%', state: 'check', at: 2.2 }, { text: 'STOP LOSS PEHLE', state: 'check', at: 3.4 }, { text: 'PLAN, PHIR TRADE', state: 'check', at: 4.4 }], 540, 560, lt);
+        puppet(ctx, 200, 1880, .85, A({ mood: 'determined', pose: 'idle', bust: true }), t); } },
+    { s: 63.6, e: 70.6, zoom: .05, draw(ctx, lt, t) { bgRoom(ctx, t, { calendar: '1st', dim: .1 });
+        puppet(ctx, 290, 1420, 1.05, Object.assign({}, MAA, { mood: 'worried', pose: 'hold' }), t);
+        puppet(ctx, 790, 1440, 1.05, A({ mood: 'sad', pose: 'sad', look: -1 }), t);
+        sticker(ctx, 'KIRAYA ₹8,000', 330, 420, { lt: lt - 2.4, theme: 'red', rot: -5 });
+        sticker(ctx, 'MAA KI DAWAI ₹2,500', 650, 580, { lt: lt - 4.0, theme: 'red', rot: 4, size: 40 });
+        sticker(ctx, 'BALANCE ₹0', 560, 760, { lt: lt - 5.2, theme: 'gold', rot: -2 }); } },
+    { s: 70.6, e: 75.0, zoom: .06, noFade: false, draw(ctx, lt, t) {
+        if (lt < 2.5) { bgRoad(ctx, t); puppet(ctx, 540, 1500, .9, A({ mood: 'sad', pose: 'sad' }), t); }
+        else { bgNavy(ctx, t, 'dark'); glowSpot(ctx, 540, 820, 500, 'rgba(120,140,255,A)', .18);
+          bigText(ctx, 'PART 2', 540, 760, { lt: lt - 2.5, size: 150, color: '#c9cde0', pop: true });
+          ctx.globalAlpha = clamp01((lt - 2.9) / .4); ctx.fillStyle = '#9aa0b5'; ctx.font = `700 38px ${FONT}`; ctx.textAlign = 'center';
+          ctx.fillText('Fictional story. Not financial advice.', 540, 1520); ctx.fillText('Trading mein risk hota hai.', 540, 1575); ctx.globalAlpha = 1; } } }
+  ]
+};
+// mouth moves only while the narrator speaks and Aarav is on screen as the speaker-equivalent: keep it subtle (off)
+runStory(STORY);
+</script></body></html>
