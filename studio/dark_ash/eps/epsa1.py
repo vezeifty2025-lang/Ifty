@@ -1,0 +1,17 @@
+# Standalone reel A (Bunty voice): expiry-day option + Papa's retirement money
+LINES = [
+ ('shouting][panicked','पापा के रिटायरमेंट के पाँच लाख... बीस मिनट में ज़ीरो!','Papa ke RETIREMENT ke paanch LAAKH... bees minute mein ZERO!','S1',{'hookSub':'EXPIRY DAY · ₹5,00,000 → ₹0'},{'stake':500000,'left':0}),
+ ('whispers','आख़िर तक देखना, ये एक गलती तुम्हारे पैसे बचा सकती है।','Aakhir tak dekhna, ye ek galti tumhare paise bacha sakti hai.','S1b',{'promise1':'AAKHIR TAK','promise2':'1 GALTI','promise3':'jo tumhare paise bachayegi'}),
+ ('excited','रोहन को एक रील दिखी। एक्सपायरी के दिन दो रुपये का ऑप्शन, शाम तक दो सौ!','Rohan ko ek reel dikhi. EXPIRY ke din do rupaye ka option, shaam tak do SAU!','Chat',{'chatName':'OPTION KING 👑','chatIcon':'👑','chatColor':'#DC2626','chatSub':'12,480 members','msgs':'them|EXPIRY SPECIAL 🔥;them|₹2 ka option → ₹200 😱;them|100X pakka 💯;me|Kitna lagaun?'}),
+ ('laughs][excited','पापा सो रहे थे। रोहन ने उनके अकाउंट से पाँच लाख निकाले, सब एक ही ट्रेड में!','Papa so rahe the. Rohan ne unke account se paanch LAAKH nikaale, sab ek hi TRADE mein!','S11',{'orderRows':'Amount|₹5,00,000|r;Option|₹2 · EXPIRY|r;STOP LOSS|NONE|r','orderBtn':'BUY'}),
+ ('excited','पहले पाँच मिनट, प्लस चालीस हज़ार! रोहन उछल पड़ा।','Pehle paanch minute, PLUS chaalees hazaar! Rohan uchhal pada.','S12',{},{'floatProfit':40000}),
+ ('tense','फिर मार्केट पलटा। प्रीमियम गिरने लगा, नीचे... और नीचे।','Phir market palta. Premium girne laga, neeche... aur neeche.','S15',{'equityLabel':'OPTION PREMIUM','slLabel':'STOP LOSS: NONE'},{'stake':500000,'left':60000}),
+ ('panicked][desperate','माइनस दो लाख। माइनस चार लाख। वापस आएगा... आएगा ना?','MINUS do laakh. MINUS chaar laakh. Wapas aayega... aayega na?','S16'),
+ ('crying','साढ़े तीन बजे। अकाउंट में बचे, ज़ीरो।','Saadhe teen baje. Account mein bache, ZERO.','S17',{'envelope':'Papa ki Retirement 💼','khatam':'₹0'},{'left':0}),
+ ('sad','तभी पापा का फ़ोन आया। बेटा, पेंशन वाले पैसे सँभाल के रखना।','Tabhi Papa ka phone aaya. Beta, pension wale paise sambhaal ke rakhna.','S18b',{'caller':'Papa ❤','parentLine':'"Beta, pension wale paise sambhaal ke rakhna."'}),
+ ('serious','सेबी की स्टडी: एफ़ एंड ओ में दस में से क़रीब नौ लोग पैसा गँवाते हैं।','SEBI ki study: F and O mein das mein se kareeb NAU log paisa gawaate hain.','App',{'appTitle':'SEBI Study 📊','appSub':'Individual F&O traders · FY26','appBig':'87.7% LOSS','appBigColor':'r','appRed':'1','appRows':'Lost money|87.7%|r;Total loss|₹91,685 Cr|r;Expiry lottery|🚩|r'}),
+ ('firm','याद रखो। एक्सपायरी का सस्ता ऑप्शन सस्ता नहीं, लॉटरी टिकट है। और जो पैसा तुम्हारा नहीं, उससे कभी नहीं।','Yaad rakho. EXPIRY ka sasta option sasta nahi, LOTTERY ticket hai. Aur jo paisa tumhara nahi, usse KABHI nahi.','S19',{'howLine1':'SASTA OPTION =','howLine2':'LOTTERY TICKET'}),
+ ('whispers','अब रोहन पापा को सच बताए, या छुपाए? कमेंट करो। और उस दोस्त को भेजो जो एक्सपायरी पे ऑप्शन ख़रीदता है।','Ab Rohan Papa ko SACH bataaye, ya chhupaaye? Comment karo. Aur us dost ko bhejo jo EXPIRY pe option khareedta hai.','S21',{'partLabel':'SACH?','question':'Rohan Papa ko sach bataaye ya chhupaaye? Comment karo 👇','endPill':'📤 EXPIRY WALE DOST KO BHEJO'}),
+]
+TXT = {'cur':'₹','pair':'NIFTY OPTION','demoLabel':'NIFTY · LIVE','series':"ROHAN'S TRADING STORY",'likePill':'','promise1':'AAKHIR TAK','promise2':'1 GALTI','tapri':'CHAI TAPRI ☕','caller':'Papa ❤','epLabel':'EXPIRY DAY','coverTopic':'₹2 Option Trap','coverMoney':'₹5 LAKH → ₹0'}
+NUM = {'stake':500000,'left':0,'demo':0,'extra':0,'floatProfit':0}

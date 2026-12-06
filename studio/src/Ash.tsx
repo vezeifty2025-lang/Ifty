@@ -259,7 +259,7 @@ const S21: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const a = 
   <div style={{position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 200, color: TX, opacity: a, letterSpacing: -4}}>{p.txt.partLabel || 'PART 2'}</div>
   <div style={{position: 'absolute', left: 240, right: 240, top: 640, height: 3, background: '#9CA3AF', transform: `scaleX(${a})`}} />
   <div style={{position: 'absolute', left: 100, right: 100, top: 700, textAlign: 'center', fontFamily: F, fontWeight: 800, fontSize: 54, lineHeight: 1.25, color: TX, opacity: k(f, f0 + 10, f0 + 22)}}>{p.txt.question}</div>
-  <div style={{position: 'absolute', left: 0, right: 0, top: 1040, display: 'flex', justifyContent: 'center', opacity: k(f, f0 + 20, f0 + 30)}}><div style={{padding: '30px 60px', borderRadius: 80, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 48, transform: `scale(${1 + 0.04 * Math.sin(f / 5)})`}}>♥ LIKE & FOLLOW FOR {p.txt.partLabel || 'PART 2'}</div></div></>); };
+  <div style={{position: 'absolute', left: 0, right: 0, top: 1040, display: 'flex', justifyContent: 'center', opacity: k(f, f0 + 20, f0 + 30)}}><div style={{padding: '30px 60px', borderRadius: 80, background: '#E5E7EB', color: '#111418', fontFamily: F, fontWeight: 800, fontSize: 48, transform: `scale(${1 + 0.04 * Math.sin(f / 5)})`}}>{p.txt.endPill || `♥ LIKE & FOLLOW FOR ${p.txt.partLabel || 'PART 2'}`}</div></div></>); };
 
 const S1b: React.FC<SP> = ({f0, p}) => { const f = useCurrentFrame(); const a = sp(f, f0 + 4); return (<><Bg />
   <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle at 50% 42%, ${RD}26, transparent 50%)`}} />

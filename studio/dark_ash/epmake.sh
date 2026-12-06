@@ -4,7 +4,7 @@ set -e
 N=$1; URL=$2; cd /home/claude/cbx
 curl -s -o eps/vo$N.mp3 "$URL"
 D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 eps/vo$N.mp3)
-python3 comp.py eps/vo$N.mp3 eps/vo${N}_c.wav $D 1.0
+python3 comp.py eps/vo$N.mp3 eps/vo${N}_c.wav $D ${TEMPO:-1.0}
 sed -e "s#('vo_quiz.mp3','q.json')#('eps/vo${N}_c.wav','eps/w$N.json')#" trq.py > eps/trq$N.py
 python3 eps/trq$N.py > /dev/null 2>&1
 python3 fixgaps.py eps/vo${N}_c.wav eps/w$N.json eps/w$N.json > /dev/null 2>&1 || true

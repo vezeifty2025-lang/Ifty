@@ -7,7 +7,7 @@ import json,sys
 n,t,m=sys.argv[1:]
 d=json.load(open(f'specs_ep{n}.json'))
 d['coverOnly']=True
-d['txt'].update({'epLabel':f'EPISODE {n}','coverTopic':t,'coverMoney':m})
+d['txt'].update({'epLabel':f'EPISODE {n}' if n.isdigit() else d['txt'].get('epLabel',''),'coverTopic':t,'coverMoney':m})
 json.dump(d,open(f'/tmp/cover{n}.json','w'),ensure_ascii=False)
 PY
 npx remotion still src/index.ts Ash /home/claude/oml/cover_ep$N.png --props=/tmp/cover$N.json --frame=12 --log=error
