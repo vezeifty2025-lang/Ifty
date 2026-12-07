@@ -1,0 +1,24 @@
+LINES = [
+ ('tense','पूरी कॉलोनी एक ही शेयर के पीछे। गुप्ता जी ने एक लाख डाल दिए। रोहन पर भारी दबाव!','Poori colony ek hi SHARE ke peeche. Gupta ji ne ek LAAKH daal diye. Rohan par bhaari DABAAV!','S1',{'hookSub':'"KAL TAK DOUBLE" · SAB KHAREED RAHE'},{'stake':100000,'left':100000}),
+ ('serious','आख़िर में तीन सवाल, जो हर टिप से पहले पूछने चाहिए।','Aakhir mein TEEN sawaal, jo har TIP se pehle poochhne chahiye.','S1b',{'promise1':'AAKHIR MEIN','promise2':'3 SAWAAL','promise3':'har TIP se pehle'}),
+ ('excited','अमन बोला, भाई, सब ले रहे हैं, तो कुछ तो बात होगी! छूट गया तो?','Aman bola, bhai, SAB le rahe hain, toh kuch toh baat hogi! CHHOOT gaya toh?','S3',{'boast':'"SAB LE RAHE HAIN!"'}),
+ ('curious','रोहन ने पूछा, अच्छा, ये कंपनी करती क्या है? अमन चुप।','Rohan ne poochha, achha, ye company KARTI kya hai? Aman CHUP.','S20',{'ideaLabel':'COMPANY KARTI KYA HAI?'}),
+ ('tense','अमन ने फ़ोन देखा। ग्रुप में बस रॉकेट वाले इमोजी, और कल तक डबल।','Aman ne phone dekha. Group mein bas ROCKET waale emoji, aur kal tak DOUBLE.','S10',{'pair':'TIP STOCK','swingTxt':'🚀 "KAL TAK DOUBLE" 🚀'}),
+ ('tense','गुप्ता जी से पूछा। बोले, पता नहीं बेटा, ग्रुप में किसी ने बताया।','Gupta ji se poochha. Bole, PATA NAHI beta, group mein kisi ne bataya.','Chat',{'chatName':'Gupta ji','chatIcon':'👴','chatColor':'#0891B2','chatSub':'online','msgs':'me|Uncle, ye company karti kya hai?;them|Pata nahi beta 🤷;them|Group mein kisi ne bataya;warn|Par SAB le rahe hain!'}),
+ ('whispers','तो टिप देने वाला कौन था? पहले लाइक और फ़ॉलो कर लो।','Toh TIP dene waala kaun tha? Pehle LIKE aur FOLLOW kar lo.','S16'),
+ ('calm','किसी को नहीं पता था। बस एक फ़ॉरवर्ड, और पूरी कॉलोनी का पैसा।','Kisi ko NAHI pata tha. Bas ek FORWARD, aur poori colony ka paisa.','S6',{'friendLine':'"Bas ek FORWARD?!"'}),
+ ('serious','अक्टूबर में सेबी चेयरमैन ने कहा था, किसी के कहने पर निवेश मत करो। सब कर रहे हैं, इसलिए भी नहीं।','October mein SEBI chairman ne kaha tha, kisi ke KEHNE par nivesh mat karo. SAB kar rahe hain, isliye bhi NAHI.','S14',{'newsLabel':'SEBI CHAIRMAN · OCT 2026'}),
+ ('confident','निवेश तब करो, जब तुम ख़ुद समझो।','Nivesh TAB karo, jab tum KHUD samjho.','S19',{'howLine1':'PEHLE SAMJHO','howLine2':'PHIR NIVESH'}),
+ ('serious','और सेबी के ही सर्वे में, सिर्फ़ छत्तीस परसेंट निवेशकों को बाज़ार की अच्छी या ठीक ठाक समझ थी।','Aur SEBI ke hi SURVEY mein, sirf chhattees percent niveshakon ko baazaar ki achhi ya theek thaak SAMAJH thi.','App',{'appTitle':'SEBI Survey 📋','appSub':'Investors ki market samajh','appBig':'SIRF 36%','appBigColor':'r','appRed':'1','appRows':'Achhi / theek samajh|36%|w;Baaki|64%|r'}),
+ ('confident','तो रोहन के तीन सवाल। एक, कंपनी करती क्या है? दो, टिप देने वाला सेबी रजिस्टर्ड है?','Toh Rohan ke TEEN sawaal. Ek, company karti KYA hai? Do, tip dene waala SEBI REGISTERED hai?','S11',{'pair':'TIP CHECK','orderRows':'1. Business samjha?|❓|w;2. SEBI registered?|❓|w;3. Aadha hua toh?|❓|w','orderBtn':'NO TRADE'}),
+ ('calm','और तीन, अगर ये आधा हो जाए, तो कितना नुक़सान झेल सकता हूँ?','Aur TEEN, agar ye AADHA ho jaaye, toh kitna nuksaan jhel sakta hoon?',None),
+ ('serious','अमन के पास एक भी जवाब नहीं था। इसलिए जवाब सीधा, नो ट्रेड।','Aman ke paas ek bhi JAWAAB nahi tha. Isliye jawaab seedha, NO TRADE.','S13',{'trapLabel':'0 JAWAAB = NO TRADE'}),
+ ('calm','शर्मा अंकल मुस्कुराए। बोले, जो पैसा तुम खो नहीं सकते, वो भीड़ के भरोसे कभी मत लगाओ।','Sharma uncle muskuraaye. Bole, jo paisa tum KHO nahi sakte, woh BHEED ke bharose kabhi mat lagao.',None),
+ ('confident','सबक़ एक लाइन में। भीड़ के पीछे नहीं, समझ के पीछे चलो।','Sabak ek line mein. BHEED ke peeche nahi, SAMAJH ke peeche chalo.','S9',{'ticker':'BHEED ✕ · SAMAJH ✓'}),
+ ('happy','अमन ने पैसा नहीं डाला, और गुप्ता जी ने अगली बार पहले रोहन से पूछने का वादा किया।','Aman ne paisa NAHI daala, aur Gupta ji ne agli baar pehle Rohan se POOCHHNE ka vaada kiya.','S5',{'tapri':'CHAI TAPRI ☕'}),
+ ('confident','और रोहन? उसका पैसा वहीं रहा, जहाँ उसकी समझ थी।','Aur Rohan? Uska paisa WAHIN raha, jahan uski SAMAJH thi.',None),
+ ('sinister','तभी रोहन को एक कॉल आया। आप अपना ट्रेडिंग अकाउंट हमें दे दो, हम चलाएँगे, रिस्क फ़्री प्रॉफ़िट।','Tabhi Rohan ko ek CALL aaya. Aap apna trading account HUMEIN de do, hum chalaayenge, RISK FREE profit.','S18b',{'caller':'Unknown +91 •••','parentLine':'"Account HUMEIN do. RISK-FREE profit!"'}),
+ ('curious','रोहन अकाउंट देगा या नहीं? कमेंट करो। पार्ट छब्बीस के लिए फ़ॉलो करो।','Rohan ACCOUNT dega ya nahi? Comment karo. Part 26 ke liye FOLLOW karo.','S21',{'partLabel':'PART 26','question':'Tum apna ACCOUNT dete? Comment karo 👇'}),
+]
+TXT = {'cur':'₹','series':"ROHAN'S TRADING STORY",'likePill':'Bheed ya samajh? LIKE &','promise1':'AAKHIR MEIN','promise2':'3 SAWAAL','tapri':'CHAI TAPRI ☕','caller':'Papa ❤','epLabel':'EPISODE 25','coverTopic':'Sab Khareed Rahe Hain','coverMoney':'1 FORWARD = ₹1 LAKH?'}
+NUM = {'stake':100000,'left':100000,'demo':290,'extra':0,'floatProfit':0}
