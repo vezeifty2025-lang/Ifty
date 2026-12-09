@@ -1,0 +1,26 @@
+// ---- kit3: extra props for 2026-12-05 batch ----
+const tt = i => WORDS[i][1];
+function trainCar(g, x, y, z, len, col, stripe) { const t = new THREE.Group(); t.position.set(x, y, z); g.add(t);
+  place(t, new THREE.BoxGeometry(len, 2.3, 2.0), M(col || 0xe5e7eb), 0, 1.5, 0); place(t, new THREE.BoxGeometry(len + .02, .3, 2.02), M(stripe || 0x2563eb), 0, 1.0, 0);
+  place(t, new THREE.BoxGeometry(len - .2, .12, 2.1), M(0x475569), 0, 2.72, 0);
+  for (let i = 0; i < Math.floor(len / 1.2); i++) place(t, new THREE.BoxGeometry(.8, .7, .06), M(0xbfe6ff, null, 0x7dd3fc, .25), -len / 2 + .9 + i * 1.2, 1.9, 1.03, { edges: false });
+  for (let i = 0; i < 4; i++) place(t, new THREE.CylinderGeometry(.28, .28, .12, 14), M(0x111827), -len / 2 + .8 + i * (len - 1.6) / 3, .3, 1.0, { rx: Math.PI / 2, edges: false });
+  place(t, new THREE.BoxGeometry(.1, 1.6, .06), M(0x334155), len / 2 - .6, 1.5, 1.04); return t; }
+function rails(g, z, len) { box(g, len, .05, .08, 0x6b7280, 0, .03, z); box(g, len, .05, .08, 0x6b7280, 0, .03, z + .8); for (let i = 0; i < len / .8; i++) box(g, .16, .04, 1.3, 0x4b3a2a, -len / 2 + i * .8, .01, z + .4); }
+function vending(g, x, z, ry) { box(g, .9, 1.7, .7, 0xdc2626, x, .85, z, { ry: ry || 0 }); glow(g, .7, 1.0, .06, TEX.label('DRINKS', '#0b1020', '#7dd3fc'), x, 1.1, z + .36, 0x38bdf8, .5); }
+function bench(g, x, z) { box(g, 1.6, .1, .5, TEX.wood('#8b5a2b', '#7a4a22', [1, 1]), x, .5, z); box(g, 1.6, .5, .08, 0x6b4620, x, .8, z - .24); for (const dx of [-.7, .7]) box(g, .08, .5, .4, 0x374151, x + dx, .25, z); }
+function house(g, x, z, w, h, col, fake, floors) { const c = col || 0xb45309; box(g, w, h, 1.4, T.bricks('#' + c.toString(16).padStart(6, '0'), [2, 3]), x, h / 2, z);
+  for (let f = 0; f < (floors || 3); f++) for (const dx of [-w / 4, w / 4]) glow(g, .5, .7, .05, fake ? 0x0f172a : 0xfef3c7, x + dx, 1.0 + f * 1.3, z + .72, fake ? 0x000000 : 0xfde68a, fake ? 0 : .5);
+  box(g, .7, 1.4, .06, fake ? 0x1e293b : 0x7c2d12, x, .7, z + .72); box(g, w + .2, .15, 1.6, 0x57534e, x, h + .05, z); return g; }
+function framedArt(g, x, y, z, w, h, ry, kind) { box(g, w + .2, h + .2, .08, 0xb8860b, x, y, z, { ry: ry || 0 });
+  const tex = canvasTex(256, 320, (c, W2, H2) => { const gr = c.createLinearGradient(0, 0, 0, H2); gr.addColorStop(0, '#6b7c4a'); gr.addColorStop(1, '#3d3a22'); c.fillStyle = gr; c.fillRect(0, 0, W2, H2); c.fillStyle = '#2b1d12'; c.beginPath(); c.ellipse(128, 130, 66, 78, 0, Math.PI, 0); c.fill(); c.fillRect(62, 130, 132, 130); c.fillStyle = '#e9c9a0'; c.beginPath(); c.ellipse(128, 118, 36, 46, 0, 0, 7); c.fill(); c.fillStyle = '#1f1308'; c.beginPath(); c.ellipse(128, 262, 82, 60, 0, Math.PI, 0); c.fill(); c.strokeStyle = '#3a2a1a'; c.lineWidth = 4; c.beginPath(); c.arc(128, 132, 14, .2, Math.PI - .2); c.stroke(); grain(c, W2, H2, .1); });
+  return box(g, w, h, .06, tex, x, y, z + .05, { ry: ry || 0 }); }
+function canMesh(g, x, y, z, r, h, col, txt, o) { const lab = canvasTex(256, 128, (c, w, hh) => { c.fillStyle = '#' + (col).toString(16).padStart(6, '0'); c.fillRect(0, 0, w, hh); c.fillStyle = '#fef3c7'; c.fillRect(0, 36, w, 56); c.fillStyle = '#7f1d1d'; c.font = 'bold 40px Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt || 'CRISPS', w / 2, 66); });
+  return place(g, new THREE.CylinderGeometry(r, r, h, 20), [M(0xffffff, lab), M(0xe5e7eb), M(0xe5e7eb)], x, y, z, o || {}); }
+function bottleMesh(g, x, y, z, s, col, txt) { const lab = canvasTex(128, 128, (c, w, h) => { c.fillStyle = '#' + col.toString(16).padStart(6, '0'); c.fillRect(0, 0, w, h); c.fillStyle = '#fff'; c.fillRect(0, 44, w, 40); c.fillStyle = '#111'; c.font = 'bold 30px Arial'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText(txt || 'FIZZ', 64, 66); });
+  const b = new THREE.Group(); b.position.set(x, y, z); b.scale.setScalar(s || 1); g.add(b); place(b, new THREE.CylinderGeometry(.16, .16, .55, 16), [M(0xffffff, lab), M(col), M(col)], 0, .3, 0); place(b, new THREE.CylinderGeometry(.06, .16, .2, 16), M(col), 0, .67, 0, { edges: false }); place(b, new THREE.CylinderGeometry(.07, .07, .14, 12), M(0xdc2626), 0, .84, 0, { edges: false }); return b; }
+function hddMesh(parent, x, y, z, s) { const d = new THREE.Group(); d.position.set(x, y, z); d.scale.setScalar(s || 1); parent.add(d); place(d, new THREE.BoxGeometry(.32, .06, .22), M(0x9ca3af), 0, 0, 0); place(d, new THREE.BoxGeometry(.2, .062, .1), M(0x1f2937, TEX.label('8000 BTC', '#facc15', '#111827')), 0, 0, 0, { edges: false }); return d; }
+function grave(g, x, z, s) { box(g, .9 * s, 1.2 * s, .25, TEX.wall('#9ca3af', [1, 1]), x, .6 * s, z); sph(g, .45 * s, 0x9ca3af, x, 1.2 * s, z); box(g, 1.2 * s, .12, 1.8 * s, 0x3f6212, x, .06, z + 1.1 * s); }
+function trashMound(g, x, z, r) { for (let i = 0; i < 26; i++) { const a = rnd() * 6.28, d = rnd() * r; box(g, .3 + rnd() * .5, .2 + rnd() * .3, .3 + rnd() * .4, [0x64748b, 0x78716c, 0xa16207, 0x57534e, 0x0e7490][i % 5], x + Math.cos(a) * d, .15 + (1 - d / r) * .9, z + Math.sin(a) * d * .5, { ry: rnd() * 3, rz: (rnd() - .5) * .5 }); } }
+function gavel(parent) { const m = new THREE.Group(); place(m, new THREE.BoxGeometry(.2, .12, .12), M(0x6b4423), 0, .0, 0); place(m, new THREE.CylinderGeometry(.025, .025, .3, 8), M(0x6b4423), 0, -.15, 0, { edges: false }); parent.add(m); m.position.set(0, -.05, .1); return m; }
+function crowdRow(g, ids) { return ids; }
