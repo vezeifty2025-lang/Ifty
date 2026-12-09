@@ -1,0 +1,877 @@
+[
+{
+"text": " By",
+"startMs": 0,
+"endMs": 160,
+"timestampMs": 0,
+"confidence": 0.910262942314148
+},
+{
+"text": " the",
+"startMs": 160,
+"endMs": 320,
+"timestampMs": 160,
+"confidence": 0.996012806892395
+},
+{
+"text": " end",
+"startMs": 320,
+"endMs": 640,
+"timestampMs": 320,
+"confidence": 0.9985411167144775
+},
+{
+"text": " of",
+"startMs": 640,
+"endMs": 800,
+"timestampMs": 640,
+"confidence": 0.994664192199707
+},
+{
+"text": " this,",
+"startMs": 800,
+"endMs": 1120,
+"timestampMs": 800,
+"confidence": 0.9920704960823059
+},
+{
+"text": " you'll",
+"startMs": 1480,
+"endMs": 1620,
+"timestampMs": 1480,
+"confidence": 0.985824465751648
+},
+{
+"text": " know",
+"startMs": 1620,
+"endMs": 1800,
+"timestampMs": 1620,
+"confidence": 0.9942875504493713
+},
+{
+"text": " how",
+"startMs": 1800,
+"endMs": 2020,
+"timestampMs": 1800,
+"confidence": 0.9978892207145691
+},
+{
+"text": " a",
+"startMs": 2020,
+"endMs": 2200,
+"timestampMs": 2020,
+"confidence": 0.9958038926124573
+},
+{
+"text": " jet",
+"startMs": 2200,
+"endMs": 2360,
+"timestampMs": 2200,
+"confidence": 0.9828269481658936
+},
+{
+"text": " engine",
+"startMs": 2360,
+"endMs": 2700,
+"timestampMs": 2360,
+"confidence": 0.9926871061325073
+},
+{
+"text": " survives",
+"startMs": 2700,
+"endMs": 3200,
+"timestampMs": 2700,
+"confidence": 0.9973668456077576
+},
+{
+"text": " fire",
+"startMs": 3200,
+"endMs": 3620,
+"timestampMs": 3200,
+"confidence": 0.9945573806762695
+},
+{
+"text": " hotter",
+"startMs": 3620,
+"endMs": 3940,
+"timestampMs": 3620,
+"confidence": 0.7152010798454285
+},
+{
+"text": " than",
+"startMs": 3940,
+"endMs": 4200,
+"timestampMs": 3940,
+"confidence": 0.9938619136810303
+},
+{
+"text": " its",
+"startMs": 4200,
+"endMs": 4400,
+"timestampMs": 4200,
+"confidence": 0.9366438984870911
+},
+{
+"text": " own",
+"startMs": 4400,
+"endMs": 4880,
+"timestampMs": 4400,
+"confidence": 0.9693649411201477
+},
+{
+"text": " metal",
+"startMs": 4880,
+"endMs": 5120,
+"timestampMs": 4880,
+"confidence": 0.9903846979141235
+},
+{
+"text": " can",
+"startMs": 5120,
+"endMs": 5340,
+"timestampMs": 5120,
+"confidence": 0.9943708777427673
+},
+{
+"text": " handle.",
+"startMs": 5340,
+"endMs": 5740,
+"timestampMs": 5340,
+"confidence": 0.9996762275695801
+},
+{
+"text": " These",
+"startMs": 6100,
+"endMs": 6340,
+"timestampMs": 6100,
+"confidence": 0.984548032283783
+},
+{
+"text": " turbine",
+"startMs": 6340,
+"endMs": 6800,
+"timestampMs": 6340,
+"confidence": 0.930532693862915
+},
+{
+"text": " blades",
+"startMs": 6800,
+"endMs": 7260,
+"timestampMs": 6800,
+"confidence": 0.9986304044723511
+},
+{
+"text": " spin",
+"startMs": 7260,
+"endMs": 7640,
+"timestampMs": 7260,
+"confidence": 0.9947434663772583
+},
+{
+"text": " over",
+"startMs": 7640,
+"endMs": 8080,
+"timestampMs": 7640,
+"confidence": 0.985345721244812
+},
+{
+"text": " 10,000",
+"startMs": 8080,
+"endMs": 9240,
+"timestampMs": 8080,
+"confidence": 0.721225917339325
+},
+{
+"text": " times",
+"startMs": 9240,
+"endMs": 9720,
+"timestampMs": 9240,
+"confidence": 0.9926687479019165
+},
+{
+"text": " a",
+"startMs": 9720,
+"endMs": 10040,
+"timestampMs": 9720,
+"confidence": 0.984434187412262
+},
+{
+"text": " minute.",
+"startMs": 10040,
+"endMs": 10260,
+"timestampMs": 10040,
+"confidence": 0.9974703788757324
+},
+{
+"text": " Each",
+"startMs": 10700,
+"endMs": 10880,
+"timestampMs": 10700,
+"confidence": 0.9924449324607849
+},
+{
+"text": " one",
+"startMs": 10880,
+"endMs": 11220,
+"timestampMs": 10880,
+"confidence": 0.9961850047111511
+},
+{
+"text": " pulls",
+"startMs": 11220,
+"endMs": 11560,
+"timestampMs": 11220,
+"confidence": 0.9968242645263672
+},
+{
+"text": " as",
+"startMs": 11560,
+"endMs": 11820,
+"timestampMs": 11560,
+"confidence": 0.9950711727142334
+},
+{
+"text": " hard",
+"startMs": 11820,
+"endMs": 12080,
+"timestampMs": 11820,
+"confidence": 0.9979585409164429
+},
+{
+"text": " as",
+"startMs": 12080,
+"endMs": 12240,
+"timestampMs": 12080,
+"confidence": 0.9959700107574463
+},
+{
+"text": " a",
+"startMs": 12240,
+"endMs": 12380,
+"timestampMs": 12240,
+"confidence": 0.9894683957099915
+},
+{
+"text": " double-decker",
+"startMs": 12380,
+"endMs": 12840,
+"timestampMs": 12380,
+"confidence": 0.9857764840126038
+},
+{
+"text": " bus",
+"startMs": 12840,
+"endMs": 13180,
+"timestampMs": 12840,
+"confidence": 0.9917948842048645
+},
+{
+"text": " hanging",
+"startMs": 13180,
+"endMs": 13700,
+"timestampMs": 13180,
+"confidence": 0.6762939691543579
+},
+{
+"text": " off",
+"startMs": 13700,
+"endMs": 14080,
+"timestampMs": 13700,
+"confidence": 0.99718177318573
+},
+{
+"text": " its",
+"startMs": 14080,
+"endMs": 14380,
+"timestampMs": 14080,
+"confidence": 0.9476097226142883
+},
+{
+"text": " tip.",
+"startMs": 14380,
+"endMs": 14640,
+"timestampMs": 14380,
+"confidence": 0.9980658888816833
+},
+{
+"text": " The",
+"startMs": 14920,
+"endMs": 15040,
+"timestampMs": 14920,
+"confidence": 0.9908649325370789
+},
+{
+"text": " gas",
+"startMs": 15040,
+"endMs": 15420,
+"timestampMs": 15040,
+"confidence": 0.9963016510009766
+},
+{
+"text": " blasting",
+"startMs": 15420,
+"endMs": 16300,
+"timestampMs": 15420,
+"confidence": 0.8841378688812256
+},
+{
+"text": " them?",
+"startMs": 16300,
+"endMs": 16740,
+"timestampMs": 16300,
+"confidence": 0.9983193278312683
+},
+{
+"text": " It's",
+"startMs": 16960,
+"endMs": 17300,
+"timestampMs": 16960,
+"confidence": 0.9894324541091919
+},
+{
+"text": " hotter",
+"startMs": 17300,
+"endMs": 17540,
+"timestampMs": 17300,
+"confidence": 0.9984890222549438
+},
+{
+"text": " than",
+"startMs": 17540,
+"endMs": 17820,
+"timestampMs": 17540,
+"confidence": 0.9953188300132751
+},
+{
+"text": " the",
+"startMs": 17820,
+"endMs": 17960,
+"timestampMs": 17820,
+"confidence": 0.9789450764656067
+},
+{
+"text": " metal's",
+"startMs": 17960,
+"endMs": 18320,
+"timestampMs": 17960,
+"confidence": 0.9210819602012634
+},
+{
+"text": " melting",
+"startMs": 18320,
+"endMs": 18600,
+"timestampMs": 18320,
+"confidence": 0.9995342493057251
+},
+{
+"text": " point.",
+"startMs": 18600,
+"endMs": 19020,
+"timestampMs": 18600,
+"confidence": 0.9961504936218262
+},
+{
+"text": " Wait,",
+"startMs": 19300,
+"endMs": 19480,
+"timestampMs": 19300,
+"confidence": 0.9643193483352661
+},
+{
+"text": " what?",
+"startMs": 19880,
+"endMs": 20100,
+"timestampMs": 19880,
+"confidence": 0.9869140982627869
+},
+{
+"text": " Why",
+"startMs": 20480,
+"endMs": 20580,
+"timestampMs": 20480,
+"confidence": 0.9952491521835327
+},
+{
+"text": " don't",
+"startMs": 20580,
+"endMs": 20720,
+"timestampMs": 20580,
+"confidence": 0.998555064201355
+},
+{
+"text": " they",
+"startMs": 20720,
+"endMs": 20900,
+"timestampMs": 20720,
+"confidence": 0.998729407787323
+},
+{
+"text": " melt?",
+"startMs": 20900,
+"endMs": 21220,
+"timestampMs": 20900,
+"confidence": 0.9981029033660889
+},
+{
+"text": " You",
+"startMs": 21600,
+"endMs": 21700,
+"timestampMs": 21600,
+"confidence": 0.9883910417556763
+},
+{
+"text": " see,",
+"startMs": 21700,
+"endMs": 21880,
+"timestampMs": 21700,
+"confidence": 0.9990512728691101
+},
+{
+"text": " each",
+"startMs": 22120,
+"endMs": 22300,
+"timestampMs": 22120,
+"confidence": 0.9993482232093811
+},
+{
+"text": " blade",
+"startMs": 22300,
+"endMs": 22580,
+"timestampMs": 22300,
+"confidence": 0.9986634254455566
+},
+{
+"text": " is",
+"startMs": 22580,
+"endMs": 22760,
+"timestampMs": 22580,
+"confidence": 0.9363955855369568
+},
+{
+"text": " grown",
+"startMs": 22760,
+"endMs": 23100,
+"timestampMs": 22760,
+"confidence": 0.9619871973991394
+},
+{
+"text": " as",
+"startMs": 23100,
+"endMs": 23380,
+"timestampMs": 23100,
+"confidence": 0.9916998147964478
+},
+{
+"text": " one",
+"startMs": 23380,
+"endMs": 23700,
+"timestampMs": 23380,
+"confidence": 0.9962587356567383
+},
+{
+"text": " single",
+"startMs": 23700,
+"endMs": 24140,
+"timestampMs": 23700,
+"confidence": 0.9933783411979675
+},
+{
+"text": " crystal,",
+"startMs": 24140,
+"endMs": 24540,
+"timestampMs": 24140,
+"confidence": 0.9973524808883667
+},
+{
+"text": " no",
+"startMs": 24860,
+"endMs": 25100,
+"timestampMs": 24860,
+"confidence": 0.9906163811683655
+},
+{
+"text": " weak",
+"startMs": 25100,
+"endMs": 25420,
+"timestampMs": 25100,
+"confidence": 0.9963512420654297
+},
+{
+"text": " seams.",
+"startMs": 25420,
+"endMs": 25840,
+"timestampMs": 25420,
+"confidence": 0.9879047870635986
+},
+{
+"text": " It's",
+"startMs": 26340,
+"endMs": 26460,
+"timestampMs": 26340,
+"confidence": 0.9925451576709747
+},
+{
+"text": " coated",
+"startMs": 26460,
+"endMs": 26720,
+"timestampMs": 26460,
+"confidence": 0.9943437576293945
+},
+{
+"text": " in",
+"startMs": 26720,
+"endMs": 26980,
+"timestampMs": 26720,
+"confidence": 0.9978585839271545
+},
+{
+"text": " a",
+"startMs": 26980,
+"endMs": 27060,
+"timestampMs": 26980,
+"confidence": 0.9933152794837952
+},
+{
+"text": " ceramic",
+"startMs": 27060,
+"endMs": 27480,
+"timestampMs": 27060,
+"confidence": 0.9979678988456726
+},
+{
+"text": " heat",
+"startMs": 27480,
+"endMs": 27760,
+"timestampMs": 27480,
+"confidence": 0.9945806860923767
+},
+{
+"text": " shield.",
+"startMs": 27760,
+"endMs": 28100,
+"timestampMs": 27760,
+"confidence": 0.9910725951194763
+},
+{
+"text": " And",
+"startMs": 28100,
+"endMs": 28520,
+"timestampMs": 28100,
+"confidence": 0.24538759887218475
+},
+{
+"text": " inside,",
+"startMs": 28520,
+"endMs": 29040,
+"timestampMs": 28520,
+"confidence": 0.9706681370735168
+},
+{
+"text": " it's",
+"startMs": 29480,
+"endMs": 29620,
+"timestampMs": 29480,
+"confidence": 0.9308808445930481
+},
+{
+"text": " hollow.",
+"startMs": 29620,
+"endMs": 29880,
+"timestampMs": 29620,
+"confidence": 0.974494457244873
+},
+{
+"text": " Air",
+"startMs": 30420,
+"endMs": 30520,
+"timestampMs": 30420,
+"confidence": 0.9636077284812927
+},
+{
+"text": " from",
+"startMs": 30520,
+"endMs": 30820,
+"timestampMs": 30520,
+"confidence": 0.9920926690101624
+},
+{
+"text": " the",
+"startMs": 30820,
+"endMs": 31020,
+"timestampMs": 30820,
+"confidence": 0.9952623844146729
+},
+{
+"text": " compressor",
+"startMs": 31020,
+"endMs": 31520,
+"timestampMs": 31020,
+"confidence": 0.9815347194671631
+},
+{
+"text": " rushes",
+"startMs": 31520,
+"endMs": 32040,
+"timestampMs": 31520,
+"confidence": 0.9895364046096802
+},
+{
+"text": " through",
+"startMs": 32040,
+"endMs": 32540,
+"timestampMs": 32040,
+"confidence": 0.9907407760620117
+},
+{
+"text": " hidden",
+"startMs": 32540,
+"endMs": 32820,
+"timestampMs": 32540,
+"confidence": 0.988072395324707
+},
+{
+"text": " channels",
+"startMs": 32820,
+"endMs": 33340,
+"timestampMs": 32820,
+"confidence": 0.9990806579589844
+},
+{
+"text": " and",
+"startMs": 33340,
+"endMs": 33840,
+"timestampMs": 33340,
+"confidence": 0.6194411516189575
+},
+{
+"text": " leaks",
+"startMs": 33840,
+"endMs": 34140,
+"timestampMs": 33840,
+"confidence": 0.9970241189002991
+},
+{
+"text": " out",
+"startMs": 34140,
+"endMs": 34380,
+"timestampMs": 34140,
+"confidence": 0.9966932535171509
+},
+{
+"text": " of",
+"startMs": 34380,
+"endMs": 34620,
+"timestampMs": 34380,
+"confidence": 0.9858534336090088
+},
+{
+"text": " tiny",
+"startMs": 34620,
+"endMs": 34880,
+"timestampMs": 34620,
+"confidence": 0.9929112792015076
+},
+{
+"text": " laser-drilled",
+"startMs": 34880,
+"endMs": 35700,
+"timestampMs": 34880,
+"confidence": 0.7919279932975769
+},
+{
+"text": " holes,",
+"startMs": 35700,
+"endMs": 36220,
+"timestampMs": 35700,
+"confidence": 0.9946122169494629
+},
+{
+"text": " wrapping",
+"startMs": 36440,
+"endMs": 36840,
+"timestampMs": 36440,
+"confidence": 0.9598056077957153
+},
+{
+"text": " the",
+"startMs": 36840,
+"endMs": 37080,
+"timestampMs": 36840,
+"confidence": 0.9958564639091492
+},
+{
+"text": " blade",
+"startMs": 37080,
+"endMs": 37340,
+"timestampMs": 37080,
+"confidence": 0.9966128468513489
+},
+{
+"text": " in",
+"startMs": 37340,
+"endMs": 37520,
+"timestampMs": 37340,
+"confidence": 0.9959094524383545
+},
+{
+"text": " a",
+"startMs": 37520,
+"endMs": 37620,
+"timestampMs": 37520,
+"confidence": 0.9961721301078796
+},
+{
+"text": " blanket",
+"startMs": 37620,
+"endMs": 37960,
+"timestampMs": 37620,
+"confidence": 0.9992271661758423
+},
+{
+"text": " of",
+"startMs": 37960,
+"endMs": 38280,
+"timestampMs": 37960,
+"confidence": 0.9981546998023987
+},
+{
+"text": " cooler",
+"startMs": 38280,
+"endMs": 38600,
+"timestampMs": 38280,
+"confidence": 0.9853696823120117
+},
+{
+"text": " air.",
+"startMs": 38600,
+"endMs": 38960,
+"timestampMs": 38600,
+"confidence": 0.9990014433860779
+},
+{
+"text": " The",
+"startMs": 39340,
+"endMs": 39380,
+"timestampMs": 39340,
+"confidence": 0.6556011438369751
+},
+{
+"text": " most",
+"startMs": 39380,
+"endMs": 39520,
+"timestampMs": 39380,
+"confidence": 0.9946736693382263
+},
+{
+"text": " advanced",
+"startMs": 39520,
+"endMs": 39980,
+"timestampMs": 39520,
+"confidence": 0.982677161693573
+},
+{
+"text": " engine",
+"startMs": 39980,
+"endMs": 40360,
+"timestampMs": 39980,
+"confidence": 0.9954919815063477
+},
+{
+"text": " on",
+"startMs": 40360,
+"endMs": 40600,
+"timestampMs": 40360,
+"confidence": 0.9972081780433655
+},
+{
+"text": " Earth",
+"startMs": 40600,
+"endMs": 40960,
+"timestampMs": 40600,
+"confidence": 0.5908732414245605
+},
+{
+"text": " beats",
+"startMs": 40960,
+"endMs": 41620,
+"timestampMs": 40960,
+"confidence": 0.790396511554718
+},
+{
+"text": " fire",
+"startMs": 41620,
+"endMs": 42260,
+"timestampMs": 41620,
+"confidence": 0.95103919506073
+},
+{
+"text": " the",
+"startMs": 42260,
+"endMs": 42620,
+"timestampMs": 42260,
+"confidence": 0.9802595973014832
+},
+{
+"text": " way",
+"startMs": 42620,
+"endMs": 42840,
+"timestampMs": 42620,
+"confidence": 0.9995908141136169
+},
+{
+"text": " you",
+"startMs": 42840,
+"endMs": 43080,
+"timestampMs": 42840,
+"confidence": 0.9986357092857361
+},
+{
+"text": " beat",
+"startMs": 43080,
+"endMs": 43440,
+"timestampMs": 43080,
+"confidence": 0.9983580708503723
+},
+{
+"text": " hot",
+"startMs": 43440,
+"endMs": 43880,
+"timestampMs": 43440,
+"confidence": 0.9108346700668335
+},
+{
+"text": " soup.",
+"startMs": 43880,
+"endMs": 44280,
+"timestampMs": 43880,
+"confidence": 0.9940630793571472
+},
+{
+"text": " It",
+"startMs": 44600,
+"endMs": 44740,
+"timestampMs": 44600,
+"confidence": 0.9924423694610596
+},
+{
+"text": " blows",
+"startMs": 44740,
+"endMs": 45060,
+"timestampMs": 44740,
+"confidence": 0.9938175082206726
+},
+{
+"text": " on",
+"startMs": 45060,
+"endMs": 45420,
+"timestampMs": 45060,
+"confidence": 0.9990736246109009
+},
+{
+"text": " it.",
+"startMs": 45420,
+"endMs": 45620,
+"timestampMs": 45420,
+"confidence": 0.9991770386695862
+}
+]

@@ -1,0 +1,53 @@
+# Daily Explainer Runbook ("Bolt" 16:9 3D/2.5D explainers)
+
+Two new videos per day → YouTube (Beyond Logic By Ifty), Facebook (ITZ Dynorix AI), Instagram (beyond.ifty), all via Buffer.
+Reference episode: `episodes/jet_blades_dont_melt/` (script, beats, Remotion scene file). Talk to the user in Bangla.
+
+## !! CHARACTER RULE (user, 2026-12-10)
+- The user REJECTED the "Bolt" robot mascot ("don't give this junk character"). Never use hero_*.png robot renders again.
+- Characters must look like the characters in the user's reference video. The character spec lives in `reference/CHARACTER_LOCK.md` (+ frames in `reference/frames/`).
+- If `reference/CHARACTER_LOCK.md` does not exist: do NOT make or upload videos. Send the user a Bangla SendUserMessage asking them to attach the reference reel (video file or 3-4 screenshots) in the chat, and stop.
+
+## !! FOLLOW CTA RULE (user, 2026-12-10)
+- Every video must give viewers a reason/option to follow, but NEVER as a mid-video interruption (viewers leave). Do it in the last ~2 s after the payoff line: end card with the character pointing at an animated platform-accurate Follow/Subscribe button (social-ui-kit style), plus a teaser of tomorrow's topic ("Tomorrow: why elevators can't free-fall — follow so you don't miss it").
+- Caption/description and first comment also end with a follow line + tomorrow's teaser (series hook drives follows).
+
+## 0. Setup (fresh cloud session, ~5 min)
+```bash
+cd /home/claude && git clone --depth 1 https://github.com/vezeifty2025-lang/Ifty ifty   # if not present
+cp -r ifty/explainer_studio studio && cd studio && npm install
+python3.11 -m venv /home/claude/bpyenv && /home/claude/bpyenv/bin/pip install -q bpy   # Blender 5 (only if new props needed)
+pip install -q --break-system-packages faster-whisper soundfile
+```
+- Remotion browser: `remotion.config.ts` points to `/opt/pw-browsers/chromium_headless_shell-*/chrome-headless-shell-linux64/chrome-headless-shell` (fix the glob path if the version differs).
+- (OLD, robot rejected) Mascot poses already rendered in `public/renders/hero_*.png` (wave, wave_blink, strain, shock, think, point, present, present_blink, cheer, blow) + `apron.png`, `blade.png`, `bus.png`, `soup.png`. REUSE the mascot; render new sets/props per topic with `blender_studio/scenes.py` (add a new `--what` branch). Cycles CPU ≈ 1–2 min per 1080p still; render in background, poll.
+- New mascot pose: `blender_studio/hero_rig.py -- --pose X --mood Y --out public/renders/hero_X.png` (poses dict in the file).
+
+## 1. Audit (first 10 days: 2026-12-10 → 2026-12-20)
+- Buffer `list_posts` (status sent, last 3 days, includeMetrics true) for the 3 channels; log per-post views/reach/likes/comments to `research/audit_log.md` in the repo (append one dated section per day). Note which hook/topic/time won and apply it to today's picks.
+
+## 2. Topic + script
+- Take the 2 highest-scoring unused topics from `research/topic_backlog.md` (skip anything in `research/used_topics.json`; never Pure Oxygen). Re-verify facts with 2 sources via web search; refresh the backlog with new research when < 8 topics remain.
+- Script 105–125 words, ~42 s: line 1 promises the payoff ("By the end of this, you'll know…"), short punchy lines, one "Wait… WHAT?!", "You see," pivot, ironic last line, no subscribe ask, no AI clichés. 9–11 beats alternating 3D (mascot on a Blender set) and CUTAWAY (dark glowing 2.5D SVG).
+- VARY THE THEME per video: new set/background colors and lighting mood (e.g. arctic blue, desert noon, neon night city, deep ocean, hospital white, space), new cutaway accent colors — keep the mascot identical.
+
+## 3. Voice (Zeo Tool, no permission prompt needed — user's standing rule)
+- English: use a DIFFERENT expressive American English voice every video (list_voices language=en, search "excited"/"storyteller"; never Rayhan). eleven_v3 with per-line tags ([excited], [curious], [shocked], [suspenseful], [whispers], [laughs]). preview_voice_generation → generate_voice.
+- Download, then master:
+  `ffmpeg -i raw.mp3 -af "silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.18:stop_silence=0.15:stop_threshold=-45dB,atempo=1.06,highpass=f=70,equalizer=f=120:t=q:w=1:g=2,equalizer=f=3500:t=q:w=1.2:g=3,equalizer=f=8000:t=q:w=1.5:g=2,acompressor=threshold=-18dB:ratio=3:attack=5:release=80,loudnorm=I=-14:TP=-1.5:LRA=9" -ar 48000 public/audio/voiceover.wav`
+- Word timestamps: faster-whisper small.en on a 16 kHz numpy array (PyAV path breaks; read with soundfile) → `src/data/captions.json` (merge tokens starting with "," or "-"). durationInFrames = ceil(sec*30)+15 in `src/Root.tsx`.
+
+## 4. Build + QA
+- Copy `episodes/jet_blades_dont_melt/ExplainerVideo16x9.tsx` pattern: SCENES table from word times, WhipIn transitions, Hero pose swaps with spring pop + breathing + blink, PushIn, Keyword pops, DarkBG cutaways, captions bottom (active word cyan), SFX (`node scripts/generate_sfx.mjs` once), BGM 0.14.
+- On-screen social app mentions → realistic app UI recreation. Captions always at the bottom. Keywords must not clip at the right edge (keep x + width < 1880).
+- Render QA stills (`npx remotion still ExplainerVideo16x9 qa/s_F.png --frame=F`) for every scene, make a contact sheet, READ it, fix anything < 8.5/10 (max 3 passes).
+- Final: `npx remotion render ExplainerVideo16x9 out/<slug>.mp4 --concurrency=2 --crf=16 --x264-preset=veryfast`, then re-normalize audio to -14 LUFS (`-c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=9`). Must be sharp Full HD.
+- Thumbnail: a new Thumbnail composition each time — different font AND different layout every video (never the same big-bold or top/bottom split twice). Append it as the last 0.3 s of the upload file (concat filter) and use thumbnailOffset ≈ (duration-0.15 s) in ms.
+
+## 5. Upload (Buffer only, org 6b071b67bda49129ae5431f0)
+- Buffer's direct upload host is blocked: commit the mp4 to this repo under `reels_ep/explainer/<slug>.mp4`, push, then `upload_asset` with url `https://raw.githubusercontent.com/vezeifty2025-lang/Ifty/main/reels_ep/explainer/<slug>.mp4`.
+- Channels: YouTube `6b071dca8541f09ecba0786f` (type regularVideo — it's landscape, categoryId "27", title ≤ ~60 chars incl. "Shorts Animation Cartoon" words when they fit), Facebook `6b072cbe8541f09ecba18eab` (type post), Instagram `6b071ceb8541f09ecba06ff0` (type reel, shouldShareToFeed true, firstComment = question).
+- Schedule with mode customScheduled, Asia/Dhaka (+06:00): video A at 20:00 today (US 9–10 AM ET morning slot), video B at 05:00 next day (US ~6 PM ET evening slot).
+- Every title/description includes the words Shorts, Animation, Cartoon; hashtags lowercase incl. #shorts; YouTube tags = 12 keywords. Titles in English, short.
+- Update `research/used_topics.json`, write `out/<slug>_upload_pack.md` (SEO in separate copy-ready code boxes: title / description+hashtags / keywords), commit + push.
+- Finish with a SendUserMessage in Bangla: links/schedule times, topics, voices used, audit highlights.
