@@ -1,12 +1,12 @@
 # Daily Explainer Runbook ("Bolt" 16:9 3D/2.5D explainers)
 
 Two new videos per day → YouTube (Beyond Logic By Ifty), Facebook (ITZ Dynorix AI), Instagram (beyond.ifty), all via Buffer.
-Reference episode: `episodes/jet_blades_dont_melt/` (script, beats, Remotion scene file). Talk to the user in Bangla.
+Reference episodes: `episodes/iss_never_falls/` (newest, no mascot) and `episodes/jet_blades_dont_melt/` (script, beats, Remotion scene file). Talk to the user in Bangla.
 
 ## !! CHARACTER RULE (user, 2026-12-10)
 - The user REJECTED the "Bolt" robot mascot ("don't give this junk character"). Never use hero_*.png robot renders again.
 - Characters must look like the characters in the user's reference video. The character spec lives in `reference/CHARACTER_LOCK.md` (+ frames in `reference/frames/`).
-- If `reference/CHARACTER_LOCK.md` does not exist: do NOT make or upload videos. Send the user a Bangla SendUserMessage asking them to attach the reference reel (video file or 3-4 screenshots) in the chat, and stop.
+- If `reference/CHARACTER_LOCK.md` does not exist: still make the videos WITHOUT any mascot (cinematic Blender object/environment shots + 2.5D cutaways, see episodes/iss_never_falls), and remind the user once in the final message to attach the reference reel.
 
 ## !! FOLLOW CTA RULE (user, 2026-12-10)
 - Every video must give viewers a reason/option to follow, but NEVER as a mid-video interruption (viewers leave). Do it in the last ~2 s after the payoff line: end card with the character pointing at an animated platform-accurate Follow/Subscribe button (social-ui-kit style), plus a teaser of tomorrow's topic ("Tomorrow: why elevators can't free-fall — follow so you don't miss it").
@@ -47,7 +47,7 @@ pip install -q --break-system-packages faster-whisper soundfile
 ## 5. Upload (Buffer only, org 6b071b67bda49129ae5431f0)
 - Buffer's direct upload host is blocked: commit the mp4 to this repo under `reels_ep/explainer/<slug>.mp4`, push, then `upload_asset` with url `https://raw.githubusercontent.com/vezeifty2025-lang/Ifty/main/reels_ep/explainer/<slug>.mp4`.
 - Channels: YouTube `6b071dca8541f09ecba0786f` (type regularVideo — it's landscape, categoryId "27", title ≤ ~60 chars incl. "Shorts Animation Cartoon" words when they fit), Facebook `6b072cbe8541f09ecba18eab` (type post), Instagram `6b071ceb8541f09ecba06ff0` (type reel, shouldShareToFeed true, firstComment = question).
-- Schedule with mode customScheduled, Asia/Dhaka (+06:00): video A at 20:00 today (US 9–10 AM ET morning slot), video B at 05:00 next day (US ~6 PM ET evening slot).
+- Schedule with mode customScheduled, Asia/Dhaka (+06:00), DAYTIME slots the user asked for on 2026-12-10: video A at 10:00, video B at 17:00 the same day (run starts 05:37). If a slot has passed, shareNow.
 - Every title/description includes the words Shorts, Animation, Cartoon; hashtags lowercase incl. #shorts; YouTube tags = 12 keywords. Titles in English, short.
 - Update `research/used_topics.json`, write `out/<slug>_upload_pack.md` (SEO in separate copy-ready code boxes: title / description+hashtags / keywords), commit + push.
 - Finish with a SendUserMessage in Bangla: links/schedule times, topics, voices used, audit highlights.
