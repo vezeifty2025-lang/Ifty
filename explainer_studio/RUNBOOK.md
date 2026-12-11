@@ -51,3 +51,10 @@ pip install -q --break-system-packages faster-whisper soundfile
 - Every title/description includes the words Shorts, Animation, Cartoon; hashtags lowercase incl. #shorts; YouTube tags = 12 keywords. Titles in English, short.
 - Update `research/used_topics.json`, write `out/<slug>_upload_pack.md` (SEO in separate copy-ready code boxes: title / description+hashtags / keywords), commit + push.
 - Finish with a SendUserMessage in Bangla: links/schedule times, topics, voices used, audit highlights.
+
+## Notes added 2026-12-11
+- Shared building blocks now live in `episodes/*/common.tsx` (theme-parameterised WhipIn/Plate/Keyword/Label/Gauge/Captions/Follow end card). Copy it to `src/` with the episode file. QA stills in one bundle: `node qa.mjs <CompId> <f1,f2,...> <outdir> 0.5` (script in episodes/every_elevator_cable_snaps/).
+- New Blender plates script: `blender_studio/props2.py` (shaft, car, governor, storm, jet). Renders take 0.5–2.5 min each at 24 samples.
+- Zeo eleven_v3 reads slowly (~60+ s raw): tighten pauses from whisper word times (max gap ~0.3 s) before mastering, atempo 1.06–1.16.
+- Buffer's YouTube metadata has no tags field: the 12 keywords live in each upload_pack.md for manual paste.
+- Audit day 2: landscape 16:9 on YouTube posts as a regular video, not a Short → 3 views vs ~600 for vertical Shorts. Suggested a 9:16 cut to the user (awaiting their decision).

@@ -1,5 +1,6 @@
 # Upload pack — Lightning Hits Your Plane (2026-12-11, video B, 17:00 Asia/Dhaka)
-Voice: Daria - The Upbeat American Gal (Zeo Tool, eleven_v3) · theme: night thunderstorm (violet/electric)
+Voice: Daria - The Upbeat American Gal (Zeo Tool, eleven_v3) · 52.4 s · 1920x1080 30fps · theme: night thunderstorm (violet/electric)
+Buffer posts: YouTube 6b1b3df65731822981860766 · Facebook 6b1b3df7573182298186077c · Instagram 6b1b3df7530e41ba4fe3b008
 
 ## Title
 ```
