@@ -1,0 +1,667 @@
+[
+{
+"text": "By",
+"startMs": 0,
+"endMs": 200
+},
+{
+"text": "the",
+"startMs": 200,
+"endMs": 360
+},
+{
+"text": "end",
+"startMs": 360,
+"endMs": 540
+},
+{
+"text": "of",
+"startMs": 540,
+"endMs": 660
+},
+{
+"text": "this,",
+"startMs": 660,
+"endMs": 1040
+},
+{
+"text": "you'll",
+"startMs": 1460,
+"endMs": 1600
+},
+{
+"text": "know",
+"startMs": 1600,
+"endMs": 1760
+},
+{
+"text": "why",
+"startMs": 1760,
+"endMs": 2000
+},
+{
+"text": "getting",
+"startMs": 2000,
+"endMs": 2180
+},
+{
+"text": "hit",
+"startMs": 2180,
+"endMs": 2440
+},
+{
+"text": "by",
+"startMs": 2440,
+"endMs": 2660
+},
+{
+"text": "lightning",
+"startMs": 2660,
+"endMs": 3020
+},
+{
+"text": "at",
+"startMs": 3020,
+"endMs": 3260
+},
+{
+"text": "35,000",
+"startMs": 3260,
+"endMs": 4220
+},
+{
+"text": "feet",
+"startMs": 4220,
+"endMs": 4440
+},
+{
+"text": "is",
+"startMs": 4440,
+"endMs": 5020
+},
+{
+"text": "basically",
+"startMs": 5020,
+"endMs": 6240
+},
+{
+"text": "normal.",
+"startMs": 6240,
+"endMs": 6640
+},
+{
+"text": "A",
+"startMs": 6940,
+"endMs": 6960
+},
+{
+"text": "lightning",
+"startMs": 6960,
+"endMs": 7280
+},
+{
+"text": "bolt",
+"startMs": 7280,
+"endMs": 7620
+},
+{
+"text": "is",
+"startMs": 7620,
+"endMs": 7840
+},
+{
+"text": "about",
+"startMs": 7840,
+"endMs": 8100
+},
+{
+"text": "five",
+"startMs": 8100,
+"endMs": 8520
+},
+{
+"text": "times",
+"startMs": 8520,
+"endMs": 8980
+},
+{
+"text": "hotter",
+"startMs": 8980,
+"endMs": 9320
+},
+{
+"text": "than",
+"startMs": 9320,
+"endMs": 9560
+},
+{
+"text": "the",
+"startMs": 9560,
+"endMs": 9700
+},
+{
+"text": "surface",
+"startMs": 9700,
+"endMs": 9940
+},
+{
+"text": "of",
+"startMs": 9940,
+"endMs": 10200
+},
+{
+"text": "the",
+"startMs": 10200,
+"endMs": 10360
+},
+{
+"text": "sun,",
+"startMs": 10360,
+"endMs": 10620
+},
+{
+"text": "and",
+"startMs": 10960,
+"endMs": 11200
+},
+{
+"text": "every",
+"startMs": 11200,
+"endMs": 11600
+},
+{
+"text": "airliner",
+"startMs": 11600,
+"endMs": 12060
+},
+{
+"text": "gets",
+"startMs": 12060,
+"endMs": 12340
+},
+{
+"text": "hit",
+"startMs": 12340,
+"endMs": 12580
+},
+{
+"text": "by",
+"startMs": 12580,
+"endMs": 12760
+},
+{
+"text": "one",
+"startMs": 12760,
+"endMs": 13200
+},
+{
+"text": "about",
+"startMs": 13200,
+"endMs": 14040
+},
+{
+"text": "once",
+"startMs": 14040,
+"endMs": 14360
+},
+{
+"text": "a",
+"startMs": 14360,
+"endMs": 14520
+},
+{
+"text": "year.",
+"startMs": 14520,
+"endMs": 14780
+},
+{
+"text": "Wait,",
+"startMs": 15160,
+"endMs": 15340
+},
+{
+"text": "what?",
+"startMs": 15500,
+"endMs": 15700
+},
+{
+"text": "A",
+"startMs": 16020,
+"endMs": 16219
+},
+{
+"text": "year?",
+"startMs": 16219,
+"endMs": 16600
+},
+{
+"text": "You",
+"startMs": 17200,
+"endMs": 17540
+},
+{
+"text": "see,",
+"startMs": 17540,
+"endMs": 17860
+},
+{
+"text": "a",
+"startMs": 18080,
+"endMs": 18160
+},
+{
+"text": "plane's",
+"startMs": 18160,
+"endMs": 18720
+},
+{
+"text": "skin",
+"startMs": 18720,
+"endMs": 18960
+},
+{
+"text": "is",
+"startMs": 18960,
+"endMs": 19260
+},
+{
+"text": "mostly",
+"startMs": 19260,
+"endMs": 19700
+},
+{
+"text": "aluminum,",
+"startMs": 19700,
+"endMs": 20160
+},
+{
+"text": "and",
+"startMs": 20640,
+"endMs": 20900
+},
+{
+"text": "metal",
+"startMs": 20900,
+"endMs": 21220
+},
+{
+"text": "is",
+"startMs": 21220,
+"endMs": 21460
+},
+{
+"text": "a",
+"startMs": 21460,
+"endMs": 21620
+},
+{
+"text": "highway",
+"startMs": 21620,
+"endMs": 21960
+},
+{
+"text": "for",
+"startMs": 21960,
+"endMs": 22300
+},
+{
+"text": "electricity.",
+"startMs": 22300,
+"endMs": 22760
+},
+{
+"text": "The",
+"startMs": 23140,
+"endMs": 23320
+},
+{
+"text": "bolt",
+"startMs": 23320,
+"endMs": 23640
+},
+{
+"text": "hits",
+"startMs": 23640,
+"endMs": 23900
+},
+{
+"text": "the",
+"startMs": 23900,
+"endMs": 24120
+},
+{
+"text": "nose",
+"startMs": 24120,
+"endMs": 24460
+},
+{
+"text": "or",
+"startMs": 24460,
+"endMs": 24780
+},
+{
+"text": "wingtip,",
+"startMs": 24780,
+"endMs": 25440
+},
+{
+"text": "races",
+"startMs": 25680,
+"endMs": 25960
+},
+{
+"text": "across",
+"startMs": 25960,
+"endMs": 26320
+},
+{
+"text": "the",
+"startMs": 26320,
+"endMs": 26600
+},
+{
+"text": "outside",
+"startMs": 26600,
+"endMs": 27080
+},
+{
+"text": "of",
+"startMs": 27080,
+"endMs": 27360
+},
+{
+"text": "the",
+"startMs": 27360,
+"endMs": 27500
+},
+{
+"text": "skin,",
+"startMs": 27500,
+"endMs": 27840
+},
+{
+"text": "and",
+"startMs": 28140,
+"endMs": 28460
+},
+{
+"text": "jumps",
+"startMs": 28460,
+"endMs": 28760
+},
+{
+"text": "off",
+"startMs": 28760,
+"endMs": 29020
+},
+{
+"text": "the",
+"startMs": 29020,
+"endMs": 29200
+},
+{
+"text": "tail.",
+"startMs": 29200,
+"endMs": 29480
+},
+{
+"text": "Inside,",
+"startMs": 29480,
+"endMs": 29900
+},
+{
+"text": "the",
+"startMs": 30140,
+"endMs": 30300
+},
+{
+"text": "cabin",
+"startMs": 30300,
+"endMs": 30580
+},
+{
+"text": "stays",
+"startMs": 30580,
+"endMs": 30900
+},
+{
+"text": "calm.",
+"startMs": 30900,
+"endMs": 31340
+},
+{
+"text": "It's",
+"startMs": 31700,
+"endMs": 31880
+},
+{
+"text": "called",
+"startMs": 31880,
+"endMs": 32140
+},
+{
+"text": "a",
+"startMs": 32140,
+"endMs": 32380
+},
+{
+"text": "Faraday",
+"startMs": 32380,
+"endMs": 32800
+},
+{
+"text": "cage,",
+"startMs": 32800,
+"endMs": 33200
+},
+{
+"text": "and",
+"startMs": 33660,
+"endMs": 33940
+},
+{
+"text": "newer",
+"startMs": 33940,
+"endMs": 34240
+},
+{
+"text": "carbon",
+"startMs": 34240,
+"endMs": 34640
+},
+{
+"text": "fiber",
+"startMs": 34640,
+"endMs": 34940
+},
+{
+"text": "jets,",
+"startMs": 34940,
+"endMs": 35340
+},
+{
+"text": "they",
+"startMs": 35800,
+"endMs": 36120
+},
+{
+"text": "hide",
+"startMs": 36120,
+"endMs": 36440
+},
+{
+"text": "a",
+"startMs": 36440,
+"endMs": 36740
+},
+{
+"text": "fine",
+"startMs": 36740,
+"endMs": 37140
+},
+{
+"text": "metal",
+"startMs": 37140,
+"endMs": 37480
+},
+{
+"text": "mesh",
+"startMs": 37480,
+"endMs": 37840
+},
+{
+"text": "in",
+"startMs": 37840,
+"endMs": 38060
+},
+{
+"text": "the",
+"startMs": 38060,
+"endMs": 38180
+},
+{
+"text": "skin",
+"startMs": 38180,
+"endMs": 38440
+},
+{
+"text": "to",
+"startMs": 38440,
+"endMs": 38700
+},
+{
+"text": "do",
+"startMs": 38700,
+"endMs": 38820
+},
+{
+"text": "the",
+"startMs": 38820,
+"endMs": 38980
+},
+{
+"text": "same",
+"startMs": 38980,
+"endMs": 39260
+},
+{
+"text": "job.",
+"startMs": 39260,
+"endMs": 39660
+},
+{
+"text": "Most",
+"startMs": 40020,
+"endMs": 40220
+},
+{
+"text": "passengers",
+"startMs": 40220,
+"endMs": 40680
+},
+{
+"text": "just",
+"startMs": 40680,
+"endMs": 41100
+},
+{
+"text": "see",
+"startMs": 41100,
+"endMs": 41320
+},
+{
+"text": "a",
+"startMs": 41320,
+"endMs": 41460
+},
+{
+"text": "flash",
+"startMs": 41460,
+"endMs": 41780
+},
+{
+"text": "and",
+"startMs": 41780,
+"endMs": 42080
+},
+{
+"text": "hear",
+"startMs": 42080,
+"endMs": 42280
+},
+{
+"text": "a",
+"startMs": 42280,
+"endMs": 42440
+},
+{
+"text": "bang.",
+"startMs": 42440,
+"endMs": 42720
+},
+{
+"text": "So",
+"startMs": 43160,
+"endMs": 43340
+},
+{
+"text": "next",
+"startMs": 43340,
+"endMs": 43680
+},
+{
+"text": "flight,",
+"startMs": 43680,
+"endMs": 44100
+},
+{
+"text": "relax!",
+"startMs": 44340,
+"endMs": 44680
+},
+{
+"text": "You're",
+"startMs": 44980,
+"endMs": 45280
+},
+{
+"text": "sitting",
+"startMs": 45280,
+"endMs": 45420
+},
+{
+"text": "inside",
+"startMs": 45420,
+"endMs": 45860
+},
+{
+"text": "the",
+"startMs": 45860,
+"endMs": 46060
+},
+{
+"text": "world's",
+"startMs": 46060,
+"endMs": 46480
+},
+{
+"text": "most",
+"startMs": 46480,
+"endMs": 46840
+},
+{
+"text": "expensive",
+"startMs": 46840,
+"endMs": 47560
+},
+{
+"text": "lightning",
+"startMs": 47560,
+"endMs": 48280
+},
+{
+"text": "rod.",
+"startMs": 48280,
+"endMs": 48740
+}
+]
