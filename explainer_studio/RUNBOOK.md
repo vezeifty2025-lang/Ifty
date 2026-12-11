@@ -58,3 +58,8 @@ pip install -q --break-system-packages faster-whisper soundfile
 - Zeo eleven_v3 reads slowly (~60+ s raw): tighten pauses from whisper word times (max gap ~0.3 s) before mastering, atempo 1.06–1.16.
 - Buffer's YouTube metadata has no tags field: the 12 keywords live in each upload_pack.md for manual paste.
 - Audit day 2: landscape 16:9 on YouTube posts as a regular video, not a Short → 3 views vs ~600 for vertical Shorts. Suggested a 9:16 cut to the user (awaiting their decision).
+
+## Instagram agent skills (user installed 2026-12-11)
+- Source: https://github.com/Jakeschincariol/instagram-agent-skill (MIT). A copy lives in `skills/instagram-agent/`.
+- Fresh session setup: `mkdir -p ~/.claude/skills && cp -r /home/claude/ifty/skills/instagram-agent/ig-* ~/.claude/skills/`
+- Use `/ig-reel` for hooks + scripts (hookscore.py must give the chosen hook 70+ STRONG, beats.py must have no flags) and `/ig-human` before voicing.
