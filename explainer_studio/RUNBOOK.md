@@ -63,3 +63,7 @@ pip install -q --break-system-packages faster-whisper soundfile
 - Source: https://github.com/Jakeschincariol/instagram-agent-skill (MIT). A copy lives in `skills/instagram-agent/`.
 - Fresh session setup: `mkdir -p ~/.claude/skills && cp -r /home/claude/ifty/skills/instagram-agent/ig-* ~/.claude/skills/`
 - Use `/ig-reel` for hooks + scripts (hookscore.py must give the chosen hook 70+ STRONG, beats.py must have no flags) and `/ig-human` before voicing.
+
+## !! NEW CONTENT TYPE (user, 2026-12-11): "AI Simulation: What If"
+- The user said the science "why" explainers got no views and asked for a new content type. They chose AI Simulation What-If (format evidence in research/swipe_2026-12-11.md). They kept 16:9.
+- Topics now come from `research/whatif_backlog.md` (NOT topic_backlog.md). Follow its format rules: escalating 3 stages, AI SIMULATION HUD, hook scored 70+ with /ig-reel, script through /ig-human.
