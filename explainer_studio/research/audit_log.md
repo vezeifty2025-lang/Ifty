@@ -24,3 +24,37 @@
 - Video A = elevator (fulfils yesterday's on-screen teaser "every elevator cable snaps") at 10:00; Video B = lightning vs plane (paradox question, aviation) at 17:00.
 - Hooks: question in the first 2 s on screen ("EVERY CABLE SNAPS?", "STRUCK BY LIGHTNING?") + spoken promise line.
 - **Recommendation for the user:** keep 16:9 for long-form if wanted, but also post a 9:16 cut to YouTube Shorts / Reels — the data shows vertical gets ~100–300× more reach on these channels. Needs the user's OK because the brief says 16:9.
+
+## 2026-12-12 (run 05:38 Asia/Dhaka) — window: sent posts 2026-12-09 00:00 → 2026-12-12 06:00 (Dhaka), Buffer org 6b071b67bda49129ae5431f0
+
+No "AI Simulation: What If" video has been sent yet: today's two are the first of the new format. So today compares the last 16:9 "why" explainers with the older 9:16 Shorts; tomorrow's audit is the first real What-If vs explainer comparison.
+
+### 16:9 "why" explainers (this routine)
+| Post | Channel | Sent (Dhaka) | Views / Impr. | Reach | Likes | Com. | Avg watch |
+|---|---|---|---|---|---|---|---|
+| Lightning Hits Your Plane | YouTube (regularVideo) | 12-11 17:00 | **1 view** | – | 0 | 0 | – |
+| Lightning Hits Your Plane | Facebook | 12-11 17:01 | 0 impr. | 0 | 0 | 0 | – |
+| Lightning Hits Your Plane | Instagram reel | 12-11 17:02 | 0 (metrics may lag) | 0 | 0 | 1 | – |
+| Every Elevator Cable Snaps | YouTube (regularVideo) | 12-11 10:00 | **0 views** | – | 0 | 0 | – |
+| Every Elevator Cable Snaps | Facebook | 12-11 10:00 | 0 impr. | 0 | 0 | 0 | – |
+| Every Elevator Cable Snaps | Instagram reel | 12-11 10:02 | 124 | 115 | 1 | 1 | 6.3 s |
+| It's Falling Right Now (ISS) | YouTube | 12-10 12:15 | 10 (was 3) | – | 0 | 0 | – |
+| It's Falling Right Now (ISS) | Facebook | 12-10 12:15 | 270 impr. (was 0) | 244 | 1 | 0 | – |
+| It's Falling Right Now (ISS) | Instagram reel | 12-10 12:16 | 17 | 14 | 0 | 1 | 7.1 s |
+| Why Jet Engines Don't Melt | Instagram reel | 12-10 00:42 | 125 | 111 | 1 | 1 | 5.4 s |
+
+### Baseline: older 9:16 stickman Shorts (12-09)
+- YouTube Shorts: Cats 906, Moon 871, Stop Signs 852, Manhole Covers 664 views.
+- Facebook: Moon 296, Manhole 218, Jump in Elevator 213, Cats 165 impressions.
+- Instagram (other series, Hindi trading story): 1,129–1,268 views each, 14–27 s avg watch.
+
+### Findings
+1. The 16:9 problem is confirmed for the 3rd day: YouTube landscape uploads get 0–10 views vs 660–906 for vertical Shorts on the same channel. Facebook landscape posts get 0 impressions on day 1 (ISS climbed to 270 after ~2 days).
+2. Instagram 16:9 reels plateau at ~120 views with 5–7 s average watch: viewers leave in the first 6 s, so the first frame + first line matter most.
+3. The new What-If format has no data yet. Watch tomorrow: hook retention (avg watch > 7 s on IG), YouTube views > 10.
+
+### Applied today
+- Hooks scored with /ig-reel hookscore.py (84.4 and 80.8 STRONG), each ≤ 8 words, number in the first line, hook text on screen from frame 1.
+- Shorter videos (~37 s and ~43 s) to lift completion.
+- Video A = stomach (pays off the teaser shown at the end of the lightning video), video B = asteroids (the format's strongest title shape).
+- Still recommend a 9:16 cut for YouTube Shorts/Reels; the user chose 16:9 on 2026-12-11, so it stays 16:9.

@@ -1,0 +1,512 @@
+[
+{
+"text": "AI",
+"startMs": 0,
+"endMs": 280
+},
+{
+"text": "deleted",
+"startMs": 280,
+"endMs": 600
+},
+{
+"text": "your",
+"startMs": 600,
+"endMs": 840
+},
+{
+"text": "stomach's",
+"startMs": 840,
+"endMs": 1280
+},
+{
+"text": "shield.",
+"startMs": 1280,
+"endMs": 1540
+},
+{
+"text": "Day",
+"startMs": 1860,
+"endMs": 1880
+},
+{
+"text": "1",
+"startMs": 1880,
+"endMs": 2180
+},
+{
+"text": "hurts.",
+"startMs": 2180,
+"endMs": 2460
+},
+{
+"text": "Your",
+"startMs": 2840,
+"endMs": 2920
+},
+{
+"text": "stomach",
+"startMs": 2920,
+"endMs": 3220
+},
+{
+"text": "is",
+"startMs": 3220,
+"endMs": 3440
+},
+{
+"text": "full",
+"startMs": 3440,
+"endMs": 3680
+},
+{
+"text": "of",
+"startMs": 3680,
+"endMs": 3920
+},
+{
+"text": "acid",
+"startMs": 3920,
+"endMs": 4160
+},
+{
+"text": "at",
+"startMs": 4160,
+"endMs": 4340
+},
+{
+"text": "about",
+"startMs": 4340,
+"endMs": 4560
+},
+{
+"text": "pH",
+"startMs": 4560,
+"endMs": 4980
+},
+{
+"text": "1,",
+"startMs": 4980,
+"endMs": 5380
+},
+{
+"text": "roughly",
+"startMs": 5680,
+"endMs": 5960
+},
+{
+"text": "10",
+"startMs": 5960,
+"endMs": 6320
+},
+{
+"text": "times",
+"startMs": 6320,
+"endMs": 6620
+},
+{
+"text": "more",
+"startMs": 6620,
+"endMs": 6820
+},
+{
+"text": "acidic",
+"startMs": 6820,
+"endMs": 7160
+},
+{
+"text": "than",
+"startMs": 7160,
+"endMs": 7480
+},
+{
+"text": "lemon",
+"startMs": 7480,
+"endMs": 7680
+},
+{
+"text": "juice.",
+"startMs": 7680,
+"endMs": 8000
+},
+{
+"text": "And",
+"startMs": 8400,
+"endMs": 8500
+},
+{
+"text": "the",
+"startMs": 8500,
+"endMs": 8600
+},
+{
+"text": "only",
+"startMs": 8600,
+"endMs": 8840
+},
+{
+"text": "thing",
+"startMs": 8840,
+"endMs": 9100
+},
+{
+"text": "protecting",
+"startMs": 9100,
+"endMs": 9420
+},
+{
+"text": "you",
+"startMs": 9420,
+"endMs": 9860
+},
+{
+"text": "is",
+"startMs": 9860,
+"endMs": 10120
+},
+{
+"text": "slime.",
+"startMs": 10120,
+"endMs": 10600
+},
+{
+"text": "Mucus.",
+"startMs": 10920,
+"endMs": 11340
+},
+{
+"text": "Loaded",
+"startMs": 11640,
+"endMs": 11760
+},
+{
+"text": "with",
+"startMs": 11760,
+"endMs": 12000
+},
+{
+"text": "bicarbonate.",
+"startMs": 12000,
+"endMs": 12640
+},
+{
+"text": "AI",
+"startMs": 12980,
+"endMs": 13260
+},
+{
+"text": "just",
+"startMs": 13260,
+"endMs": 13660
+},
+{
+"text": "set",
+"startMs": 13660,
+"endMs": 13940
+},
+{
+"text": "it",
+"startMs": 13940,
+"endMs": 14080
+},
+{
+"text": "to",
+"startMs": 14080,
+"endMs": 14220
+},
+{
+"text": "zero.",
+"startMs": 14220,
+"endMs": 14480
+},
+{
+"text": "Stage",
+"startMs": 14860,
+"endMs": 14900
+},
+{
+"text": "1.",
+"startMs": 14900,
+"endMs": 15280
+},
+{
+"text": "1",
+"startMs": 15500,
+"endMs": 15700
+},
+{
+"text": "minute.",
+"startMs": 15700,
+"endMs": 15880
+},
+{
+"text": "Acid",
+"startMs": 16379,
+"endMs": 16379
+},
+{
+"text": "hits",
+"startMs": 16379,
+"endMs": 16600
+},
+{
+"text": "the",
+"startMs": 16600,
+"endMs": 16760
+},
+{
+"text": "bare",
+"startMs": 16760,
+"endMs": 16920
+},
+{
+"text": "lining.",
+"startMs": 16920,
+"endMs": 17180
+},
+{
+"text": "Surface",
+"startMs": 17400,
+"endMs": 17560
+},
+{
+"text": "cells",
+"startMs": 17560,
+"endMs": 17760
+},
+{
+"text": "start",
+"startMs": 17760,
+"endMs": 18040
+},
+{
+"text": "dying.",
+"startMs": 18040,
+"endMs": 18360
+},
+{
+"text": "Stage",
+"startMs": 18580,
+"endMs": 18700
+},
+{
+"text": "2.",
+"startMs": 18700,
+"endMs": 19120
+},
+{
+"text": "1",
+"startMs": 19480,
+"endMs": 19660
+},
+{
+"text": "hour.",
+"startMs": 19660,
+"endMs": 19880
+},
+{
+"text": "Pepsin",
+"startMs": 20220,
+"endMs": 20440
+},
+{
+"text": "wakes",
+"startMs": 20440,
+"endMs": 20600
+},
+{
+"text": "up",
+"startMs": 20600,
+"endMs": 20840
+},
+{
+"text": "and",
+"startMs": 20840,
+"endMs": 21020
+},
+{
+"text": "its",
+"startMs": 21020,
+"endMs": 21160
+},
+{
+"text": "whole",
+"startMs": 21160,
+"endMs": 21420
+},
+{
+"text": "job",
+"startMs": 21420,
+"endMs": 21620
+},
+{
+"text": "is",
+"startMs": 21620,
+"endMs": 21780
+},
+{
+"text": "digesting",
+"startMs": 21780,
+"endMs": 22360
+},
+{
+"text": "protein.",
+"startMs": 22360,
+"endMs": 22660
+},
+{
+"text": "And",
+"startMs": 23000,
+"endMs": 23080
+},
+{
+"text": "your",
+"startMs": 23080,
+"endMs": 23200
+},
+{
+"text": "stomach",
+"startMs": 23200,
+"endMs": 23420
+},
+{
+"text": "wall?",
+"startMs": 23420,
+"endMs": 23680
+},
+{
+"text": "Protein.",
+"startMs": 24040,
+"endMs": 24180
+},
+{
+"text": "Stage",
+"startMs": 24580,
+"endMs": 24620
+},
+{
+"text": "3.",
+"startMs": 24620,
+"endMs": 25020
+},
+{
+"text": "Day",
+"startMs": 25480,
+"endMs": 25580
+},
+{
+"text": "1.",
+"startMs": 25580,
+"endMs": 25900
+},
+{
+"text": "Wait...",
+"startMs": 25800,
+"endMs": 26500
+},
+{
+"text": "WHAT?!",
+"startMs": 26680,
+"endMs": 27150
+},
+{
+"text": "Your",
+"startMs": 27220,
+"endMs": 27400
+},
+{
+"text": "stomach's",
+"startMs": 27420,
+"endMs": 27900
+},
+{
+"text": "digesting",
+"startMs": 27940,
+"endMs": 28380
+},
+{
+"text": "itself.",
+"startMs": 28400,
+"endMs": 28950
+},
+{
+"text": "In",
+"startMs": 29020,
+"endMs": 29090
+},
+{
+"text": "real",
+"startMs": 29100,
+"endMs": 29300
+},
+{
+"text": "life,",
+"startMs": 29320,
+"endMs": 29700
+},
+{
+"text": "your",
+"startMs": 29720,
+"endMs": 29770
+},
+{
+"text": "lining",
+"startMs": 29780,
+"endMs": 30040
+},
+{
+"text": "rebuilds",
+"startMs": 30040,
+"endMs": 30540
+},
+{
+"text": "every",
+"startMs": 30540,
+"endMs": 30680
+},
+{
+"text": "three",
+"startMs": 30680,
+"endMs": 30920
+},
+{
+"text": "days.",
+"startMs": 30920,
+"endMs": 31180
+},
+{
+"text": "So",
+"startMs": 31420,
+"endMs": 31620
+},
+{
+"text": "your",
+"startMs": 31620,
+"endMs": 31760
+},
+{
+"text": "body's",
+"startMs": 31760,
+"endMs": 32100
+},
+{
+"text": "toughest",
+"startMs": 32100,
+"endMs": 32280
+},
+{
+"text": "shield?",
+"startMs": 32280,
+"endMs": 32700
+},
+{
+"text": "It's",
+"startMs": 33020,
+"endMs": 33180
+},
+{
+"text": "slime.",
+"startMs": 33180,
+"endMs": 33480
+}
+]
