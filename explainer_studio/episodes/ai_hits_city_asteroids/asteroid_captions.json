@@ -1,0 +1,522 @@
+[
+{
+"text": "AI",
+"startMs": 0,
+"endMs": 300
+},
+{
+"text": "hits",
+"startMs": 340,
+"endMs": 520
+},
+{
+"text": "your",
+"startMs": 520,
+"endMs": 700
+},
+{
+"text": "city,",
+"startMs": 700,
+"endMs": 980
+},
+{
+"text": "1",
+"startMs": 1240,
+"endMs": 1540
+},
+{
+"text": "meter",
+"startMs": 1540,
+"endMs": 1800
+},
+{
+"text": "versus",
+"startMs": 1800,
+"endMs": 2440
+},
+{
+"text": "10",
+"startMs": 2440,
+"endMs": 2840
+},
+{
+"text": "kilometers.",
+"startMs": 2840,
+"endMs": 3400
+},
+{
+"text": "Asteroid",
+"startMs": 3640,
+"endMs": 3980
+},
+{
+"text": "1",
+"startMs": 3980,
+"endMs": 4200
+},
+{
+"text": "is",
+"startMs": 4200,
+"endMs": 4420
+},
+{
+"text": "fridge-sized.",
+"startMs": 4420,
+"endMs": 5160
+},
+{
+"text": "It",
+"startMs": 5460,
+"endMs": 5540
+},
+{
+"text": "hits",
+"startMs": 5540,
+"endMs": 5760
+},
+{
+"text": "the",
+"startMs": 5760,
+"endMs": 5940
+},
+{
+"text": "air",
+"startMs": 5940,
+"endMs": 6080
+},
+{
+"text": "so",
+"startMs": 6080,
+"endMs": 6320
+},
+{
+"text": "fast",
+"startMs": 6320,
+"endMs": 6580
+},
+{
+"text": "that",
+"startMs": 6580,
+"endMs": 6800
+},
+{
+"text": "it",
+"startMs": 6800,
+"endMs": 6920
+},
+{
+"text": "burns",
+"startMs": 6920,
+"endMs": 7120
+},
+{
+"text": "up",
+"startMs": 7120,
+"endMs": 7380
+},
+{
+"text": "into",
+"startMs": 7380,
+"endMs": 7620
+},
+{
+"text": "a",
+"startMs": 7620,
+"endMs": 7780
+},
+{
+"text": "shooting",
+"startMs": 7780,
+"endMs": 7980
+},
+{
+"text": "star",
+"startMs": 7980,
+"endMs": 8280
+},
+{
+"text": "long",
+"startMs": 8280,
+"endMs": 8540
+},
+{
+"text": "before",
+"startMs": 8540,
+"endMs": 8880
+},
+{
+"text": "the",
+"startMs": 8880,
+"endMs": 9040
+},
+{
+"text": "ground.",
+"startMs": 9040,
+"endMs": 9340
+},
+{
+"text": "Nobody",
+"startMs": 9660,
+"endMs": 9820
+},
+{
+"text": "even",
+"startMs": 9820,
+"endMs": 10120
+},
+{
+"text": "notices.",
+"startMs": 10120,
+"endMs": 10480
+},
+{
+"text": "Asteroid",
+"startMs": 10780,
+"endMs": 11300
+},
+{
+"text": "2,",
+"startMs": 11300,
+"endMs": 11620
+},
+{
+"text": "20",
+"startMs": 12000,
+"endMs": 12300
+},
+{
+"text": "meters.",
+"startMs": 12300,
+"endMs": 12660
+},
+{
+"text": "That's",
+"startMs": 12940,
+"endMs": 13260
+},
+{
+"text": "Chelyabinsk,",
+"startMs": 13260,
+"endMs": 13880
+},
+{
+"text": "Russia,",
+"startMs": 14140,
+"endMs": 14500
+},
+{
+"text": "2013.",
+"startMs": 14800,
+"endMs": 15400
+},
+{
+"text": "Nearly",
+"startMs": 15780,
+"endMs": 15940
+},
+{
+"text": "500",
+"startMs": 15940,
+"endMs": 16560
+},
+{
+"text": "kilotons.",
+"startMs": 16560,
+"endMs": 17260
+},
+{
+"text": "Windows",
+"startMs": 17580,
+"endMs": 17580
+},
+{
+"text": "shattered",
+"startMs": 17580,
+"endMs": 17920
+},
+{
+"text": "across",
+"startMs": 17920,
+"endMs": 18280
+},
+{
+"text": "6",
+"startMs": 18280,
+"endMs": 18540
+},
+{
+"text": "cities,",
+"startMs": 18540,
+"endMs": 18880
+},
+{
+"text": "and",
+"startMs": 19220,
+"endMs": 19340
+},
+{
+"text": "over",
+"startMs": 19340,
+"endMs": 19540
+},
+{
+"text": "a",
+"startMs": 19540,
+"endMs": 19680
+},
+{
+"text": "thousand",
+"startMs": 19680,
+"endMs": 19920
+},
+{
+"text": "people",
+"startMs": 19920,
+"endMs": 20300
+},
+{
+"text": "went",
+"startMs": 20300,
+"endMs": 20480
+},
+{
+"text": "to",
+"startMs": 20480,
+"endMs": 20640
+},
+{
+"text": "hospitals",
+"startMs": 20640,
+"endMs": 21020
+},
+{
+"text": "and",
+"startMs": 21020,
+"endMs": 21280
+},
+{
+"text": "clinics.",
+"startMs": 21280,
+"endMs": 21660
+},
+{
+"text": "Asteroid",
+"startMs": 22140,
+"endMs": 22600
+},
+{
+"text": "3,",
+"startMs": 22600,
+"endMs": 22960
+},
+{
+"text": "10",
+"startMs": 23320,
+"endMs": 23480
+},
+{
+"text": "kilometers.",
+"startMs": 23480,
+"endMs": 23940
+},
+{
+"text": "Wait...",
+"startMs": 24220,
+"endMs": 24360
+},
+{
+"text": "WHAT?!",
+"startMs": 24820,
+"endMs": 25020
+},
+{
+"text": "This",
+"startMs": 25420,
+"endMs": 25520
+},
+{
+"text": "already",
+"startMs": 25520,
+"endMs": 25780
+},
+{
+"text": "happened.",
+"startMs": 25780,
+"endMs": 26200
+},
+{
+"text": "66",
+"startMs": 26200,
+"endMs": 26900
+},
+{
+"text": "million",
+"startMs": 26900,
+"endMs": 27400
+},
+{
+"text": "years",
+"startMs": 27400,
+"endMs": 27760
+},
+{
+"text": "ago,",
+"startMs": 27760,
+"endMs": 28180
+},
+{
+"text": "a",
+"startMs": 28600,
+"endMs": 28700
+},
+{
+"text": "rock",
+"startMs": 28700,
+"endMs": 28940
+},
+{
+"text": "this",
+"startMs": 28940,
+"endMs": 29200
+},
+{
+"text": "size",
+"startMs": 29200,
+"endMs": 29620
+},
+{
+"text": "blasted",
+"startMs": 29620,
+"endMs": 30020
+},
+{
+"text": "a",
+"startMs": 30020,
+"endMs": 30320
+},
+{
+"text": "hole",
+"startMs": 30320,
+"endMs": 30520
+},
+{
+"text": "over",
+"startMs": 30520,
+"endMs": 30820
+},
+{
+"text": "100",
+"startMs": 30820,
+"endMs": 31200
+},
+{
+"text": "kilometers",
+"startMs": 31200,
+"endMs": 31600
+},
+{
+"text": "wide",
+"startMs": 31600,
+"endMs": 32159
+},
+{
+"text": "and",
+"startMs": 32159,
+"endMs": 32759
+},
+{
+"text": "wiped",
+"startMs": 32759,
+"endMs": 33000
+},
+{
+"text": "out",
+"startMs": 33000,
+"endMs": 33240
+},
+{
+"text": "about",
+"startMs": 33240,
+"endMs": 33500
+},
+{
+"text": "70%",
+"startMs": 33500,
+"endMs": 34280
+},
+{
+"text": "of",
+"startMs": 34280,
+"endMs": 34420
+},
+{
+"text": "species.",
+"startMs": 34420,
+"endMs": 34800
+},
+{
+"text": "The",
+"startMs": 35260,
+"endMs": 35380
+},
+{
+"text": "tiny",
+"startMs": 35380,
+"endMs": 35640
+},
+{
+"text": "one?",
+"startMs": 35640,
+"endMs": 35940
+},
+{
+"text": "Dozens",
+"startMs": 36240,
+"endMs": 36420
+},
+{
+"text": "hit",
+"startMs": 36420,
+"endMs": 36760
+},
+{
+"text": "us",
+"startMs": 36760,
+"endMs": 36960
+},
+{
+"text": "every",
+"startMs": 36960,
+"endMs": 37140
+},
+{
+"text": "year.",
+"startMs": 37140,
+"endMs": 37440
+},
+{
+"text": "Relax.",
+"startMs": 37980,
+"endMs": 38080
+},
+{
+"text": "Your",
+"startMs": 38460,
+"endMs": 38540
+},
+{
+"text": "city",
+"startMs": 38540,
+"endMs": 38760
+},
+{
+"text": "is",
+"startMs": 38760,
+"endMs": 38980
+},
+{
+"text": "fine.",
+"startMs": 38980,
+"endMs": 39320
+}
+]
