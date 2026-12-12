@@ -1,0 +1,572 @@
+[
+{
+"text": "AI",
+"startMs": 0,
+"endMs": 300
+},
+{
+"text": "hit",
+"startMs": 300,
+"endMs": 580
+},
+{
+"text": "stop",
+"startMs": 580,
+"endMs": 860
+},
+{
+"text": "on",
+"startMs": 860,
+"endMs": 1020
+},
+{
+"text": "your",
+"startMs": 1020,
+"endMs": 1160
+},
+{
+"text": "Earth",
+"startMs": 1160,
+"endMs": 1380
+},
+{
+"text": "for",
+"startMs": 1380,
+"endMs": 1720
+},
+{
+"text": "one",
+"startMs": 1720,
+"endMs": 1940
+},
+{
+"text": "second.",
+"startMs": 1940,
+"endMs": 2340
+},
+{
+"text": "Could",
+"startMs": 2740,
+"endMs": 2820
+},
+{
+"text": "you",
+"startMs": 2820,
+"endMs": 2980
+},
+{
+"text": "survive",
+"startMs": 2980,
+"endMs": 3340
+},
+{
+"text": "it?",
+"startMs": 3340,
+"endMs": 3560
+},
+{
+"text": "Depends",
+"startMs": 3560,
+"endMs": 3840
+},
+{
+"text": "where",
+"startMs": 3840,
+"endMs": 4059
+},
+{
+"text": "you're",
+"startMs": 4059,
+"endMs": 4220
+},
+{
+"text": "standing.",
+"startMs": 4220,
+"endMs": 4600
+},
+{
+"text": "Level",
+"startMs": 5160,
+"endMs": 5220
+},
+{
+"text": "1,",
+"startMs": 5220,
+"endMs": 5560
+},
+{
+"text": "the",
+"startMs": 5720,
+"endMs": 5800
+},
+{
+"text": "North",
+"startMs": 5800,
+"endMs": 6040
+},
+{
+"text": "Pole.",
+"startMs": 6040,
+"endMs": 6380
+},
+{
+"text": "Up",
+"startMs": 6780,
+"endMs": 6900
+},
+{
+"text": "here,",
+"startMs": 6900,
+"endMs": 7160
+},
+{
+"text": "the",
+"startMs": 7300,
+"endMs": 7360
+},
+{
+"text": "ground",
+"startMs": 7360,
+"endMs": 7620
+},
+{
+"text": "just",
+"startMs": 7620,
+"endMs": 7880
+},
+{
+"text": "turns",
+"startMs": 7880,
+"endMs": 8220
+},
+{
+"text": "in",
+"startMs": 8220,
+"endMs": 8500
+},
+{
+"text": "place",
+"startMs": 8500,
+"endMs": 8720
+},
+{
+"text": "once",
+"startMs": 8720,
+"endMs": 9000
+},
+{
+"text": "a",
+"startMs": 9000,
+"endMs": 9200
+},
+{
+"text": "day",
+"startMs": 9200,
+"endMs": 9380
+},
+{
+"text": "so",
+"startMs": 9380,
+"endMs": 9600
+},
+{
+"text": "when",
+"startMs": 9600,
+"endMs": 9760
+},
+{
+"text": "it",
+"startMs": 9760,
+"endMs": 9920
+},
+{
+"text": "stops",
+"startMs": 9920,
+"endMs": 10220
+},
+{
+"text": "you",
+"startMs": 10220,
+"endMs": 10520
+},
+{
+"text": "barely",
+"startMs": 10520,
+"endMs": 10740
+},
+{
+"text": "feel",
+"startMs": 10740,
+"endMs": 11080
+},
+{
+"text": "a",
+"startMs": 11080,
+"endMs": 11260
+},
+{
+"text": "nudge.",
+"startMs": 11260,
+"endMs": 11580
+},
+{
+"text": "Level",
+"startMs": 12120,
+"endMs": 12260
+},
+{
+"text": "2,",
+"startMs": 12260,
+"endMs": 12640
+},
+{
+"text": "halfway",
+"startMs": 12920,
+"endMs": 13080
+},
+{
+"text": "to",
+"startMs": 13080,
+"endMs": 13400
+},
+{
+"text": "the",
+"startMs": 13400,
+"endMs": 13540
+},
+{
+"text": "equator.",
+"startMs": 13540,
+"endMs": 13920
+},
+{
+"text": "The",
+"startMs": 14220,
+"endMs": 14360
+},
+{
+"text": "ground",
+"startMs": 14360,
+"endMs": 14640
+},
+{
+"text": "was",
+"startMs": 14640,
+"endMs": 14800
+},
+{
+"text": "carrying",
+"startMs": 14800,
+"endMs": 15180
+},
+{
+"text": "you",
+"startMs": 15180,
+"endMs": 15480
+},
+{
+"text": "at",
+"startMs": 15480,
+"endMs": 15680
+},
+{
+"text": "1,180",
+"startMs": 15680,
+"endMs": 17000
+},
+{
+"text": "kilometers",
+"startMs": 17000,
+"endMs": 17360
+},
+{
+"text": "per",
+"startMs": 17360,
+"endMs": 17880
+},
+{
+"text": "hour.",
+"startMs": 17880,
+"endMs": 18200
+},
+{
+"text": "The",
+"startMs": 18480,
+"endMs": 18620
+},
+{
+"text": "ground",
+"startMs": 18620,
+"endMs": 18900
+},
+{
+"text": "stops,",
+"startMs": 18900,
+"endMs": 19300
+},
+{
+"text": "you",
+"startMs": 19540,
+"endMs": 19620
+},
+{
+"text": "don't.",
+"startMs": 19620,
+"endMs": 20000
+},
+{
+"text": "Level",
+"startMs": 20320,
+"endMs": 20540
+},
+{
+"text": "3,",
+"startMs": 20540,
+"endMs": 20900
+},
+{
+"text": "the",
+"startMs": 21180,
+"endMs": 21220
+},
+{
+"text": "equator,",
+"startMs": 21220,
+"endMs": 21680
+},
+{
+"text": "1,670",
+"startMs": 22060,
+"endMs": 23280
+},
+{
+"text": "kilometers",
+"startMs": 23280,
+"endMs": 23740
+},
+{
+"text": "per",
+"startMs": 23740,
+"endMs": 24120
+},
+{
+"text": "hour.",
+"startMs": 24120,
+"endMs": 24460
+},
+{
+"text": "Wait...",
+"startMs": 24840,
+"endMs": 25160
+},
+{
+"text": "WHAT?!",
+"startMs": 25160,
+"endMs": 25380
+},
+{
+"text": "The",
+"startMs": 25660,
+"endMs": 25960
+},
+{
+"text": "air",
+"startMs": 25960,
+"endMs": 26200
+},
+{
+"text": "keeps",
+"startMs": 26200,
+"endMs": 26500
+},
+{
+"text": "going",
+"startMs": 26500,
+"endMs": 26880
+},
+{
+"text": "at",
+"startMs": 26880,
+"endMs": 27080
+},
+{
+"text": "1,670,",
+"startMs": 27080,
+"endMs": 28200
+},
+{
+"text": "faster",
+"startMs": 28580,
+"endMs": 28740
+},
+{
+"text": "than",
+"startMs": 28740,
+"endMs": 29080
+},
+{
+"text": "any",
+"startMs": 29080,
+"endMs": 29340
+},
+{
+"text": "wind",
+"startMs": 29340,
+"endMs": 29700
+},
+{
+"text": "ever",
+"startMs": 29700,
+"endMs": 29980
+},
+{
+"text": "recorded",
+"startMs": 29980,
+"endMs": 30460
+},
+{
+"text": "on",
+"startMs": 30460,
+"endMs": 30780
+},
+{
+"text": "Earth.",
+"startMs": 30780,
+"endMs": 31020
+},
+{
+"text": "The",
+"startMs": 31340,
+"endMs": 31380
+},
+{
+"text": "oceans",
+"startMs": 31380,
+"endMs": 31740
+},
+{
+"text": "roll",
+"startMs": 31740,
+"endMs": 32140
+},
+{
+"text": "right",
+"startMs": 32140,
+"endMs": 32520
+},
+{
+"text": "over",
+"startMs": 32520,
+"endMs": 32780
+},
+{
+"text": "the",
+"startMs": 32780,
+"endMs": 32920
+},
+{
+"text": "coast",
+"startMs": 32920,
+"endMs": 33200
+},
+{
+"text": "and",
+"startMs": 33200,
+"endMs": 33680
+},
+{
+"text": "almost",
+"startMs": 33680,
+"endMs": 33940
+},
+{
+"text": "every",
+"startMs": 33940,
+"endMs": 34380
+},
+{
+"text": "building",
+"startMs": 34380,
+"endMs": 34740
+},
+{
+"text": "collapses",
+"startMs": 34740,
+"endMs": 35240
+},
+{
+"text": "at",
+"startMs": 35240,
+"endMs": 35500
+},
+{
+"text": "once.",
+"startMs": 35500,
+"endMs": 35880
+},
+{
+"text": "All",
+"startMs": 36300,
+"endMs": 36420
+},
+{
+"text": "of",
+"startMs": 36420,
+"endMs": 36540
+},
+{
+"text": "that",
+"startMs": 36540,
+"endMs": 36680
+},
+{
+"text": "from",
+"startMs": 36680,
+"endMs": 36860
+},
+{
+"text": "a",
+"startMs": 36860,
+"endMs": 36980
+},
+{
+"text": "one",
+"startMs": 36980,
+"endMs": 37200
+},
+{
+"text": "second",
+"startMs": 37200,
+"endMs": 37400
+},
+{
+"text": "break.",
+"startMs": 37400,
+"endMs": 37800
+},
+{
+"text": "Relax.",
+"startMs": 38400,
+"endMs": 38500
+},
+{
+"text": "Earth",
+"startMs": 38500,
+"endMs": 38820
+},
+{
+"text": "never",
+"startMs": 38960,
+"endMs": 39060
+},
+{
+"text": "hits",
+"startMs": 39060,
+"endMs": 39280
+},
+{
+"text": "stop.",
+"startMs": 39280,
+"endMs": 39600
+}
+]

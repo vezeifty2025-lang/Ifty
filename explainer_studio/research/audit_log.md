@@ -58,3 +58,42 @@ No "AI Simulation: What If" video has been sent yet: today's two are the first o
 - Shorter videos (~37 s and ~43 s) to lift completion.
 - Video A = stomach (pays off the teaser shown at the end of the lightning video), video B = asteroids (the format's strongest title shape).
 - Still recommend a 9:16 cut for YouTube Shorts/Reels; the user chose 16:9 on 2026-12-11, so it stays 16:9.
+
+## 2026-12-13 (run 05:37 Asia/Dhaka) — window: sent posts 2026-12-10 00:00 → 2026-12-13 05:40 (Dhaka), Buffer org 6b071b67bda49129ae5431f0
+
+First real comparison: the 2 new "AI Simulation: What If" videos (sent 12-12) vs the old 16:9 "why" explainers. Caveat: Buffer last refreshed the 12-12 Facebook/Instagram metrics only 1-7 minutes after each post went out, so the What-If FB/IG numbers below are mostly stale zeros, not real results. YouTube metrics were refreshed 12-12 21:13 Dhaka.
+
+### What-If (new format)
+| Post | Channel | Sent (Dhaka) | Views / Impr. | Reach | Likes | Com. | Avg watch |
+|---|---|---|---|---|---|---|---|
+| AI Deleted Your Stomach's SHIELD | YouTube (regularVideo) | 12-12 10:00 | 1 view | – | 0 | 0 | – |
+| AI Deleted Your Stomach's SHIELD | Facebook | 12-12 10:00 | 0 impr. (stale, read 1 min after post) | 0 | 0 | 0 | – |
+| AI Deleted Your Stomach's SHIELD | Instagram reel | 12-12 10:01 | **108** | 104 | 1 | 1 | **7.94 s** |
+| AI HIT Your City: 1m vs 10km | YouTube (regularVideo) | 12-12 17:00 | 4 views (in ~4 h) | – | 0 | 0 | – |
+| AI HIT Your City: 1m vs 10km | Facebook | 12-12 17:01 | 0 (stale, read 1 min after post) | 0 | 0 | 0 | – |
+| AI HIT Your City: 1m vs 10km | Instagram reel | 12-12 17:03 | 0 (stale, read 4 min after post) | 0 | 0 | 1 | – |
+
+### Old 16:9 "why" explainers (updated numbers)
+| Post | Channel | Views / Impr. | Reach | Avg watch |
+|---|---|---|---|---|
+| Lightning Hits Your Plane | YouTube | **38 views** (was 1) | – | – |
+| Lightning Hits Your Plane | Facebook | 259 impr. (was 0) | 242 | – |
+| Lightning Hits Your Plane | Instagram | 135 | 123 | **16.84 s** (best ever) |
+| Every Elevator Cable Snaps | YouTube | 1 | – | – |
+| Every Elevator Cable Snaps | Facebook | 223 impr. | 210 | – |
+| Every Elevator Cable Snaps | Instagram | 128 | 119 | 6.09 s |
+| It's Falling Right Now (ISS) | YouTube / FB / IG | 10 / 270 impr. / 21 | – / 244 / 18 | IG 5.93 s |
+| Why Jet Engines Don't Melt | Instagram | 127 | 114 | 5.32 s |
+
+### Findings
+1. Instagram: the stomach What-If got 108 views in its first ~7 h with 7.94 s average watch, better hold than elevator (6.09 s), ISS (5.93 s) and jet (5.32 s), but below lightning (16.84 s). Early signal that the What-If hook holds people longer than most explainers.
+2. YouTube landscape is still the bottleneck: 1-4 views on day 1 for the What-If videos. Lightning climbed from 1 to 38 over a day, so YouTube views arrive late; re-check the What-If videos tomorrow before judging.
+3. Facebook impressions arrive 1-2 days late (lightning 0 → 259, elevator 0 → 223). The FB zeros for the What-If posts are a metrics-lag artifact.
+4. Lightning (question hook "why does nothing happen?", aviation, 17:00 slot) is still the single best performer on every platform.
+
+### Applied today
+- Kept the What-If format (best IG hold of the new posts). Video A pays off yesterday's on-screen teaser ("AI stops Earth spinning for 1 second"); video B = backlog #4 (Moon deleted).
+- Both hooks speak to the viewer ("your Earth", "your Moon") and carry a stake word (stop / deleted): hookscore 84.4 and 79.0 STRONG.
+- 3 stages tied to concrete numbers on screen from frame 1 (1,180 / 1,670 km/h; 2,000x, 1/3 tides, 23.5°).
+- Times unchanged (10:00 and 17:00 Dhaka) so tomorrow's comparison stays clean.
+- Voice note: the Zeo Tool account had only 309 voice characters left this month, so both voiceovers were made with the open-source Kokoro TTS (American voices am_fenrir and af_heart). Watch whether the different voice changes IG average watch.
