@@ -67,3 +67,12 @@ pip install -q --break-system-packages faster-whisper soundfile
 ## !! NEW CONTENT TYPE (user, 2026-12-11): "AI Simulation: What If"
 - The user said the science "why" explainers got no views and asked for a new content type. They chose AI Simulation What-If (format evidence in research/swipe_2026-12-11.md). They kept 16:9.
 - Topics now come from `research/whatif_backlog.md` (NOT topic_backlog.md). Follow its format rules: escalating 3 stages, AI SIMULATION HUD, hook scored 70+ with /ig-reel, script through /ig-human.
+
+## Notes added 2026-12-12 (first What-If day)
+- New reusable files: `blender_studio/whatif.py` (plates: gut, gut --variant burn, stomach, rock, rock --variant hot, city, crater) and `episodes/ai_*/whatif_hud.tsx` (persistent AI SIMULATION HUD: badge, LVL 1-3 pills, sim clock; StageSlam, Shake, Flash, Grade).
+- Blender speed: 28 samples at 1080p took 25+ CPU-min per plate. Use `--samples 12` (denoised) and 1600x900 for the gut cave: 1-4 min each. Script already caps bounces and turns off caustics.
+- ig-human detect.py ignores sentences of 1-2 words for burstiness: mix 3-4 word lines with 18+ word lines. beats.py: hook line ≤ 8 words; "1m" is not counted as a number, "10 km" is.
+- Whisper can drop a shouted line ("Wait... WHAT?!" + next sentence): re-transcribe that window with medium.en and patch captions.
+- Keep on-screen hook keywords up within the first 0.5 s (delay ≤ 15 frames).
+- Buffer post ids 2026-12-12: A (10:00) YT 6b1c95dbf30f22d706999073, FB 6b1c95dc6424bceeb2eb5790, IG 6b1c95dcf30f22d706999074; B (17:00) YT 6b1c976d6424bceeb2eba51f, FB 6b1c976d669944ad5fa702a1, IG 6b1c976eeb81417f37dfa793.
+- Teasers promised on screen: B ends with "Tomorrow: AI stops Earth spinning for 1 second" → make backlog #3 first on 2026-12-13.

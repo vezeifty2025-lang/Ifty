@@ -11,9 +11,9 @@ Format rules
 - Physics must be real: verify every number with 2 sources (NASA, ESA, university pages). Where a scenario is speculative, say "scientists estimate" and keep the figure conservative.
 
 Topics (best first; mark used ones in used_topics.json)
-1. AI turned off your stomach's acid shield. Bridges the teaser promised on 2026-12-11 ("why your stomach doesn't digest itself"). Mucus/bicarbonate layer gone → ulcers. Stages: 1 minute, 1 hour, 1 day.
-2. AI hit Earth with a 1 m vs 100 m vs 10 km asteroid (Chelyabinsk ~20 m airburst, Tunguska, Chicxulub ~10 km).
-3. AI stopped Earth spinning for 1 second (the equator moves ~1,670 km/h; everything not bolted down keeps going).
+1. [USED 2026-12-12] AI turned off your stomach's acid shield. Bridges the teaser promised on 2026-12-11 ("why your stomach doesn't digest itself"). Mucus/bicarbonate layer gone → ulcers. Stages: 1 minute, 1 hour, 1 day.
+2. [USED 2026-12-12] AI hit Earth with a 1 m vs 100 m vs 10 km asteroid (Chelyabinsk ~20 m airburst, Tunguska, Chicxulub ~10 km).
+3. [NEXT: promised on screen 2026-12-12] AI stopped Earth spinning for 1 second (the equator moves ~1,670 km/h; everything not bolted down keeps going).
 4. AI deleted the Moon (tides shrink to the Sun's ~1/3, nights darker, axis wobble over long time).
 5. AI gave Earth Saturn's rings (where they'd sit, the shadow bands over the tropics).
 6. AI doubled Earth's gravity (what happens to your body, planes, trees, mountains).
