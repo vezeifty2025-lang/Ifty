@@ -76,3 +76,10 @@ pip install -q --break-system-packages faster-whisper soundfile
 - Keep on-screen hook keywords up within the first 0.5 s (delay ≤ 15 frames).
 - Buffer post ids 2026-12-12: A (10:00) YT 6b1c95dbf30f22d706999073, FB 6b1c95dc6424bceeb2eb5790, IG 6b1c95dcf30f22d706999074; B (17:00) YT 6b1c976d6424bceeb2eba51f, FB 6b1c976d669944ad5fa702a1, IG 6b1c976eeb81417f37dfa793.
 - Teasers promised on screen: B ends with "Tomorrow: AI stops Earth spinning for 1 second" → make backlog #3 first on 2026-12-13.
+
+## Notes added 2026-12-13
+- Zeo Tool voice balance ran out (309 characters left this month; a ~800-char script is refused). Fallback used: Kokoro TTS via `kokoro-onnx` in a python3.11 venv (torch/pytorch.org is blocked; the onnx model + voices download from GitHub releases thewh1teagle/kokoro-onnx model-files-v1.0). Script: `scripts/kokoro_tts.py <tagged.txt> <voice> <out.wav> <speed>` (strips [tags]). Voices used: am_fenrir (A), af_heart (B). Ask the user to top up Zeo to go back to eleven_v3.
+- New Blender plates: `blender_studio/earthmoon.py` (pole, coast, moon, nightland --variant moon|dark, beach --variant low), 10 samples @1600x900 = 30-80 s each. World sky gradient: Generated Z is -1..1, so ramp stops sit at 0.0-0.45.
+- ig-human burstiness counts lines as sentences: run detect.py on the joined prose version (one sentence per line), and beats.py on the line-split version.
+- Buffer post ids 2026-12-13: A (10:00) YT 6b1ddfd6bee0e9daaeac1724, FB 6b1ddfd62efac0defce6211a, IG 6b1ddfd6cc218f1d977361a3; B (17:00) YT 6b1de02ccc218f1d9773b2ea, FB 6b1de02d576400542846fbbb, IG 6b1de02dcc218f1d9773b313.
+- Teaser promised on screen: B ends with "Tomorrow: AI gives Earth Saturn's rings" → make backlog #5 first on 2026-12-14.
