@@ -1,0 +1,612 @@
+[
+{
+"text": "AI",
+"startMs": 0,
+"endMs": 320
+},
+{
+"text": "deleted",
+"startMs": 320,
+"endMs": 720
+},
+{
+"text": "your",
+"startMs": 720,
+"endMs": 920
+},
+{
+"text": "Moon.",
+"startMs": 920,
+"endMs": 1160
+},
+{
+"text": "1",
+"startMs": 1560,
+"endMs": 1700
+},
+{
+"text": "night",
+"startMs": 1700,
+"endMs": 1920
+},
+{
+"text": "versus",
+"startMs": 1920,
+"endMs": 2180
+},
+{
+"text": "1",
+"startMs": 2180,
+"endMs": 2540
+},
+{
+"text": "million",
+"startMs": 2540,
+"endMs": 2820
+},
+{
+"text": "years.",
+"startMs": 2820,
+"endMs": 3200
+},
+{
+"text": "Level",
+"startMs": 3700,
+"endMs": 3800
+},
+{
+"text": "1.",
+"startMs": 3800,
+"endMs": 4120
+},
+{
+"text": "the",
+"startMs": 4420,
+"endMs": 4520
+},
+{
+"text": "first",
+"startMs": 4520,
+"endMs": 4720
+},
+{
+"text": "night.",
+"startMs": 4720,
+"endMs": 5000
+},
+{
+"text": "Dark.",
+"startMs": 5200,
+"endMs": 5340
+},
+{
+"text": "really",
+"startMs": 5560,
+"endMs": 5720
+},
+{
+"text": "dark.",
+"startMs": 5720,
+"endMs": 6080
+},
+{
+"text": "A",
+"startMs": 6400,
+"endMs": 6540
+},
+{
+"text": "full",
+"startMs": 6540,
+"endMs": 6740
+},
+{
+"text": "moon",
+"startMs": 6740,
+"endMs": 7000
+},
+{
+"text": "is",
+"startMs": 7000,
+"endMs": 7240
+},
+{
+"text": "nearly",
+"startMs": 7240,
+"endMs": 7520
+},
+{
+"text": "2,000",
+"startMs": 7520,
+"endMs": 8200
+},
+{
+"text": "times",
+"startMs": 8200,
+"endMs": 8460
+},
+{
+"text": "brighter",
+"startMs": 8460,
+"endMs": 8740
+},
+{
+"text": "than",
+"startMs": 8740,
+"endMs": 8980
+},
+{
+"text": "Venus,",
+"startMs": 8980,
+"endMs": 9240
+},
+{
+"text": "and",
+"startMs": 9720,
+"endMs": 9860
+},
+{
+"text": "you've",
+"startMs": 9860,
+"endMs": 10020
+},
+{
+"text": "just",
+"startMs": 10020,
+"endMs": 10180
+},
+{
+"text": "lost",
+"startMs": 10180,
+"endMs": 10440
+},
+{
+"text": "it.",
+"startMs": 10440,
+"endMs": 10760
+},
+{
+"text": "Owls",
+"startMs": 11040,
+"endMs": 11380
+},
+{
+"text": "and",
+"startMs": 11380,
+"endMs": 11540
+},
+{
+"text": "African",
+"startMs": 11540,
+"endMs": 11920
+},
+{
+"text": "lions",
+"startMs": 11920,
+"endMs": 12220
+},
+{
+"text": "that",
+"startMs": 12220,
+"endMs": 12480
+},
+{
+"text": "hunt",
+"startMs": 12480,
+"endMs": 12680
+},
+{
+"text": "by",
+"startMs": 12680,
+"endMs": 12880
+},
+{
+"text": "moonlight",
+"startMs": 12880,
+"endMs": 13320
+},
+{
+"text": "start",
+"startMs": 13320,
+"endMs": 13760
+},
+{
+"text": "missing",
+"startMs": 13760,
+"endMs": 14040
+},
+{
+"text": "their",
+"startMs": 14040,
+"endMs": 14240
+},
+{
+"text": "prey,",
+"startMs": 14240,
+"endMs": 14520
+},
+{
+"text": "while",
+"startMs": 14860,
+"endMs": 15100
+},
+{
+"text": "the",
+"startMs": 15100,
+"endMs": 15240
+},
+{
+"text": "mice",
+"startMs": 15240,
+"endMs": 15440
+},
+{
+"text": "they",
+"startMs": 15440,
+"endMs": 15680
+},
+{
+"text": "chase",
+"startMs": 15680,
+"endMs": 15940
+},
+{
+"text": "throw",
+"startMs": 15940,
+"endMs": 16280
+},
+{
+"text": "a",
+"startMs": 16280,
+"endMs": 16440
+},
+{
+"text": "party.",
+"startMs": 16440,
+"endMs": 16740
+},
+{
+"text": "Level",
+"startMs": 17160,
+"endMs": 17320
+},
+{
+"text": "2.",
+"startMs": 17320,
+"endMs": 17680
+},
+{
+"text": "day",
+"startMs": 18040,
+"endMs": 18140
+},
+{
+"text": "7.",
+"startMs": 18140,
+"endMs": 18580
+},
+{
+"text": "Tides",
+"startMs": 19240,
+"endMs": 19240
+},
+{
+"text": "shrink",
+"startMs": 19240,
+"endMs": 19480
+},
+{
+"text": "to",
+"startMs": 19480,
+"endMs": 19700
+},
+{
+"text": "about",
+"startMs": 19700,
+"endMs": 19860
+},
+{
+"text": "a",
+"startMs": 19860,
+"endMs": 20020
+},
+{
+"text": "third",
+"startMs": 20020,
+"endMs": 20340
+},
+{
+"text": "because",
+"startMs": 20340,
+"endMs": 20760
+},
+{
+"text": "only",
+"startMs": 20760,
+"endMs": 21120
+},
+{
+"text": "the",
+"startMs": 21120,
+"endMs": 21340
+},
+{
+"text": "Sun's",
+"startMs": 21340,
+"endMs": 21640
+},
+{
+"text": "still",
+"startMs": 21640,
+"endMs": 21840
+},
+{
+"text": "pulling",
+"startMs": 21840,
+"endMs": 22120
+},
+{
+"text": "on",
+"startMs": 22120,
+"endMs": 22300
+},
+{
+"text": "your",
+"startMs": 22300,
+"endMs": 22400
+},
+{
+"text": "oceans.",
+"startMs": 22400,
+"endMs": 22720
+},
+{
+"text": "Crabs,",
+"startMs": 23580,
+"endMs": 23800
+},
+{
+"text": "mussels,",
+"startMs": 24020,
+"endMs": 24360
+},
+{
+"text": "and",
+"startMs": 24460,
+"endMs": 24600
+},
+{
+"text": "sea",
+"startMs": 24600,
+"endMs": 24780
+},
+{
+"text": "stars",
+"startMs": 24780,
+"endMs": 25120
+},
+{
+"text": "lose",
+"startMs": 25120,
+"endMs": 25420
+},
+{
+"text": "the",
+"startMs": 25420,
+"endMs": 25620
+},
+{
+"text": "rhythm",
+"startMs": 25620,
+"endMs": 25820
+},
+{
+"text": "they've",
+"startMs": 25820,
+"endMs": 26120
+},
+{
+"text": "lived",
+"startMs": 26120,
+"endMs": 26280
+},
+{
+"text": "by.",
+"startMs": 26280,
+"endMs": 26600
+},
+{
+"text": "Level",
+"startMs": 26980,
+"endMs": 27200
+},
+{
+"text": "3.",
+"startMs": 27200,
+"endMs": 27540
+},
+{
+"text": "a",
+"startMs": 27800,
+"endMs": 27880
+},
+{
+"text": "million",
+"startMs": 27880,
+"endMs": 28100
+},
+{
+"text": "years.",
+"startMs": 28100,
+"endMs": 28480
+},
+{
+"text": "Wait...",
+"startMs": 28480,
+"endMs": 29160
+},
+{
+"text": "WHAT?!",
+"startMs": 29440,
+"endMs": 29620
+},
+{
+"text": "Your",
+"startMs": 30140,
+"endMs": 30260
+},
+{
+"text": "planet",
+"startMs": 30260,
+"endMs": 30540
+},
+{
+"text": "starts",
+"startMs": 30540,
+"endMs": 30860
+},
+{
+"text": "to",
+"startMs": 30860,
+"endMs": 31140
+},
+{
+"text": "wobble.",
+"startMs": 31140,
+"endMs": 31520
+},
+{
+"text": "Your",
+"startMs": 31940,
+"endMs": 32040
+},
+{
+"text": "tilt",
+"startMs": 32040,
+"endMs": 32340
+},
+{
+"text": "is",
+"startMs": 32340,
+"endMs": 32560
+},
+{
+"text": "23.5",
+"startMs": 32560,
+"endMs": 33800
+},
+{
+"text": "degrees",
+"startMs": 33800,
+"endMs": 34060
+},
+{
+"text": "today.",
+"startMs": 34060,
+"endMs": 34460
+},
+{
+"text": "Scientists",
+"startMs": 35140,
+"endMs": 35500
+},
+{
+"text": "estimate",
+"startMs": 35500,
+"endMs": 35940
+},
+{
+"text": "it",
+"startMs": 35940,
+"endMs": 36140
+},
+{
+"text": "could",
+"startMs": 36140,
+"endMs": 36260
+},
+{
+"text": "swing",
+"startMs": 36260,
+"endMs": 36540
+},
+{
+"text": "from",
+"startMs": 36540,
+"endMs": 36780
+},
+{
+"text": "almost",
+"startMs": 36780,
+"endMs": 37100
+},
+{
+"text": "none",
+"startMs": 37100,
+"endMs": 37420
+},
+{
+"text": "to",
+"startMs": 37420,
+"endMs": 37600
+},
+{
+"text": "extreme,",
+"startMs": 37600,
+"endMs": 38000
+},
+{
+"text": "and",
+"startMs": 38420,
+"endMs": 38540
+},
+{
+"text": "you'd",
+"startMs": 38540,
+"endMs": 38700
+},
+{
+"text": "get",
+"startMs": 38700,
+"endMs": 38840
+},
+{
+"text": "wild",
+"startMs": 38840,
+"endMs": 39140
+},
+{
+"text": "seasons.",
+"startMs": 39140,
+"endMs": 39580
+},
+{
+"text": "All",
+"startMs": 40100,
+"endMs": 40240
+},
+{
+"text": "that",
+"startMs": 40240,
+"endMs": 40420
+},
+{
+"text": "from",
+"startMs": 40420,
+"endMs": 40620
+},
+{
+"text": "1",
+"startMs": 40620,
+"endMs": 40880
+},
+{
+"text": "deleted",
+"startMs": 40880,
+"endMs": 41220
+},
+{
+"text": "Moon.",
+"startMs": 41220,
+"endMs": 41520
+}
+]
