@@ -83,3 +83,11 @@ pip install -q --break-system-packages faster-whisper soundfile
 - ig-human burstiness counts lines as sentences: run detect.py on the joined prose version (one sentence per line), and beats.py on the line-split version.
 - Buffer post ids 2026-12-13: A (10:00) YT 6b1ddfd6bee0e9daaeac1724, FB 6b1ddfd62efac0defce6211a, IG 6b1ddfd6cc218f1d977361a3; B (17:00) YT 6b1de02ccc218f1d9773b2ea, FB 6b1de02d576400542846fbbb, IG 6b1de02dcc218f1d9773b313.
 - Teaser promised on screen: B ends with "Tomorrow: AI gives Earth Saturn's rings" → make backlog #5 first on 2026-12-14.
+
+## Notes added 2026-12-14
+- Zeo Tool voice balance: 12 characters left (window resets 2026-12-24). Kokoro fallback again: am_michael (A), af_bella (B). Used so far: am_fenrir, af_heart, am_michael, af_bella. Next: am_puck / af_nicole / am_eric / af_sarah. Kokoro setup: python3.11 venv /home/claude/ttsenv + `pip install kokoro-onnx soundfile` + the 2 model files (2 min). Whisper hears Kokoro's "Wait... WHAT?!" as "Weight. What?": patch captions.
+- New plates `blender_studio/rings.py` (ringearth --variant hero|edge|shadow, skyline, runway, scale); 12 samples @1600x900 = 1-4 min each. The `shadow` variant is too dark to use: the ring shadow was drawn as a 2.5D cutaway instead. Jet cut-out: `props2.py --what jet` (transparent PNG).
+- SVG linearGradient on a perfectly vertical <line> has a zero-width bbox and renders nothing: use a solid stroke.
+- Another routine now posts vertical "What If Life Had…" cartoons on the same 3 channels overnight (00:00-03:00 Dhaka). Keep them out of this series' comparison but note them in the audit.
+- Buffer post ids 2026-12-14: A (10:00) YT 6b1f3376409ff957989f2506, FB 6b1f33765f81751efe39a152, IG 6b1f3377cc218f1d97d75d47; B (17:00) YT 6b1f33abbee0e9daae0fd27e, FB 6b1f33ac4e5641fbccf2a956, IG 6b1f33acbee0e9daae0fd280.
+- Teaser promised on screen: B ends with "Tomorrow: AI swaps the Moon for Jupiter" → make backlog #7 first on 2026-12-15.
