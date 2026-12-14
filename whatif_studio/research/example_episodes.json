@@ -1,0 +1,158 @@
+{
+ "mom_patience": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if moms had a patience bar? Watch what empties it."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Mom, where's my other sock?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Muddy shoes on the clean floor. Minus twenty."
+   ],
+   [
+    "HERO",
+    0.55,
+    "Five more minutes, please?"
+   ],
+   [
+    "NARR",
+    0.75,
+    "Her bar hit three percent."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then her own phone buzzed. Work again."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Mom... are you okay?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "One hug. Patience fully restored."
+   ]
+  ],
+  "sfx": {
+   "1": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "alarm",
+   "5": "buzz",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "friend_xp": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your friends had levels? The quiet one will shock you."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, I'm your best friend! Level ninety-nine!"
+   ],
+   [
+    "NARR",
+    0.55,
+    "He always showed up for the parties."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then the hero got sick."
+   ],
+   [
+    "FRIEND",
+    0.4,
+    "Can't come, bro. Kinda busy."
+   ],
+   [
+    "NARR",
+    0.6,
+    "But someone knocked on the door."
+   ],
+   [
+    "QUIET",
+    0.45,
+    "Hey. I brought you soup."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Real level: max. He never said a word."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "4": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "dad_achievement": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if dads unlocked achievements? Wait for the hidden one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Achievement: fixed everything with tape."
+   ],
+   [
+    "DAD",
+    0.7,
+    "Who touched the thermostat?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Achievement: dad joke, level ten."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Dad, you never buy anything for yourself."
+   ],
+   [
+    "DAD",
+    0.4,
+    "I'm good, son. I don't need anything."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Hidden achievement unlocked."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Gave everything. Asked for nothing."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "chime",
+   "3": "chime",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ }
+}

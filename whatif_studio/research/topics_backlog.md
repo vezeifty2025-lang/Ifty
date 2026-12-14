@@ -1,0 +1,30 @@
+# What-If topic backlog (research 2026-12-14)
+
+Ranked by viral potential. Prefer topics with a "send this to…" trigger (mom, dad, crush, best friend, sibling).
+Format per topic: hook / twist. Mark used ones in used_topics.json.
+
+1. Mom has a "patience bar". Watch what empties it. / Last hit is her own work phone. (USED: mom_patience)
+2. Life gets a "Load last save" button. He undoes the breakup. / Every reload she still leaves first.
+3. Crush's love meter. / Full the whole time; his own bar was empty. (similar to lovemeter — avoid repeating)
+4. Friendship XP. / Quiet friend is level max. (USED: friend_xp)
+5. Exams have a difficulty menu. / Easy mode: the teacher's kid is your only classmate.
+6. Dad's hidden achievement. (USED: dad_achievement)
+7. Grandma has a "lives remaining" counter. / He spends his visits on her, and the counter stops dropping.
+8. Group chat has a "kick player" vote. / The vote kicks the person who started it.
+9. Work has a boss fight. / The boss's health bar is labelled "also tired".
+10. Phone screen time = life points. / Battery hits 0% before he does.
+11. Sibling respawns after every argument. / Load screen shows 20 years of saves together.
+12. First date with a dialogue wheel. / Every "perfect" option fails; "be yourself" wins.
+13. Monday is a speedrun. / World-record holder is the cat.
+14. Hidden quest: say sorry. / Reward: +1 friend you thought was gone.
+15. Sleep is a save point. / He skips it; autosave at his worst moment.
+16. Teachers see your "lying meter". / Hers is higher.
+17. Buy "skip cutscene" for adulthood. / He skips to 40 and misses everything.
+18. Gym has an XP bar. / Day 1 gives +0.1; day 100 level-up.
+19. Introverts have a social stamina bar. / A party drains it; one real friend refills it.
+20. The roommate is an NPC. / Turns out he's the NPC to her.
+21. Your little brother has a "copying you" meter. / He copies the one thing you hoped he wouldn't — then the good one.
+22. Older sister has an "annoyed" bar. / It hits 100% … she still saves you the last slice.
+23. Your pet has a quest log. / Only quest ever: "wait for him at the door".
+24. Teachers have a stress bar. / The quiet kid's "thank you" heals it to full.
+25. Best friend has a "secrets kept" counter. / 999 — every single one yours.

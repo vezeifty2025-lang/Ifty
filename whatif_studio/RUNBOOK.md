@@ -1,0 +1,89 @@
+# What-If 3D Studio — RUNBOOK (daily routine)
+
+Series: English "What if life had [game mechanic]?" 3D toy-style Shorts, colourful neon glossy look,
+16:9 1920x1080 24 fps (user decision 2026-12-14: keep 16:9), 18-24 s, 3 videos per day,
+uploaded to YouTube (Beyond Logic By Ifty), Facebook (ITZ Dynorix AI), Instagram (beyond.ifty) via Buffer only.
+Talk to the user in Bangla.
+
+## 1. Setup (fresh session, ~10 min)
+```bash
+cd /home/claude && git clone --depth 1 --filter=blob:none --sparse https://github.com/vezeifty2025-lang/Ifty ifty
+cd ifty && git sparse-checkout set --no-cone /whatif_studio/ /videos/whatif/
+mkdir -p /home/claude/otl/v3 /home/claude/tts
+cp -r whatif_studio/studio/* /home/claude/otl/v3/ && cp whatif_studio/shot3.mjs /home/claude/otl/ && cp -r whatif_studio/tts/* /home/claude/tts/
+cd /home/claude/otl && npm init -y >/dev/null && npm i three@0.170.0 >/dev/null
+pip install -q --break-system-packages torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+pip install -q --break-system-packages chatterbox-tts faster-whisper
+(cd /home/claude/otl && nohup python3 -m http.server 8765 >/dev/null 2>&1 &)
+```
+shot3.mjs imports playwright from `/opt/npm-tools/node_modules/playwright/index.mjs` and uses `/usr/bin/google-chrome`
+with swiftshader. If either is missing: `npm i playwright` in /home/claude/otl, `npx playwright install chromium`, and edit the
+import/executablePath in shot3.mjs.
+Chatterbox downloads its model from Hugging Face on first use (may be slow/throttled; retry once).
+
+## 2. Audit (every day until 2026-12-24)
+Buffer org `6b071b67bda49129ae5431f0`. Channels: YouTube `6b071dca8541f09ecba0786f`, Facebook `6b072cbe8541f09ecba18eab`,
+Instagram `6b071ceb8541f09ecba06ff0`. `list_posts` with includeMetrics for the last 3 days (output is big: save + parse with python).
+Per post note views, reach, averageTimeWatched (IG), reactions/comments/shares. Append a dated section to
+`whatif_studio/research/audit_log.md`: best/worst topic, average watch time trend, what to change today. Use winners to steer topic choice
+(more of the topic family that held watch time / got shares).
+
+## 3. Research + pick 3 topics
+Web-search what is trending in Instagram Reels / animated what-if / relatable family-friend humour today. Pick 3 unused topics
+(see `research/topics_backlog.md`, skip `research/used_topics.json`), favour emotional + "send this to your mom/dad/sister/best friend" triggers.
+Mix: 1 emotional family, 1 funny relatable, 1 crush/friend twist.
+
+## 4. Script rules (each video)
+- 7-9 lines, total spoken text ≤ 330 chars, plain spoken English.
+- Line 0 = hook: "What if [X]? [promise about the ending]" — the game UI must already be on screen in frame 1 (crisis visible).
+- Every line = its own scene/camera; twist at ~70-80 %; last line pays off the hook; loopable ending.
+- Speakers (ENGLISH MALE VOICES ONLY, never Rayhan): NARR (deep narrator, ref v10_5), HERO (young guy, v09_3), FRIEND (v09_2),
+  DAD / TEACH (v10_1), QUIET / BOSS (v10_4). Female characters (mom, girl) do NOT speak — narrator tells their part.
+- Exaggeration value per line 0.4-0.85 (emotion: excited/shocked high, sad/soft low).
+- Write episodes to `/home/claude/tts/episodes.json`:
+  `{"vid_id": {"lines": [["NARR", 0.7, "text"], ...], "sfx": {"1": "chime", "4": "buzz"}, "beat": 0.5}}`
+  sfx types: chime, buzz, alarm, glitch (keyed by line index).
+
+## 5. Voice
+`cd /home/claude/tts && nohup python3 gen.py vid1 vid2 vid3 > gen.log 2>&1 &` — generates each line up to 3 tries and keeps the
+best whisper match (score printed in gen.log). Any line < 0.8: rewrite the text simpler, delete its wav, re-run.
+
+## 6. Scenes (one spec file per video)
+Write `/home/claude/otl/v3/vid_<vid>.js` exporting `meta` {question, send, thumb(p)}, `lines` (one function per line) and `endScene`.
+Copy the structure of `vid_mom_patience.js`, `vid_friend_xp.js`, `vid_dad_achievement.js`.
+- Cast `W.C`: hero (orange hoodie), girl (bun), mom (pink, apron), teach (bald, glasses), friend (green hoodie, spiky hair),
+  quiet (blue hoodie, glasses), dad (blue sweater, moustache), boss (grey suit, tie).
+- Sets (`only('NAME')`, x offset): BED 0, KIT 40, CLS 80, PARK 120 (`parkMode(day)`), HALL 160 (school lockers), OFF 200, VOID 240 (game menu).
+- Helpers: place, idle, walk, sit (place(...,{seated:true})), hpBar (label/col/flash), heartMeter, floater, pop, toast, trophy,
+  loading, menu, banner, counter, glitch, thought, shot(pos, look, focus, aperture). Set S.mood = {name: 'happy'|'sad'|'angry'|'shocked'|
+  'smug'|'nervous'|'panic'|'love'|'neutral'}; the speaking character lip-syncs automatically.
+- Thumbnail = `meta.thumb` big title shown from frame 0 to 2.6 s — a DIFFERENT font (Anton / Archivo Black / Fira Sans italic …),
+  colour and layout every video.
+- Rules: captions bottom only; no subscribe ask mid-video; arms from shoulders; both arms visible; feet on floor; colourful neon glossy look.
+- Test before voice is ready: make `t_<vid>/timeline.json` with fake 2.4 s lines + `vid_t_<vid>.js` re-exporting the spec
+  (see how it was done in the 2026-12-14 session), then
+  `node /home/claude/otl/shot3.mjs t_<vid> 1.5,3.9,... v3/st/x` and LOOK at every still (faces visible, nothing cropped, UI readable).
+
+## 7. Build + render (~20-25 min per video, run sequentially)
+```bash
+cd /home/claude/otl/v3 && python3 build_tl.py <vid> && python3 mix3.py <vid> && ./render.sh <vid>
+ffmpeg -y -framerate 24 -i <vid>/fr/f_%04d.jpg -i <vid>/mix.wav -vf "unsharp=5:5:0.5:5:5:0" -c:v libx264 -preset veryfast -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart <vid>/final.mp4
+```
+QA: grab 4 frames, check them; transcribe voice.wav with faster-whisper and compare with the script; loudness mean ≈ -15 dB.
+
+## 8. Upload (Buffer)
+1. Copy final.mp4 to `/home/claude/ifty/videos/whatif/<vid>.mp4`, `git add --sparse`, commit, push to main.
+2. `upload_asset` with url `https://raw.githubusercontent.com/vezeifty2025-lang/Ifty/main/videos/whatif/<vid>.mp4`.
+3. create_post on all 3 channels, `mode: customScheduled`, `schedulingType: automatic`, dueAt today 12:30, 16:30, 19:30 Asia/Dhaka (+06:00)
+   (if a slot is <15 min away or past, use the next free slot or shareNow). Skip slots that already have a What-If post scheduled.
+   - YouTube: metadata.youtube {type: regularVideo, title, categoryId "1", madeForKids false, privacy public}
+   - Facebook: metadata.facebook {type: post}
+   - Instagram: metadata.instagram {type: reel, shouldShareToFeed: true}
+   - asset video metadata thumbnailOffset 900 (the title frame).
+   - Title: "What If … ? | Shorts Animation Cartoon" (short). Description: 2 sentences incl. Shorts, Animation, Cartoon + the
+     "send this to …" line + a question. Hashtags: exactly 5 lowercase: #shorts #animation #cartoon #whatif + 1 topic tag.
+4. Add vids to `research/used_topics.json`, push episodes/spec files to `whatif_studio/studio/`, commit + push.
+
+## 9. Report
+SendUserMessage in Bangla: 3 topics, voices used, scheduled times, audit highlights, and SEO for each video in separate
+copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube keywords).
