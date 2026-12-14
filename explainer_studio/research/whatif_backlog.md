@@ -15,9 +15,9 @@ Topics (best first; mark used ones in used_topics.json)
 2. [USED 2026-12-12] AI hit Earth with a 1 m vs 100 m vs 10 km asteroid (Chelyabinsk ~20 m airburst, Tunguska, Chicxulub ~10 km).
 3. [USED 2026-12-13] AI stopped Earth spinning for 1 second (the equator moves ~1,670 km/h; everything not bolted down keeps going).
 4. [USED 2026-12-13] AI deleted the Moon (tides shrink to the Sun's ~1/3, nights darker, axis wobble over long time).
-5. [NEXT: promised on screen 2026-12-13] AI gave Earth Saturn's rings (where they'd sit, the shadow bands over the tropics).
-6. AI doubled Earth's gravity (what happens to your body, planes, trees, mountains).
-7. AI swapped the Moon with Jupiter at the Moon's distance (Roche limit, tides, sky).
+5. [USED 2026-12-14] AI gave Earth Saturn's rings (where they'd sit, the shadow bands over the tropics).
+6. [USED 2026-12-14] AI doubled Earth's gravity (what happens to your body, planes, trees, mountains).
+7. [NEXT: promised on screen 2026-12-14] AI swapped the Moon with Jupiter at the Moon's distance (Roche limit, tides, sky).
 8. AI made the Sun 10% brighter, then 2x (oceans, runaway greenhouse).
 9. AI drained every ocean (what's under: Mariana Trench, mid-ocean ridge, sea floor).
 10. AI dropped a coin-size black hole on Earth (with the mass of Everest → sinks through the planet; keep speculative claims cautious).

@@ -97,3 +97,39 @@ First real comparison: the 2 new "AI Simulation: What If" videos (sent 12-12) vs
 - 3 stages tied to concrete numbers on screen from frame 1 (1,180 / 1,670 km/h; 2,000x, 1/3 tides, 23.5°).
 - Times unchanged (10:00 and 17:00 Dhaka) so tomorrow's comparison stays clean.
 - Voice note: the Zeo Tool account had only 309 voice characters left this month, so both voiceovers were made with the open-source Kokoro TTS (American voices am_fenrir and af_heart). Watch whether the different voice changes IG average watch.
+
+## 2026-12-14 (run 05:41 Asia/Dhaka) — window: sent posts 2026-12-10 → 2026-12-14 05:41 (Dhaka), Buffer org 6b071b67bda49129ae5431f0
+
+Caveats: Buffer refreshed Instagram metrics at 04:40 Dhaka today and YouTube at 23:32 Dhaka yesterday, but Facebook metrics for posts after 12-12 were last read 1-2 min after posting (stale zeros). IG "averageTimeWatched" for the Moon reel reads 280 s on a ~40 s video: a Buffer/IG data glitch, ignored.
+New on the channels: another routine posted 5 vertical "What If Life Had…" relatable cartoons (save button, health bar, love meter, difficulty, achievements) between 00:02 and 02:41 Dhaka today on the same 3 channels. They are not part of this series, but they share the audience and the feed.
+
+### This series: What-If (16:9)
+| Post | Channel | Sent (Dhaka) | Views / Impr. | Reach | Likes | Com. | IG avg watch |
+|---|---|---|---|---|---|---|---|
+| AI STOPPED Earth for 1 Second | Instagram reel | 12-13 10:02 | 113 | 104 | 0 | 1 | **10.13 s** (best What-If) |
+| AI STOPPED Earth for 1 Second | YouTube | 12-13 10:00 | 1 | – | 0 | 0 | – |
+| AI DELETED Your MOON | Instagram reel | 12-13 17:02 | 123 | 103 | 0 | 1 | glitch (280 s) |
+| AI DELETED Your MOON | YouTube | 12-13 17:00 | 0 | – | 0 | 0 | – |
+| AI HIT Your City: 1m vs 10km | Instagram / YouTube / FB | 12-12 17:00 | 114 / **6** / 6 impr. | 107 / – / 5 | 0 | 1 | 7.94 s |
+| AI Deleted Your Stomach's SHIELD | Instagram / YouTube / FB | 12-12 10:00 | 111 / 1 / **67 impr.** | 107 / – / 64 | 1 / 0 / 1 | 1 | 7.72 s |
+
+### Old "why" explainers (16:9), for comparison
+| Post | IG views | IG avg watch | YouTube | Facebook |
+|---|---|---|---|---|
+| Lightning Hits Your Plane | 135 | 16.84 s | **100** (was 38) | 264 impr. |
+| Every Elevator Cable Snaps | 128 | 6.09 s | 2 | 224 impr. |
+| It's Falling Right Now (ISS) | 21 | 5.93 s | 10 | 270 impr. |
+| Why Jet Engines Don't Melt | 128 | 5.28 s | – | – |
+
+### Other routine's vertical "What If Life…" (posted overnight, ~3-5 h old)
+IG 111-136 views, avg watch 3.9-9.3 s (Difficulty Settings 9.31 s best, Save Button 3.91 s worst). YouTube/FB still 0 (fresh).
+
+### Findings
+1. Instagram is flat at ~110-135 views for every reel of every format: this looks like the account's current non-follower test pool, not a topic effect. The difference shows up in hold: What-If averages 7.7-10.1 s vs 5.3-6.1 s for 3 of 4 old explainers. Earth-scale stakes ("STOPPED Earth") held best (10.13 s).
+2. YouTube: Lightning jumped to 100 views (slow burn, 3 days). Every What-If is at 0-6 so far. Landscape regularVideo still the bottleneck; YouTube needs 2-3 days before judging.
+3. Facebook: impressions arrive 1-2 days late; the stomach post already reached 67 impr. The 12-13 FB zeros are stale reads.
+4. Winners to copy: planet-scale stakes + "you" in the hook + a concrete number in line 1 (STOPPED Earth, 1 second). Aviation/question hook (lightning) remains the all-time best; worth a What-If aviation episode later.
+
+### Applied today
+- Video A = Saturn's rings (pays off the on-screen teaser from 12-13). Video B = doubled gravity (backlog #6, puts "you" and your body at stake, like the Earth-stop winner).
+- Both keep the planet-scale + number-in-line-1 shape; times unchanged (10:00 / 17:00) to keep the comparison clean.
