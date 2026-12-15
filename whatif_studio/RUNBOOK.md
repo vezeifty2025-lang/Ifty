@@ -87,3 +87,15 @@ QA: grab 4 frames, check them; transcribe voice.wav with faster-whisper and comp
 ## 9. Report
 SendUserMessage in Bangla: 3 topics, voices used, scheduled times, audit highlights, and SEO for each video in separate
 copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube keywords).
+
+## Session notes 2026-12-15 (faster + safer)
+- `download.pytorch.org` is blocked in the cloud session: skip that pip line, `pip install chatterbox-tts faster-whisper` pulls torch from PyPI.
+- Do NOT run `gen.py` and a render at the same time (out-of-memory kill). Voice first (~12 min for 24 lines), then render.
+- gen.py now normalises numbers ("30" = "thirty") so correct lines are not retried.
+- build_tl.py: `python3 build_tl.py <vid> [tempo] [gap]` also trims pauses; tempo up to ~1.12 to stay at or under 24 s total (end + 2.2).
+- Engine canvas is now true 1920x1080 (was 1600x900 upscaled): ~2.2 s/frame, ~20 min per video.
+- resetRig now resets hip height (legs were detached in a standing scene after a seated one).
+- New sets: HOME (x 280, front door: `homeState({open, sky})`, sofa), CAFE (x 320, table for two). New cast: sis, heroP (hero in purple hoodie), bully, mail (mailman), date.
+- New helpers: `dog(x,z,ry,t,{mode:'stand|sit|run|lie|bark',mood,sock,tilt})`, `floorSit(ch)`, `PROPS` (sisPhone, brokenPhone, cookie), `PACK` (backpack), `questLog(items,p,{title,side,top})`, `options(opts,sel,p,{side,top,w})`.
+- BED set looks hazy: set `W.bloom.strength = 0.15` there.
+- `banner()` is centred by CSS; move it with `.replace('style="', 'style="left:26%;top:60px;')`.

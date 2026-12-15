@@ -8,7 +8,9 @@ torch.set_num_threads(2)
 m=ChatterboxTTS.from_pretrained(device="cpu"); wm=WhisperModel('base.en',device='cpu',compute_type='int8')
 R=os.path.dirname(os.path.abspath(__file__))+'/refs/'
 REF={"NARR":"v10_5","HERO":"v09_3","FRIEND":"v09_2","DAD":"v10_1","QUIET":"v10_4","TEACH":"v10_1","BOSS":"v10_4"}
-norm=lambda s:re.sub(r'[^a-z0-9 ]','',s.lower().replace('-',' '))
+NUM={'100':'one hundred','10':'ten','20':'twenty','30':'thirty','40':'forty','50':'fifty','8':'eight','1':'one','3':'three','percent':'percent'}
+norm=lambda s:re.sub(r'\d+',lambda m:NUM.get(m[0],m[0]),re.sub(r'[^a-z0-9 ]','',s.lower().replace('%',' percent').replace('-',' ')))
+_old=lambda s:re.sub(r'[^a-z0-9 ]','',s.lower().replace('-',' '))
 def score(path,txt):
   a=np.frombuffer(subprocess.run(['ffmpeg','-loglevel','error','-i',path,'-ar','16000','-ac','1','-f','s16le','-'],capture_output=True).stdout,np.int16).astype(np.float32)/32768
   hyp=' '.join(s.text for s in wm.transcribe(a)[0]); return SequenceMatcher(None,norm(hyp),norm(txt)).ratio(),hyp

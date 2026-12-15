@@ -110,6 +110,42 @@ export function parkMode(day) {
   mesh(new THREE.TorusGeometry(3, 0.04, 10, 96), glow('#8f7bff', 2), [0, 0.03, 0], g, [1, 1, 1], [-Math.PI / 2, 0, 0]);
   const l = new THREE.SpotLight('#ffffff', 40, 20, 0.6, 0.5); l.position.set(0, 8, 3); l.castShadow = true; g.add(l); g.add(l.target); }
 
+// ---- home living room with front door (added 2026-12-15)
+export const HOMEX = {};
+{ const g = SETS.HOME = set('HOME', 280); room(g, '#ff8a3d', '#8fe3ff'); neon(g, 14, 12, ['#00f0ff', '#ff2bd6', '#ffe600']);
+  // front door on back wall, hinge at left edge
+  const D = new THREE.Group(); D.position.set(-2.4, 0, -5.8); g.add(D);
+  mesh(rbox(2.5, 4.3, 0.14, 0.05), clay('#ffffff', 0.5), [0, 2.1, -0.02], D);
+  HOMEX.out = mesh(rbox(2.0, 3.9, 0.04, 0.02), new THREE.MeshBasicMaterial({ color: '#bfeaff' }), [0, 1.98, 0.08], D);
+  const hinge = HOMEX.hinge = new THREE.Group(); hinge.position.set(-1.0, 0, 0.14); D.add(hinge);
+  mesh(rbox(2.0, 3.9, 0.1, 0.05), clay('#e0245e', 0.45, { clearcoat: 0.8 }), [1.0, 1.98, 0], hinge);
+  for (const [y, h] of [[2.9, 1.3], [1.1, 1.2]]) for (const x of [0.58, 1.42]) mesh(rbox(0.6, h, 0.05, 0.03), clay('#ff5a8a', 0.45), [x, y, 0.05], hinge);
+  mesh(sph(0.09), clay('#ffd23f', 0.2, { metalness: 0.7 }), [1.82, 1.9, 0.12], hinge);
+  mesh(rbox(2.2, 0.04, 1.0, 0.02), clay('#7d5cff', 0.9), [0, 0.03, 0.75], D);
+  HOMEX.win = mesh(rbox(1.5, 1.9, 0.05, 0.02), new THREE.MeshBasicMaterial({ color: '#aee6ff' }), [-5.2, 3.0, -5.82], g); mesh(rbox(1.75, 2.15, 0.06, 0.04), clay('#ffffff', 0.6), [-5.2, 3.0, -5.87], g); mesh(rbox(0.07, 1.9, 0.07, 0.02), clay('#ffffff', 0.6), [-5.2, 3.0, -5.78], g);
+  // sofa
+  const S = new THREE.Group(); S.position.set(2.9, 0, -3.4); g.add(S); const sc = clay('#7d3cff', 0.7), sc2 = clay('#a45cff', 0.7);
+  mesh(rbox(4.2, 0.55, 1.5, 0.2), sc, [0, 0.36, 0], S); mesh(rbox(4.2, 1.5, 0.5, 0.22), sc, [0, 1.0, -0.65], S); for (const x of [-2.05, 2.05]) mesh(rbox(0.5, 1.05, 1.6, 0.22), sc, [x, 0.6, 0], S); for (const x of [-0.88, 0.88]) mesh(rbox(1.68, 0.26, 1.25, 0.12), sc2, [x, 0.66, 0.1], S);
+  mesh(rbox(0.6, 0.6, 0.25, 0.12), clay('#ffd23f', 0.8), [1.45, 1.05, -0.25], S, [1, 1, 1], [-0.2, 0, 0.15]);
+  mesh(new THREE.CircleGeometry(2.6, 48), clay('#ff9ad5', 0.95), [0.6, 0.01, -1.2], g, [1, 1, 1], [-Math.PI / 2, 0, 0]);
+  poster(g, [2.0, 4.4, -5.85], '#00c2ff', '#ffd23f'); poster(g, [3.6, 4.4, -5.85], '#ff4f9a', '#4be38a'); shelf(g, [5.9, 0, -5.4]); plant(g, [0.1, 0, -5.2], 1.3); plant(g, [-6.1, 0, -4.2], 1.1); fairy(g, 0.6, 5.2, 6.0, -5.75, 20);
+  dirLight(g, '#fff0d8', 2.3, [4, 9, 6]); const p = new THREE.PointLight('#ffc89a', 12, 12); p.position.set(-1, 4.5, -2); g.add(p); }
+export function homeState({ open = 0, sky = '#aee6ff' } = {}) { HOMEX.hinge.rotation.y = -open * 1.75; HOMEX.win.material.color.set(sky); HOMEX.out.material.color.set(sky); }
+// ---- cafe (date)
+{ const g = SETS.CAFE = set('CAFE', 320); room(g, '#5a1fb8', '#ff9ac0'); neon(g, 14, 12, ['#ff2b8a', '#00f0ff', '#ffb300']);
+  // neon heart sign
+  const hp = []; for (let i = 0; i <= 60; i++) { const a = i / 60 * Math.PI * 2; hp.push(new THREE.Vector3(16 * Math.sin(a) ** 3 * 0.065, (13 * Math.cos(a) - 5 * Math.cos(2 * a) - 2 * Math.cos(3 * a) - Math.cos(4 * a)) * 0.065 + 4.5, -5.7)); }
+  mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(hp), 120, 0.05, 8), glow('#ff3d8a', 5), [0, 0, 0], g);
+  for (const x of [-3.6, 3.6]) windowGlow(g, [x, 3.4, -5.85], 2.2, 2.6, '#5a8cff');
+  mesh(cyl(0.95, 0.95, 0.08, 48), clay('#ffffff', 0.25), [0, 1.12, -1.2], g); mesh(cyl(0.07, 0.07, 1.1), clay('#ffd23f', 0.3, { metalness: 0.5 }), [0, 0.56, -1.2], g); mesh(cyl(0.5, 0.55, 0.06, 40), clay('#ffd23f', 0.3, { metalness: 0.5 }), [0, 0.04, -1.2], g);
+  for (const x of [-0.35, 0.35]) { mesh(cyl(0.13, 0.1, 0.24), clay(x < 0 ? '#00c2ff' : '#ff7a3d', 0.35), [x, 1.28, -1.0], g); mesh(cyl(0.115, 0.115, 0.02), clay('#5a3020', 0.4), [x, 1.395, -1.0], g); }
+  mesh(cyl(0.05, 0.07, 0.3), glow('#ffcf6b', 2.2), [0, 1.3, -1.45], g); mesh(sph(0.06), glow('#ff9a3c', 5), [0, 1.52, -1.45], g, [0.8, 1.6, 0.8]);
+  for (const x of [-1.75, 1.75]) { mesh(cyl(0.48, 0.44, 0.16, 32), clay('#12d6b0', 0.6), [x, 0.46, -1.2], g); mesh(cyl(0.06, 0.06, 0.42), clay('#ffffff', 0.3), [x, 0.2, -1.2], g); mesh(rbox(0.14, 1.1, 0.95, 0.07), clay('#12d6b0', 0.6), [x + Math.sign(x) * 0.5, 1.0, -1.2], g); }
+  for (const x of [-4.3, 4.3]) { mesh(cyl(0.7, 0.7, 0.07, 40), clay('#ffffff', 0.3), [x, 1.05, -3.8], g); mesh(cyl(0.06, 0.06, 1.05), clay('#ffd23f', 0.3), [x, 0.52, -3.8], g); plant(g, [x, 1.08, -3.8], 0.55); }
+  for (let i = 0; i < 5; i++) { const x = -4 + i * 2; mesh(cyl(0.012, 0.012, 1.4), clay('#222', 0.5), [x, 6.2, -3], g); mesh(sph(0.2), glow(['#ffd36b', '#ff7ab8', '#6fe0ff'][i % 3], 2.2), [x, 5.4, -3], g); }
+  plant(g, [-6.1, 0, -5], 1.3); plant(g, [6.1, 0, -5], 1.3);
+  dirLight(g, '#ffe6f0', 1.6, [3, 9, 7]); const p = new THREE.PointLight('#ffb0d0', 5, 10); p.position.set(0, 4, -1); g.add(p); }
+
 // ================= CAST =================
 export const C = {
   hero: makeChar({}),
@@ -119,23 +155,71 @@ export const C = {
   friend: makeChar({ skin: '#a8724c', top: '#12d67a', pants: '#2e3448', hair: 'spiky', hairCol: '#1e1a22', headR: 0.6 }),
   dad: makeChar({ skin: '#e8b890', top: '#2f7dff', pants: '#5a4a3a', shoe: '#3a2a22', hair: 'spiky', hairCol: '#3a2a20', stache: true, stacheCol: '#4a3226', hood: false, headR: 0.63, browCol: '#3a2a20' }),
   quiet: makeChar({ skin: '#f2d6bc', top: '#00b8ff', pants: '#2e3448', glasses: true, hair: 'spiky', hairCol: '#2a1e18', headR: 0.6 }),
+  sis: makeChar({ skin: '#f3efe9', top: '#b03dff', pants: '#ff5ac8', hair: 'bun', hairCol: '#3a2030', headR: 0.61, eyeCol: '#2b1d18', browCol: '#3a2030' }),
+  heroP: makeChar({ top: '#b03dff' }),
+  bully: makeChar({ skin: '#f0c8a8', top: '#ff3344', pants: '#2e3448', hair: 'spiky', hairCol: '#ffb300', headR: 0.64, browCol: '#a86a10' }),
+  mail: makeChar({ skin: '#e8b890', top: '#2f6dff', pants: '#25346a', shoe: '#222', hood: false, headR: 0.61, stache: true, stacheCol: '#5a3a20' }),
+  date: makeChar({ skin: '#f1c49c', top: '#ff3d7f', pants: '#5a3dff', hair: 'bun', hairCol: '#a8431f', hood: false, headR: 0.6, eyeCol: '#1f3a2a', browCol: '#7a3018' }),
   boss: makeChar({ skin: '#f2d2b8', top: '#4a5068', pants: '#3a3e50', shoe: '#222', glasses: true, bald: true, hood: false, headR: 0.63 }),
 };
 // tie for boss, apron for mom
 mesh(rbox(0.12, 0.5, 0.04, 0.02), clay('#c43a3a', 0.5), [0, 1.42, 0.31], C.boss.body);
 mesh(rbox(0.5, 0.62, 0.04, 0.05), clay('#fff6e8', 0.8), [0, 1.2, 0.3], C.mom.body);
+// mailman cap + bag
+{ const m = C.mail; mesh(new THREE.SphereGeometry(0.64, 40, 20, 0, Math.PI * 2, 0, Math.PI * 0.4), clay('#2f6dff', 0.5), [0, 0.05, 0], m.head); mesh(cyl(0.42, 0.42, 0.04, 40), clay('#16307a', 0.4), [0, 0.27, 0.36], m.head, [1, 1, 0.8], [0.2, 0, 0]); mesh(sph(0.07), glow('#ffd23f', 1.5), [0, 0.42, 0.52], m.head);
+  mesh(rbox(0.6, 0.5, 0.22, 0.08), clay('#c98d5a', 0.6), [0.42, 0.95, 0.2], m.body); }
+// backpack for hero (toggle)
+export const PACK = new THREE.Group(); C.hero.body.add(PACK); mesh(rbox(0.6, 0.75, 0.3, 0.12), clay('#00c2ff', 0.5), [0, 1.35, -0.42], PACK); mesh(rbox(0.42, 0.3, 0.12, 0.06), clay('#ffd23f', 0.5), [0, 1.2, -0.6], PACK); PACK.visible = false;
+// hand props
+function prop(hand, build) { const o = new THREE.Group(); hand.add(o); build(o); o.visible = false; return o; }
+const phone = broken => o => { mesh(rbox(0.22, 0.4, 0.035, 0.03), clay('#22263a', 0.3), [0, -0.12, 0.08], o); mesh(rbox(0.19, 0.35, 0.01, 0.01), glow(broken ? '#ff4a5a' : '#7ad0ff', 1.1), [0, -0.12, 0.102], o); if (broken) for (const [x, r] of [[0, 0.5], [0.03, -0.6], [-0.03, 1.2]]) mesh(rbox(0.012, 0.28, 0.006, 0.002), clay('#101020', 0.5), [x, -0.12, 0.112], o, [1, 1, 1], [0, 0, r]); };
+const cookie = o => { mesh(cyl(0.19, 0.19, 0.06, 32), clay('#d98a3a', 0.6), [0, -0.08, 0.1], o, [1, 1, 1], [Math.PI / 2, 0, 0]); for (const [x, y] of [[0.06, 0.05], [-0.07, 0.02], [0.02, -0.08], [-0.03, 0.1]]) mesh(sph(0.03, 12, 8), clay('#4a2416', 0.4), [x, -0.08 + y, 0.135], o); };
+export const PROPS = { sisPhone: prop(C.sis.armR.hand, phone(false)), brokenPhone: prop(C.hero.armR.hand, o => { const q = new THREE.Group(); q.rotation.x = 2.15; q.position.set(0, -0.06, 0.1); q.scale.setScalar(1.45); o.add(q); phone(true)(q); q.children.forEach(m => m.position.y += 0.24); }), cookie: prop(C.hero.armR.hand, o => { const q = new THREE.Group(); q.rotation.x = 2.5; q.position.set(0, -0.05, 0.02); q.scale.setScalar(1.25); o.add(q); cookie(q); q.children.forEach(m => m.position.y += 0.16); }) };
+// ---- dog
+function makeDog() {
+  const fur = '#ffab3d', light = '#fff0d8', dark = '#c8641c'; const root = new THREE.Group(); scene.add(root); const body = new THREE.Group(); root.add(body);
+  const trunk = new THREE.Group(); trunk.position.set(0, 0.62, 0); body.add(trunk);
+  mesh(cap(0.3, 0.55), clay(fur, 0.7), [0, 0, 0], trunk, [1, 1, 1], [Math.PI / 2, 0, 0]); mesh(sph(0.25), clay(light, 0.7), [0, -0.06, 0.42], trunk, [0.9, 0.95, 0.8]);
+  const legs = []; for (const [x, z] of [[-0.17, 0.32], [0.17, 0.32], [-0.17, -0.32], [0.17, -0.32]]) { const h = new THREE.Group(); h.position.set(x, -0.12, z); trunk.add(h); mesh(cap(0.095, 0.26), clay(fur, 0.7), [0, -0.2, 0], h); mesh(sph(0.12), clay(light, 0.6), [0, -0.41, 0.05], h, [0.95, 0.65, 1.25]); legs.push(h); }
+  const tail = new THREE.Group(); tail.position.set(0, 0.16, -0.52); trunk.add(tail); mesh(cap(0.075, 0.38), clay(fur, 0.7), [0, 0.22, 0], tail); mesh(sph(0.095), clay(light, 0.7), [0, 0.46, 0], tail);
+  const neck = new THREE.Group(); neck.position.set(0, 0.22, 0.42); trunk.add(neck); mesh(new THREE.TorusGeometry(0.225, 0.05, 12, 36), clay('#ff2b5e', 0.4), [0, 0.08, 0.02], neck, [1, 1, 1], [Math.PI / 2.4, 0, 0]); mesh(sph(0.07), clay('#ffd23f', 0.2, { metalness: 0.7 }), [0, -0.02, 0.27], neck);
+  const head = new THREE.Group(); head.position.set(0, 0.46, 0.12); neck.add(head);
+  mesh(sph(0.42, 48, 36), clay(fur, 0.65), [0, 0, 0], head, [1, 0.95, 0.92]); mesh(sph(0.22, 32, 24), clay(light, 0.6), [0, -0.12, 0.36], head, [1.05, 0.78, 0.9]); mesh(sph(0.08, 20, 16), clay('#201418', 0.2), [0, -0.02, 0.56], head, [1.25, 0.85, 0.8]); mesh(sph(0.13, 20, 16), clay(light, 0.6), [0, 0.24, 0.3], head, [0.6, 1.2, 0.5]);
+  const em = new THREE.MeshPhysicalMaterial({ color: '#1d1210', roughness: 0.12, clearcoat: 1 }); const eyes = [];
+  for (const s of [-1, 1]) { const e = new THREE.Group(); e.position.set(0.17 * s, 0.07, 0.35); head.add(e); mesh(sph(0.085, 24, 18), em, [0, 0, 0], e, [0.85, 1.15, 0.5]); mesh(sph(0.027, 12, 10), new THREE.MeshBasicMaterial({ color: '#fff' }), [0.025, 0.04, 0.04], e); eyes.push(e); }
+  const brows = []; for (const s of [-1, 1]) { const b = mesh(cap(0.02, 0.09), clay(dark, 0.7), [0.17 * s, 0.22, 0.35], head, [1, 1, 1], [0, 0, Math.PI / 2]); brows.push(b); }
+  const ears = []; for (const s of [-1, 1]) { const e = new THREE.Group(); e.position.set(0.34 * s, 0.22, -0.02); head.add(e); mesh(sph(0.17, 24, 18), clay(dark, 0.7), [0.06 * s, -0.2, 0], e, [0.5, 1.45, 0.85]); ears.push(e); }
+  const jaw = new THREE.Group(); jaw.position.set(0, -0.22, 0.34); head.add(jaw); mesh(sph(0.12, 20, 14), clay('#7a1f2a', 0.5), [0, -0.02, 0.04], jaw, [1, 0.6, 0.9]); const tongue = mesh(sph(0.085, 18, 12), clay('#ff6a8a', 0.4), [0, -0.09, 0.14], jaw, [0.8, 1.2, 0.4]);
+  const sock = new THREE.Group(); sock.position.set(0, -0.26, 0.5); head.add(sock); mesh(cap(0.085, 0.3), clay('#00e0ff', 0.6), [0, -0.16, 0], sock); mesh(cap(0.085, 0.14), clay('#00e0ff', 0.6), [0.1, -0.35, 0], sock, [1, 1, 1], [0, 0, Math.PI / 2]); for (const y of [-0.02, -0.12]) mesh(cyl(0.094, 0.094, 0.05), clay('#ff2bd6', 0.5), [0, y, 0], sock); mesh(cap(0.06, 0.28), clay('#00e0ff', 0.6), [0, 0.02, 0.0], sock, [1, 1, 1], [0, 0, Math.PI / 2]);
+  return { root, body, trunk, legs, tail, neck, head, eyes, brows, ears, jaw, tongue, sock };
+}
+export const DOG = makeDog();
+// mode: stand | sit | run | lie | bark ; mood: happy | sad | angry
+export function dog(x, z, ry, t, { mode = 'stand', mood = 'happy', sock = false, tilt = 0, up = 0, wag = null } = {}) {
+  const d = DOG; d.root.visible = true; d.root.position.set(x, 0, z); d.root.rotation.set(0, ry, 0); d.trunk.position.y = 0.62; d.trunk.rotation.set(0, 0, 0); d.neck.rotation.set(0, 0, 0); d.head.rotation.set(0, 0, tilt); d.legs.forEach(l => { l.rotation.set(0, 0, 0); l.position.y = -0.12; }); d.sock.visible = sock;
+  const w = wag ?? (mood === 'happy' ? 1 : mood === 'angry' ? 0.25 : 0.06); d.tail.rotation.set(mood === 'sad' ? -1.9 : -0.5, 0, Math.sin(t * 16) * 0.7 * w);
+  if (mode === 'sit') { d.trunk.rotation.x = -0.6; d.trunk.position.y = 0.56; d.neck.rotation.x = 0.6; d.legs[0].rotation.x = d.legs[1].rotation.x = 0.6; d.legs[0].position.y = d.legs[1].position.y = -0.2; d.legs[2].rotation.x = d.legs[3].rotation.x = -0.75; d.tail.rotation.x -= 0.5; }
+  if (mode === 'lie') { d.trunk.position.y = 0.31; d.legs[0].rotation.x = d.legs[1].rotation.x = -1.45; d.legs[2].rotation.x = d.legs[3].rotation.x = -1.3; d.neck.position.y = 0.1; d.neck.rotation.x = 0.1; } else d.neck.position.y = 0.22;
+  if (mode === 'run') { const s = Math.sin(t * 17); d.legs[0].rotation.x = s * 0.95; d.legs[1].rotation.x = s * 0.8; d.legs[2].rotation.x = -s * 0.95; d.legs[3].rotation.x = -s * 0.8; d.trunk.position.y = 0.66 + Math.abs(Math.cos(t * 17)) * 0.12; d.trunk.rotation.x = s * 0.1; }
+  if (mode === 'bark') { const b = Math.max(0, Math.sin(t * 15)); d.trunk.position.y = 0.62 + b * 0.1; d.head.rotation.x = -0.25 * b; d.trunk.rotation.x = -0.12 * b; }
+  d.trunk.position.y += up; const b = mode === 'bark' ? Math.max(0, Math.sin(t * 15)) : mood === 'happy' && !sock ? 0.55 : 0; d.jaw.visible = b > 0.1; d.jaw.scale.set(1, 0.5 + b, 1); d.tongue.visible = mood === 'happy';
+  const bl = (t + 1.1) % 2.9 < 0.12; d.eyes.forEach(e => e.scale.y = bl ? 0.1 : mood === 'sad' ? 0.85 : 1); const r = mood === 'sad' ? 0.4 : mood === 'angry' ? -0.5 : 0.1; d.brows[0].rotation.z = Math.PI / 2 + r; d.brows[1].rotation.z = Math.PI / 2 - r;
+  d.ears.forEach((e, i) => { e.rotation.z = (i ? 1 : -1) * (mood === 'sad' ? 0.02 : 0.3 + (mode === 'run' ? Math.abs(Math.sin(t * 17)) * 0.6 : 0)); });
+  return d;
+}
+export const floorSit = ch => { sit(ch); ch.root.position.y = -0.5; ch.legs.forEach((l, i) => { l.knee.rotation.x = 0.1; l.hip.rotation.y = i ? 0.25 : -0.25; }); };
 export const ALL = Object.values(C);
 
 // ================= UI helpers =================
 const v3 = new THREE.Vector3();
 export function screenOf(ch, dy = 0.85) { ch.head.getWorldPosition(v3); v3.y += dy; v3.project(cam); return [Math.min(1700, Math.max(220, (v3.x * 0.5 + 0.5) * 1920)), Math.min(900, Math.max(95, (-v3.y * 0.5 + 0.5) * 1080)), v3.z]; }
 export function hpBar(ch, val, { label = 'HP', col, dy = 0.95, w = 330, flash = false } = {}) {
-  const [x, y, z] = screenOf(ch, dy); if (z > 1) return '';
+  let [x, y, z] = screenOf(ch, dy); if (z > 1) return ''; x = Math.min(1890 - w / 2, Math.max(30 + w / 2, x));
   const c = col || (val > 50 ? '#55e07a' : val > 20 ? '#ffc43d' : '#ff4a5a');
   return `<div class="hp" style="left:${x}px;top:${y}px;width:${w}px;${flash ? 'animation:none;box-shadow:0 0 30px #ff4a5a' : ''}"><span class="hl">${label}</span><div class="hb"><i style="width:${Math.max(0, Math.min(100, val))}%;background:${c}"></i></div><span class="hv">${Math.round(val)}%</span></div>`;
 }
-export function heartMeter(ch, val, dy = 0.95) { const [x, y, z] = screenOf(ch, dy); if (z > 1) return ''; return `<div class="hp love" style="left:${x}px;top:${y}px;width:340px"><span class="hl">♥</span><div class="hb"><i style="width:${Math.max(0, Math.min(100, val))}%;background:linear-gradient(90deg,#ff7aa8,#ff3d7f)"></i></div><span class="hv">${Math.round(val)}%</span></div>`; }
-export function floater(ch, txt, p, col, dy = 0.4) { const [x, y] = screenOf(ch, dy); return `<div class="dmg" style="left:${x + 120}px;top:${y - p * 90}px;color:${col};opacity:${p < 0.85 ? 1 : (1 - p) / 0.15}">${txt}</div>`; }
+export function heartMeter(ch, val, dy = 0.95) { let [x, y, z] = screenOf(ch, dy); if (z > 1) return ''; x = Math.min(1640, x); return `<div class="hp love" style="left:${x}px;top:${y}px;width:340px"><span class="hl">♥</span><div class="hb"><i style="width:${Math.max(0, Math.min(100, val))}%;background:linear-gradient(90deg,#ff7aa8,#ff3d7f)"></i></div><span class="hv">${Math.round(val)}%</span></div>`; }
+export function floater(ch, txt, p, col, dy = 0.4, dx = 120) { const [x, y] = screenOf(ch, dy); return `<div class="dmg" style="left:${Math.min(1700, x + dx)}px;top:${y - p * 90}px;color:${col};opacity:${p < 0.85 ? 1 : (1 - p) / 0.15}">${txt}</div>`; }
 export const pop = (txt, p, bg, top = 150) => `<div class="pop" style="top:${top}px;background:${bg};opacity:${Math.min(1, p * 2)};transform:translate(-50%,${(1 - ease(p)) * 30}px) scale(${0.7 + ease(p) * 0.3})">${txt}</div>`;
 export const toast = (icon, txt, p, col = '#7fb2ff') => `<div class="toast" style="opacity:${p};transform:translateY(${(1 - p) * -30}px)"><span class="ic" style="background:${col}">${icon}</span>${txt}</div>`;
 export const trophy = (title, sub, p, rare = false) => `<div class="trophy ${rare ? 'rare' : ''}" style="opacity:${Math.min(1, p * 2)};transform:translate(-50%,${(1 - ease(p)) * 60}px)"><div class="cup">🏆</div><div><div class="tt">ACHIEVEMENT UNLOCKED</div><div class="tn">${title}</div><div class="ts">${sub}</div></div></div>`;
@@ -146,7 +230,11 @@ export const counter = (label, val, p) => `<div class="attempt" style="opacity:$
 export const glitch = () => `<div class="glitch"></div>`;
 export const thought = (ch, icon, p) => { const [x, y] = screenOf(ch, 0.7); return `<div class="thought" style="left:${x + 90}px;top:${y - 40}px;opacity:${p};transform:scale(${0.5 + ease(p) * 0.5})">${icon}</div>`; };
 
-export function hideAll() { for (const k in SETS) SETS[k].visible = false; ALL.forEach(c => { c.root.visible = false; resetRig(c); c.root.rotation.set(0, 0, 0); }); }
+export function hideAll() { DOG.root.visible = false; PACK.visible = false; for (const k in PROPS) PROPS[k].visible = false;  for (const k in SETS) SETS[k].visible = false; ALL.forEach(c => { c.root.visible = false; resetRig(c); c.root.rotation.set(0, 0, 0); }); }
 export function only(name) { for (const k in SETS) SETS[k].visible = k === name; }
 export function place(ch, x, z, ry = 0, { seated = false } = {}) { ch.root.visible = true; ch.root.position.set(x, 0, z); ch.root.rotation.y = ry; if (seated) sit(ch); }
+// quest log panel: items [[icon, text, state('', 'on', 'done')]]
+export const questLog = (items, p, { title = 'QUEST LOG', side = 'left', top = 300 } = {}) => `<div style="position:absolute;${side}:80px;top:${top}px;width:640px;padding:24px 28px;border-radius:24px;background:linear-gradient(160deg,rgba(30,14,80,.93),rgba(90,20,120,.9));border:4px solid #ffd23f;box-shadow:0 0 50px rgba(255,210,63,.45);color:#fff;opacity:${p};transform:translateX(${(1 - ease(p)) * (side === 'left' ? -60 : 60)}px)"><div style="font:900 40px 'Fira Sans';letter-spacing:5px;color:#ffd23f;margin-bottom:12px">📜 ${title}</div>${items.map(([ic, tx, st]) => `<div style="display:flex;align-items:center;gap:16px;font:800 40px 'Fira Sans';padding:11px 16px;margin:8px 0;border-radius:14px;white-space:nowrap;background:${st === 'on' ? 'rgba(255,210,63,.28)' : 'rgba(255,255,255,.09)'};${st === 'on' ? 'box-shadow:0 0 0 3px #ffd23f' : ''}"><span>${ic}</span><span>${tx}</span><span style="margin-left:auto;color:#55ffa0">${st === 'done' ? '✔' : ''}</span></div>`).join('')}</div>`;
+// dialogue options: opts [[text, tag, tagColor]], sel index
+export const options = (opts, sel, p, { side = 'right', top = 330, w = 700 } = {}) => `<div style="position:absolute;${side}:80px;top:${top}px;width:${w}px;opacity:${p};transform:translateX(${(1 - ease(p)) * (side === 'left' ? -60 : 60)}px)">${opts.map(([tx, tag, col], i) => `<div style="display:flex;align-items:center;gap:18px;height:88px;margin:16px 0;padding:0 22px;border-radius:44px;color:#fff;font:800 40px 'Poppins';white-space:nowrap;background:${sel === i ? 'linear-gradient(90deg,#ff2b8a,#ff8a3d)' : 'linear-gradient(90deg,rgba(40,14,90,.93),rgba(90,30,140,.9))'};border:4px solid ${sel === i ? '#fff' : '#b98aff'};${sel === i ? 'box-shadow:0 0 50px rgba(255,60,150,.8);transform:scale(1.05)' : ''}"><span style="width:50px;height:50px;flex:none;border-radius:50%;background:#fff;color:#5a1fb8;display:flex;align-items:center;justify-content:center;font-size:30px">${'ABCD'[i]}</span>${tx}${tag ? `<span style="margin-left:auto;font-size:30px;padding:2px 16px;border-radius:20px;background:${col};color:#180a30">${tag}</span>` : ''}</div>`).join('')}</div>`;
 export { composer, cam, scene };

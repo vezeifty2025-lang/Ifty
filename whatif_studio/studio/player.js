@@ -6,7 +6,7 @@ const spec = await import(`./vid_${name}.js`);
 const ui = document.getElementById('ui');
 const SPK = { HERO: 'hero', GIRL: 'girl', MOM: 'mom', TEACH: 'teach', FRIEND: 'friend', BOSS: 'boss', DAD: 'dad', QUIET: 'quiet' };
 function caption(L, lt) {
-  const words = L.text.split(' '); const per = L.d / words.length; const i = Math.min(words.length - 1, Math.floor(lt / per));
+  const words = L.text.split(' '); const per = L.d / words.length; const i = Math.max(0, Math.min(words.length - 1, Math.floor(lt / per)));
   const st = Math.floor(i / 4) * 4; const chunk = words.slice(st, st + 4);
   return `<div class="cap"><span>${chunk.map((w, j) => `<b class="${st + j === i ? 'on' : ''}">${w}</b>`).join(' ')}</span></div>`;
 }

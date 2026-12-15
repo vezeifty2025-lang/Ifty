@@ -10,7 +10,7 @@ import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 
-export const W = 1600, H = 900;
+export const W = 1920, H = 1080;
 export const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, preserveDrawingBuffer: true });
 renderer.setPixelRatio(1); renderer.setSize(W, H, false);
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
@@ -177,7 +177,7 @@ export function pose(ch, t, { mood = 'neutral', talk = 0, blinkPh = 0, look = [0
 export function resetRig(ch) {
   ch.head.rotation.set(0, 0, 0); ch.body.rotation.set(0, 0, 0); ch.hips.position.y = 0.92; ch.body.position.y = -0.92;
   for (const a of [ch.armL, ch.armR]) { a.sh.rotation.set(0, 0, 0); a.el.rotation.set(0, 0, 0); }
-  for (const l of ch.legs) { l.hip.rotation.set(0, 0, 0); l.knee.rotation.set(0, 0, 0); l.foot.rotation.set(0, 0, 0); }
+  for (const l of ch.legs) { l.hip.position.y = 0.92; l.hip.rotation.set(0, 0, 0); l.knee.rotation.set(0, 0, 0); l.foot.rotation.set(0, 0, 0); }
   ch.armL.sh.rotation.z = -0.12; ch.armR.sh.rotation.z = 0.12;
 }
 export function idle(ch, t, ph = 0) {
