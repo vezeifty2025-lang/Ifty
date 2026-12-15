@@ -99,3 +99,4 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - New helpers: `dog(x,z,ry,t,{mode:'stand|sit|run|lie|bark',mood,sock,tilt})`, `floorSit(ch)`, `PROPS` (sisPhone, brokenPhone, cookie), `PACK` (backpack), `questLog(items,p,{title,side,top})`, `options(opts,sel,p,{side,top,w})`.
 - BED set looks hazy: set `W.bloom.strength = 0.15` there.
 - `banner()` is centred by CSS; move it with `.replace('style="', 'style="left:26%;top:60px;')`.
+- `bash enc.sh <vid>` encodes, prints size/loudness and writes a 1-fps contact sheet to st/Q_<vid>.jpg (mkdir st first).
