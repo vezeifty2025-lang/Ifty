@@ -109,3 +109,4 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - player.js: `S.after = () => ...` runs after `pose()` (closed eyes while sleeping).
 - Emoji such as ⚡ need `font-family:Noto Color Emoji`. Inside the JS strings write the font name without quotes.
 - Keep fixed bars at top 100-215 and aim the camera `look` y at 2.0-2.45 so the bar does not cover faces.
+- `python3 chkfinal.py vid1 vid2` (tts/) transcribes the finished final.mp4 with music, as the last audio check. Run it after all renders.
