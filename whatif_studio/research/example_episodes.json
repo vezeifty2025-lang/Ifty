@@ -314,5 +314,165 @@
    "7": "chime"
   },
   "beat": 0.5
+ },
+ "mom_december": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if moms had a December stamina bar? Watch who refills it."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Forty presents to wrap. Minus thirty."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Mom! I need a costume by tomorrow!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "She cooked for twelve. Sat down for zero."
+   ],
+   [
+    "NARR",
+    0.65,
+    "One percent left. And she still smiled."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then he read her gift list. Her own name was missing."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Sit down, Mom. It's your turn."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Stamina restored. Someone finally noticed."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "1": "buzz",
+   "2": "alarm",
+   "3": "buzz",
+   "4": "alarm",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "gift_stealth": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if parents had stealth mode? Wait for the kid's secret."
+   ],
+   [
+    "DAD",
+    0.5,
+    "Okay. He's asleep. Go, go, go."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Step one. Avoid the squeaky floor."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Noise level, one hundred. Freeze!"
+   ],
+   [
+    "DAD",
+    0.6,
+    "I am just a lamp."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Mission passed. Gifts hidden. Nobody saw a thing."
+   ],
+   [
+    "NARR",
+    0.55,
+    "But the kid was awake. Every single year."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Shh. Don't tell them I know."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "buzz",
+   "3": "alarm",
+   "5": "chime",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.45
+ },
+ "social_battery": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if introverts had a social battery? Watch who charges it."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, you came! Meet all forty of my friends!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Small talk. Minus twenty."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Group dancing. Minus fifty."
+   ],
+   [
+    "HERO",
+    0.7,
+    "One percent! Where is the door?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "He hid in the kitchen. Someone was already there."
+   ],
+   [
+    "QUIET",
+    0.45,
+    "Hey. We don't have to talk."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Fully charged. The right friend never drains you."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "alarm",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.45
  }
 }

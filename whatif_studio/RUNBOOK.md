@@ -100,3 +100,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - BED set looks hazy: set `W.bloom.strength = 0.15` there.
 - `banner()` is centred by CSS; move it with `.replace('style="', 'style="left:26%;top:60px;')`.
 - `bash enc.sh <vid>` encodes, prints size/loudness and writes a 1-fps contact sheet to st/Q_<vid>.jpg (mkdir st first).
+
+## Session notes 2026-12-16
+- `gen.py` is killed by the kernel (silently) if stills are rendered while it runs. Write specs during voice work, render stills after. It resumes from existing wavs.
+- `python3 chk.py` (tts/) re-checks every line with whisper small.en and prints length + text next to the script. Read all of them.
+- `python3 fake.py vid1 vid2` (studio/) makes the `t_<vid>` test timelines.
+- world.js additions: `XMAS`, `PILE`, `TILES`, `FEAST` (set `.visible = true` each frame), `GIFT`+`carry(ch, GIFT.mom)`, `HATS`, `SHADE` (dad as a lamp), `BLANKET`, `party(t)`+`dance()`, `night(k)`, `KITT` (hide the kitchen table), `meter()` (fixed bar), `chip()`, `bubble()`. `decoReset()` clears them all every frame.
+- player.js: `S.after = () => ...` runs after `pose()` (closed eyes while sleeping).
+- Emoji such as ⚡ need `font-family:Noto Color Emoji`. Inside the JS strings write the font name without quotes.
+- Keep fixed bars at top 100-215 and aim the camera `look` y at 2.0-2.45 so the bar does not cover faces.

@@ -43,16 +43,17 @@ function neon(g, w, d, cols = ['#00f0ff', '#ff2bd6', '#9d5cff']) {
   mesh(rbox(1.2, 2.0, 0.08, 0.04), clay('#cfe0f5', 0.1, { metalness: 0.6 }), [-5.88, 2.0, -2.2], g, [1, 1, 1], [0, Math.PI / 2, 0]);
   dirLight(g, '#ffe7c8', 2.2, [-5, 9, 6]); const p = new THREE.PointLight('#ffb98a', 12, 12); p.position.set(-2.8, 3.5, -4); g.add(p); }
 // ---- kitchen
-export const KITX = {};
+export const KITX = {}; export const KITT = new THREE.Group();
 { const g = SETS.KIT = set('KIT', 40); room(g, '#22c4b8', '#ffd9a8'); neon(g, 14, 12, ['#ff2bd6', '#ffd400', '#00f0ff']);
   mesh(rbox(8, 1.6, 1.4, 0.06), clay('#ffb347', 0.6), [0, 0.8, -5.1], g); mesh(rbox(8.1, 0.12, 1.5, 0.04), clay('#c9a77d', 0.5), [0, 1.66, -5.05], g);
   for (let i = 0; i < 5; i++) mesh(rbox(1.4, 1.1, 0.05, 0.03), clay(['#ff6b9a', '#ffd23f', '#3ad0ff', '#9d7bff', '#4be38a'][i], 0.5), [-3.1 + i * 1.55, 0.85, -4.37], g);
   mesh(rbox(8, 1.4, 0.9, 0.06), clay('#ff7ab8', 0.6), [0, 4.6, -5.4], g); windowGlow(g, [2.6, 3.1, -5.85], 2.2, 1.6, '#fff8e0');
   mesh(rbox(0.9, 0.6, 0.55, 0.15), clay('#e85b4a', 0.35, { clearcoat: 0.6 }), [-0.6, 2.02, -4.9], g);
   plant(g, [3.3, 1.72, -5.0], 0.7); for (let i = 0; i < 3; i++) mesh(cyl(0.16, 0.13, 0.3), clay(['#f0b35a', '#7cc3a8', '#ef7a5a'][i], 0.6), [1.0 + i * 0.4, 1.87, -5.1], g);
+  KITT.position.set(0, 0, 0); g.add(KITT);
   // dining table
-  mesh(rbox(2.6, 0.12, 1.4, 0.05), clay('#c98d5a', 0.55), [0, 1.15, -1.2], g); for (const [a, b] of [[-1.15, -0.55], [1.15, -0.55], [-1.15, 0.55], [1.15, 0.55]]) mesh(cyl(0.06, 0.05, 1.12, 12), clay('#a8703f', 0.6), [a, 0.56, -1.2 + b], g);
-  KITX.plate = mesh(cyl(0.3, 0.26, 0.05, 32), clay('#ffffff', 0.3), [0, 1.24, -0.9], g); mesh(sph(0.16, 20, 14), clay('#e9a24a', 0.7), [0, 1.3, -0.9], g, [1.2, 0.5, 1]);
+  mesh(rbox(2.6, 0.12, 1.4, 0.05), clay('#c98d5a', 0.55), [0, 1.15, -1.2], KITT); for (const [a, b] of [[-1.15, -0.55], [1.15, -0.55], [-1.15, 0.55], [1.15, 0.55]]) mesh(cyl(0.06, 0.05, 1.12, 12), clay('#a8703f', 0.6), [a, 0.56, -1.2 + b], KITT);
+  KITX.plate = mesh(cyl(0.3, 0.26, 0.05, 32), clay('#ffffff', 0.3), [0, 1.24, -0.9], KITT); mesh(sph(0.16, 20, 14), clay('#e9a24a', 0.7), [0, 1.3, -0.9], KITT, [1.2, 0.5, 1]);
   mesh(cyl(0.6, 0.6, 0.02, 40), glow('#fff4dc', 1.2), [0, 6.85, -1.2], g);
   dirLight(g, '#fff3dc', 2.3, [4, 9, 6]); const p = new THREE.PointLight('#ffd9a8', 10, 10); p.position.set(0, 4.5, -1.2); g.add(p); }
 // ---- classroom (also library feel)
@@ -230,7 +231,7 @@ export const counter = (label, val, p) => `<div class="attempt" style="opacity:$
 export const glitch = () => `<div class="glitch"></div>`;
 export const thought = (ch, icon, p) => { const [x, y] = screenOf(ch, 0.7); return `<div class="thought" style="left:${x + 90}px;top:${y - 40}px;opacity:${p};transform:scale(${0.5 + ease(p) * 0.5})">${icon}</div>`; };
 
-export function hideAll() { DOG.root.visible = false; PACK.visible = false; for (const k in PROPS) PROPS[k].visible = false;  for (const k in SETS) SETS[k].visible = false; ALL.forEach(c => { c.root.visible = false; resetRig(c); c.root.rotation.set(0, 0, 0); }); }
+export function hideAll() { decoReset(); DOG.root.visible = false; PACK.visible = false; for (const k in PROPS) PROPS[k].visible = false;  for (const k in SETS) SETS[k].visible = false; ALL.forEach(c => { c.root.visible = false; resetRig(c); c.root.rotation.set(0, 0, 0); }); }
 export function only(name) { for (const k in SETS) SETS[k].visible = k === name; }
 export function place(ch, x, z, ry = 0, { seated = false } = {}) { ch.root.visible = true; ch.root.position.set(x, 0, z); ch.root.rotation.y = ry; if (seated) sit(ch); }
 // quest log panel: items [[icon, text, state('', 'on', 'done')]]
@@ -238,3 +239,66 @@ export const questLog = (items, p, { title = 'QUEST LOG', side = 'left', top = 3
 // dialogue options: opts [[text, tag, tagColor]], sel index
 export const options = (opts, sel, p, { side = 'right', top = 330, w = 700 } = {}) => `<div style="position:absolute;${side}:80px;top:${top}px;width:${w}px;opacity:${p};transform:translateX(${(1 - ease(p)) * (side === 'left' ? -60 : 60)}px)">${opts.map(([tx, tag, col], i) => `<div style="display:flex;align-items:center;gap:18px;height:88px;margin:16px 0;padding:0 22px;border-radius:44px;color:#fff;font:800 40px 'Poppins';white-space:nowrap;background:${sel === i ? 'linear-gradient(90deg,#ff2b8a,#ff8a3d)' : 'linear-gradient(90deg,rgba(40,14,90,.93),rgba(90,30,140,.9))'};border:4px solid ${sel === i ? '#fff' : '#b98aff'};${sel === i ? 'box-shadow:0 0 50px rgba(255,60,150,.8);transform:scale(1.05)' : ''}"><span style="width:50px;height:50px;flex:none;border-radius:50%;background:#fff;color:#5a1fb8;display:flex;align-items:center;justify-content:center;font-size:30px">${'ABCD'[i]}</span>${tx}${tag ? `<span style="margin-left:auto;font-size:30px;padding:2px 16px;border-radius:20px;background:${col};color:#180a30">${tag}</span>` : ''}</div>`).join('')}</div>`;
 export { composer, cam, scene };
+
+// ================= added 2026-12-16: Christmas, night, party, gifts =================
+export function giftBox(g, p, s = [0.6, 0.5, 0.6], c1 = '#ff2b5e', c2 = '#ffe14a', ry = 0) {
+  const o = new THREE.Group(); o.position.set(p[0], p[1] + s[1] / 2, p[2]); o.rotation.y = ry; g.add(o);
+  mesh(rbox(s[0], s[1], s[2], 0.04), clay(c1, 0.4), [0, 0, 0], o); mesh(rbox(s[0] * 1.02, s[1] * 1.02, s[2] * 0.2, 0.02), clay(c2, 0.35), [0, 0, 0], o); mesh(rbox(s[0] * 0.2, s[1] * 1.02, s[2] * 1.02, 0.02), clay(c2, 0.35), [0, 0, 0], o);
+  for (const k of [-1, 1]) mesh(new THREE.TorusGeometry(s[0] * 0.15, s[0] * 0.045, 10, 24), clay(c2, 0.35), [k * s[0] * 0.14, s[1] / 2 + s[0] * 0.1, 0], o, [1, 0.8, 1], [0, 0, k * 0.5]); mesh(sph(s[0] * 0.07, 14, 10), clay(c2, 0.35), [0, s[1] / 2 + s[0] * 0.05, 0], o);
+  return o;
+}
+const GC = [['#ff2b5e', '#ffe14a'], ['#00c2ff', '#ffffff'], ['#9d3cff', '#4bffb0'], ['#14c96b', '#ff4f9a'], ['#ff8a1f', '#7df0ff']];
+export const XMAS = new THREE.Group(); SETS.HOME.add(XMAS); XMAS.visible = false;
+{ const T = new THREE.Group(); T.position.set(-0.15, 0, -4.35); XMAS.add(T);
+  mesh(cyl(0.16, 0.2, 0.6), clay('#7a4a2a', 0.8), [0, 0.3, 0], T);
+  [[1.25, 1.5, 1.1], [1.0, 1.35, 1.95], [0.74, 1.15, 2.75], [0.46, 0.9, 3.45]].forEach(([r, h, y], i) => mesh(new THREE.ConeGeometry(r, h, 40), clay(i % 2 ? '#12b76a' : '#0c9a58', 0.75), [0, y, 0], T));
+  mesh(new THREE.OctahedronGeometry(0.24), glow('#ffe14a', 4), [0, 4.1, 0], T);
+  for (let i = 0; i < 34; i++) { const k = i / 34, a = i * 1.15, r = lerp(1.12, 0.3, k), y = lerp(0.75, 3.65, k); mesh(sph(i % 3 ? 0.05 : 0.1, 14, 10), glow(['#ff2bd6', '#00f0ff', '#ffe14a', '#ff5a3d'][i % 4], i % 3 ? 5 : 1.1), [Math.cos(a) * r, y, Math.sin(a) * r], T); }
+  [[-1.1, -3.7, 0.7, 0], [0.75, -3.45, 0.6, 1], [0.0, -3.1, 0.5, 2], [-0.55, -3.2, 0.42, 3]].forEach(([x, z, s, c], i) => giftBox(XMAS, [x, 0, z], [s, s * 0.85, s], ...GC[c], i * 0.5)); }
+// extra gift pile for the wrapping scene
+export const PILE = new THREE.Group(); SETS.HOME.add(PILE); PILE.visible = false;
+[[-1.5, 0, -1.6, 0.8, 1], [-1.45, 0.7, -1.6, 0.6, 0], [-1.5, 1.22, -1.6, 0.45, 3], [-2.2, 0, -0.9, 0.6, 4], [1.9, 0, -1.5, 0.85, 2], [1.95, 0.74, -1.5, 0.62, 4], [1.9, 1.28, -1.5, 0.45, 1], [2.55, 0, -0.7, 0.6, 0], [1.4, 0, -0.45, 0.42, 3], [-1.25, 0, -0.35, 0.42, 2]].forEach(([x, y, z, s, c], i) => giftBox(PILE, [x, y, z], [s, s * 0.85, s], ...GC[c], i * 0.37));
+// carried gifts / hats
+const carried = (ch, c) => { const o = giftBox(ch.body, [0, 1.08, 0.64], [0.74, 0.52, 0.5], ...GC[c]); o.visible = false; return o; };
+export const GIFT = { mom: carried(C.mom, 0), dad: carried(C.dad, 1), hero: carried(C.hero, 2), sis: carried(C.sis, 3) };
+export const carry = (ch, g) => { g.visible = true; ch.armL.sh.rotation.set(-0.75, 0, 0.02); ch.armR.sh.rotation.set(-0.75, 0, -0.02); ch.armL.el.rotation.set(-0.75, 0, 0.25); ch.armR.el.rotation.set(-0.75, 0, -0.25); };
+const santa = ch => { const o = new THREE.Group(); ch.head.add(o); o.position.y = 0.06; mesh(new THREE.TorusGeometry(0.53, 0.095, 14, 44), clay('#ffffff', 0.9), [0, 0.32, 0], o, [1, 1, 1], [Math.PI / 2, 0, 0]); mesh(new THREE.ConeGeometry(0.52, 0.85, 36), clay('#ff1f3d', 0.7), [0.08, 0.76, 0], o, [1, 1, 1], [0, 0, -0.2]); mesh(sph(0.14), clay('#ffffff', 0.9), [0.2, 1.2, 0], o); o.visible = false; return o; };
+const partyHat = (ch, c) => { const o = new THREE.Group(); ch.head.add(o); mesh(new THREE.ConeGeometry(0.28, 0.62, 32), clay(c, 0.4), [0, 0.88, 0.02], o); mesh(sph(0.1), glow('#ffe14a', 1.6), [0, 1.2, 0.02], o); o.visible = false; return o; };
+export const HATS = { dad: santa(C.dad), mom: santa(C.mom), friend: partyHat(C.friend, '#ff2bd6'), bully: partyHat(C.bully, '#00d0ff'), sis: partyHat(C.sis, '#ffd400'), date: partyHat(C.date, '#14d67a') };
+export const SHADE = new THREE.Group(); C.dad.head.add(SHADE); SHADE.visible = false;
+{ const m = new THREE.MeshStandardMaterial({ color: '#ffd98a', emissive: '#ffb03a', emissiveIntensity: 0.9, side: THREE.DoubleSide, roughness: 0.6 }); mesh(new THREE.CylinderGeometry(0.5, 0.86, 0.8, 48, 1, true), m, [0, 0.62, 0], SHADE); for (const [r, y] of [[0.86, 0.22], [0.5, 1.02]]) mesh(new THREE.TorusGeometry(r, 0.035, 10, 48), clay('#ff2bd6', 0.4), [0, y, 0], SHADE, [1, 1, 1], [Math.PI / 2, 0, 0]); for (let i = 0; i < 22; i++) { const a = i / 22 * Math.PI * 2; mesh(sph(0.04, 10, 8), glow('#ff7ad5', 1.5), [Math.cos(a) * 0.87, 0.14, Math.sin(a) * 0.87], SHADE); } }
+const shadeL = new THREE.PointLight('#ffc860', 8, 6, 1.6); shadeL.position.set(0, 0.5, 0.9); SHADE.add(shadeL);
+// cups
+export const CUP = { quiet: prop(C.quiet.armR.hand, o => { mesh(cyl(0.12, 0.1, 0.24), clay('#ff5ad0', 0.35), [0, -0.02, 0.12], o, [1, 1, 1], [1.5, 0, 0]); }) };
+// blanket for the kid in bed
+export const BLANKET = { lie: new THREE.Group(), sit: new THREE.Group() };
+for (const k in BLANKET) { SETS.BED.add(BLANKET[k]); BLANKET[k].visible = false; }
+mesh(rbox(1.8, 0.85, 1.7, 0.34), clay('#00b8ff', 0.85), [3.8, 1.3, -3.94], BLANKET.lie); mesh(rbox(1.72, 0.2, 0.3, 0.1), clay('#ffffff', 0.85), [3.8, 1.66, -4.72], BLANKET.lie);
+mesh(rbox(1.9, 0.55, 1.35, 0.25), clay('#00b8ff', 0.85), [3.8, 1.25, -3.95], BLANKET.sit); mesh(rbox(1.92, 0.16, 0.28, 0.08), clay('#ffffff', 0.85), [3.8, 1.5, -4.5], BLANKET.sit);
+// glowing floor tiles for the stealth mission
+export const TILES = new THREE.Group(); SETS.HOME.add(TILES); TILES.visible = false; const tiles = [];
+for (let i = 0; i < 7; i++) for (let j = 0; j < 3; j++) { const bad = (i * 2 + j) % 3 === 0; const t = mesh(rbox(0.92, 0.03, 0.92, 0.015), glow(bad ? '#ff1f4a' : '#12e08a', 0.7), [-2.8 + i * 1.0, 0.02, -2.2 + j * 1.0], TILES); t.castShadow = false; tiles.push(t); }
+// party decoration
+export const PARTY = new THREE.Group(); SETS.HOME.add(PARTY); PARTY.visible = false;
+const ball = new THREE.Group(); ball.position.set(0.4, 5.0, -2.2); PARTY.add(ball);
+mesh(sph(0.5, 24, 16), clay('#e8e8ff', 0.1, { metalness: 0.6 }), [0, 0, 0], ball); for (let i = 0; i < 60; i++) { const y = 1 - 2 * (i + 0.5) / 60, r = Math.sqrt(1 - y * y), a = i * 2.4; mesh(rbox(0.12, 0.12, 0.03, 0.01), glow(['#ff2bd6', '#00f0ff', '#ffe14a', '#ffffff'][i % 4], 1.6), [Math.cos(a) * r * 0.5, y * 0.5, Math.sin(a) * r * 0.5], ball).lookAt(ball.getWorldPosition(new THREE.Vector3())); }
+mesh(cyl(0.015, 0.015, 1.6), clay('#222', 0.5), [0.4, 6.2, -2.2], PARTY);
+const loons = []; [[-5.6, 3.9, '#ff2b5e'], [-5.0, 4.5, '#00c2ff'], [-4.5, 3.8, '#ffe14a'], [5.2, 4.2, '#9d3cff'], [4.6, 4.8, '#14d67a'], [5.8, 4.8, '#ff7a1f'], [0.9, 4.6, '#ff4fb8'], [-0.6, 4.3, '#00e0c0']].forEach(([x, y, c]) => { const b = new THREE.Group(); b.position.set(x, y, -4.9); PARTY.add(b); mesh(sph(0.42), clay(c, 0.2), [0, 0, 0], b, [1, 1.2, 1]); mesh(cyl(0.008, 0.008, 1.8), clay('#ffffff', 0.6), [0, -1.4, 0], b); loons.push(b); });
+for (let i = 0; i < 15; i++) mesh(new THREE.ConeGeometry(0.2, 0.42, 3), clay(['#ff2b5e', '#ffe14a', '#00c2ff', '#14d67a'][i % 4], 0.5), [-6 + i * 0.85, 5.75 - Math.sin(i / 14 * Math.PI) * 0.4, -5.6], PARTY, [1, 1, 0.2], [Math.PI, 0, 0]);
+const pl = ['#ff2bd6', '#00d0ff', '#ffd400'].map(c => { const l = new THREE.PointLight(c, 11, 10, 1.5); PARTY.add(l); return l; });
+export function party(t) { PARTY.visible = true; ball.rotation.y = t * 1.2; loons.forEach((b, i) => { b.rotation.z = Math.sin(t * 1.3 + i) * 0.08; }); pl.forEach((l, i) => l.position.set(Math.sin(t * 1.6 + i * 2.1) * 4, 3.6, -1.5 + Math.cos(t * 1.3 + i * 2.1) * 2)); for (const k of ['friend', 'bully', 'sis', 'date']) HATS[k].visible = true; night(0.6); }
+export function dance(ch, t, ph = 0) { const s = Math.sin(t * 8 + ph); ch.root.position.y = Math.abs(s) * 0.1; ch.body.rotation.z = s * 0.1; ch.armL.sh.rotation.set(0, 0, -2.3 + s * 0.3); ch.armR.sh.rotation.set(0, 0, 2.3 + s * 0.3); ch.armL.el.rotation.set(0, 0, -0.5 - s * 0.3); ch.armR.el.rotation.set(0, 0, 0.5 - s * 0.3); ch.head.rotation.z = -s * 0.1; }
+// night mood: k 1 = normal, lower = darker and bluer (reset every frame in hideAll)
+const suns = []; for (const n in SETS) SETS[n].children.forEach(l => { if (l.isDirectionalLight && n !== 'PARK') suns.push([l, l.intensity, l.color.clone()]); });
+export function night(k = 0.45) { const b = new THREE.Color('#8f9dff'); suns.forEach(([l, i, c]) => { l.intensity = i * k; l.color.copy(c).lerp(b, 1 - k); }); hemi.intensity = 0.9 * k; scene.environmentIntensity = 0.5 * (0.35 + 0.65 * k); }
+export function decoReset() { KITT.visible = true; suns.forEach(([l, i, c]) => { l.intensity = i; l.color.copy(c); }); hemi.intensity = 0.9; scene.environmentIntensity = 0.5; for (const o of [FEAST, POT, PAPER, XMAS, PILE, TILES, PARTY, SHADE, BLANKET.lie, BLANKET.sit, CUP.quiet, ...Object.values(GIFT), ...Object.values(HATS)]) o.visible = false; }
+// fixed screen meter (not attached to a head)
+export const meter = (label, val, col, { left = 960, top = 90, w = 760, flash = false, unit = '%' } = {}) => `<div class="hp" style="left:${left}px;top:${top}px;width:${w}px;${flash ? 'box-shadow:0 0 50px ' + col + ';border-color:' + col : ''}"><span class="hl" style="white-space:nowrap">${label}</span><div class="hb"><i style="width:${Math.max(0, Math.min(100, val))}%;background:${col}"></i></div><span class="hv">${Math.round(val)}${unit}</span></div>`;
+export const chip = (txt, { left = 70, top = 60, col = '#ffd23f', right = null } = {}) => `<div style="position:absolute;${right !== null ? 'right:' + right + 'px' : 'left:' + left + 'px'};top:${top}px;padding:12px 30px;border-radius:18px;background:rgba(20,10,60,.88);border:4px solid ${col};color:#fff;font:900 46px 'Fira Sans';white-space:nowrap;box-shadow:0 0 34px ${col}66">${txt}</div>`;
+export const bubble = (txt, left, top, p = 1) => `<div style="position:absolute;left:${left}px;top:${top}px;padding:16px 32px;border-radius:36px 36px 36px 6px;background:#fff;color:#2a1060;font:800 44px 'Poppins';white-space:nowrap;box-shadow:0 12px 34px rgba(0,0,0,.35);transform:scale(${0.6 + ease(p) * 0.4});opacity:${Math.min(1, p * 2)}">${txt}</div>`;
+// kitchen feast, carried pot, paper list
+export const FEAST = new THREE.Group(); SETS.KIT.add(FEAST); FEAST.visible = false;
+{ mesh(cyl(0.5, 0.42, 0.07, 40), clay('#ffffff', 0.3), [0, 1.25, -1.25], FEAST); mesh(sph(0.32), clay('#d9822b', 0.35), [0, 1.48, -1.25], FEAST, [1.25, 0.8, 1]); for (const s of [-1, 1]) { mesh(cap(0.085, 0.16), clay('#d9822b', 0.35), [0.36 * s, 1.5, -1.12], FEAST, [1, 1, 1], [0.4, 0, -s * 0.9]); mesh(sph(0.06), clay('#fff6e0', 0.5), [0.5 * s, 1.58, -1.08], FEAST); }
+  [[-0.95, '#14c96b'], [0.95, '#ff5a8a'], [-0.62, '#ffe14a'], [0.64, '#9d3cff']].forEach(([x, c], i) => { const z = i < 2 ? -1.35 : -0.85; mesh(cyl(0.22, 0.15, 0.16, 32), clay('#ffffff', 0.3), [x, 1.29, z], FEAST); mesh(sph(0.19), clay(c, 0.5), [x, 1.37, z], FEAST, [1, 0.5, 1]); }); }
+export const POT = prop(C.mom.body, o => { mesh(cyl(0.34, 0.3, 0.36, 36), clay('#ff3d3d', 0.3), [0, 1.22, 0.72], o); mesh(cyl(0.36, 0.36, 0.05, 36), clay('#ffd23f', 0.3), [0, 1.42, 0.72], o); mesh(sph(0.06), clay('#222', 0.4), [0, 1.48, 0.72], o); });
+export const PAPER = prop(C.hero.body, o => { mesh(rbox(0.62, 0.78, 0.02, 0.01), clay('#fffdf2', 0.8), [0, 1.42, 0.72], o, [1, 1, 1], [-0.5, 0, 0]); for (let i = 0; i < 5; i++) mesh(rbox(0.4, 0.03, 0.01, 0.004), clay('#d8103f', 0.7), [0, 1.62 - i * 0.1, 0.615 + i * 0.054], o, [1, 1, 1], [-0.5, 0, 0]); });

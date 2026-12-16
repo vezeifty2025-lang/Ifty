@@ -21,7 +21,7 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 16. Teachers see your "lying meter". / Hers is higher.
 17. Buy "skip cutscene" for adulthood. / He skips to 40 and misses everything.
 18. Gym has an XP bar. / Day 1 gives +0.1; day 100 level-up.
-19. Introverts have a social stamina bar. / A party drains it; one real friend refills it.
+19. Introverts have a social stamina bar. / A party drains it; one real friend refills it. (USED: social_battery)
 20. The roommate is an NPC. / Turns out he's the NPC to her.
 21. Your little brother has a "copying you" meter. / He copies the one thing you hoped he wouldn't — then the good one.
 22. Older sister has an "annoyed" bar. / It hits 100% … she still saves you the last slice. (USED: sister_annoyed)
@@ -31,7 +31,7 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 
 ## Seasonal (added 2026-12-15)
 26. Christmas gifts have item rarity / loot boxes. / Socks are "common" until he learns who saved up for them. (post Dec 22-25)
-27. Parents have a stealth mode for hiding gifts. / The kid knew for years and played along. (before Dec 24)
-28. Mom's December stamina bar. / Everyone finally does one chore; the bar refills. (before Dec 25)
+27. Parents have a stealth mode for hiding gifts. / The kid knew for years and played along. (USED: gift_stealth)
+28. Mom's December stamina bar. / Everyone finally does one chore; the bar refills. (USED: mom_december)
 29. Life has an end-of-year stats screen. / Top stat: "calls from Mom you answered later". (Dec 27-31)
 30. Life has a copy-paste button. / He pastes the wrong moment, then the right one.

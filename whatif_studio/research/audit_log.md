@@ -42,3 +42,38 @@ All What-If posts are under 36 h old and samples are tiny (70-435 reach), so tre
 ### Research notes (2026-12-15)
 - No source found that ranks these topics by shares; topic ranking is judgement. Virlo (4,260 POV videos, Oct-Nov 2026, mostly TikTok): story-tease hooks beat 2x usual views 36 % of the time, relatable scenarios 22.5 %, questions 20 %; breakouts had a 9 s median length. Worth testing one 10-12 s cut.
 - Seasonal ideas in date order: before Dec 24 = "Christmas loot boxes / gift rarity", "Elf stealth mode", "Mom's December stamina bar"; Dec 27-31 = "life's end-of-year stats screen" (Wrapped trend: Later Dec 11, SocialPilot Dec 14).
+
+## 2026-12-16 (day 2 of 10) — Buffer metrics, posts due Dec 13-15, read 08:03 Dhaka
+Yesterday's five posts are under 23 h old. Buffer refreshes metrics about once a day, so the Facebook zeros for Dec 15 are "not collected yet", not real zeros. Samples are small (95-438 reach): hints, not proof.
+
+| Video | IG views | IG reach | IG avg watch | IG likes | FB reach | YT views |
+|---|---|---|---|---|---|---|
+| Love Meter | 508 | 438 | 7.4 s | 6 | 244 | 2 |
+| Friends Had Levels | 455 | 372 | 10.1 s | 3 | pending | 1 |
+| Difficulty Settings | 376 | 335 | 9.0 s | 1 | 226 | 4 |
+| Save Button | 157 | 146 | 3.9 s | 2 | 200 | 0 |
+| Health Bar | 154 | 141 | 5.8 s | 1 | 306 | 1 |
+| Sisters Annoyed Bar | 141 | 114 | 8.0 s | 0 | pending | 0 |
+| Dads Achievements | 138 | 118 | 8.0 s | 0 | pending | 1 |
+| First Date Dialogue | 127 | 117 | 7.4 s | 0 | pending | 0 |
+| Adulting Achievements | 126 | 120 | 4.0 s | 1 | 242 | 2 |
+| Moms Patience Bar | 118 | 102 | 7.7 s | 2 | 225 | 0 |
+| Dogs Quest Log | 110 | 95 | 4.6 s | 0 | pending | 1 |
+
+- Best watch time so far: Friends Had Levels, 10.1 s (a fake friend vs a quiet real one). Friendship + crush + pick-a-mode hold the top three places for views.
+- The new 18-24 s format: five of six videos hold 7.4-10.1 s. The five older 25-28 s videos: 3.9-9.0 s. Better on average, but topics differ too.
+- Worst of the new batch: Dogs Quest Log, 4.6 s (a list panel in the hook, no person in trouble).
+- Shares, saves and What-If comments are still 0 everywhere. Reach to non-followers will stay low until somebody sends one.
+- YouTube: 0-4 views per upload (16:9, not a Short).
+- Slots: Friends Had Levels went out at 10:00 Dhaka, the other four of Dec 15 from 12:30 to 19:30. One day cannot separate slot from topic.
+
+### Changes applied today
+- social_battery repeats the Friends Had Levels pattern: loud fake-fun friend, quiet real one, payoff line worth sending.
+- No list panels in hooks. Every hook has a face in trouble with one big bar at a crisis value.
+- The number on screen changes in almost every scene, first drop before 5 s.
+- Two dated December topics (mom_december, gift_stealth) that lose value after Dec 24.
+
+### Research notes (2026-12-16)
+- Seasonal formats reported as peaking: "December really said, let's see how much you can handle" (1.8M Reels) and Elf on the Shelf (133K) — socialpilot.co, 14 Dec; year-in-review "Your 2026 Wrapped is here" — newengen.com, 11 Dec. Use the year-stats topic on Dec 27-31.
+- Mosseri, 23 Oct 2026: Instagram focuses more on finding reels "you might send to a friend" — quoted by zoomsphere.com.
+- No source found that shows "What if life had..." trending, or that ranks these topics by shares. Topic choice is judgement plus our own watch-time data.

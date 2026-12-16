@@ -28,7 +28,7 @@ window.renderAt = function (t) {
     const who = SPK[L.sp];
     if (who && C[who].root.visible) pose(C[who], t, { mood: S.mood?.[who] || 'neutral', talk: S.tk, look: S.look?.[who] || [0, 0] });
     for (const k in C) if (C[k].root.visible && k !== who) pose(C[k], t, { mood: S.mood?.[k] || 'neutral', look: S.look?.[k] || [0, 0], blinkPh: k.length });
-    h = S.h;
+    S.after?.(); h = S.h;
     if (idx === 0 && t < 2.6) h += spec.meta.thumb(1 - seg(t, 2.2, 2.6));
     if (lt < L.d + 0.15) h += caption(L, lt);
   }
