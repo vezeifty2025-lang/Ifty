@@ -77,3 +77,38 @@ Yesterday's five posts are under 23 h old. Buffer refreshes metrics about once a
 - Seasonal formats reported as peaking: "December really said, let's see how much you can handle" (1.8M Reels) and Elf on the Shelf (133K) — socialpilot.co, 14 Dec; year-in-review "Your 2026 Wrapped is here" — newengen.com, 11 Dec. Use the year-stats topic on Dec 27-31.
 - Mosseri, 23 Oct 2026: Instagram focuses more on finding reels "you might send to a friend" — quoted by zoomsphere.com.
 - No source found that shows "What if life had..." trending, or that ranks these topics by shares. Topic choice is judgement plus our own watch-time data.
+
+## 2026-12-17 (day 3 of 10) — Buffer metrics, posts due Dec 14-16, read 07:57 Dhaka
+**Facebook is disconnected in Buffer.** All three Dec 16 posts failed there: "Buffer has lost authorization to post on your behalf". Facebook metrics have not refreshed since Dec 15 13:32 UTC, so the Dec 15 zeros are missing data, not real zeros. Instagram and YouTube are connected.
+Dec 16 posts were 6-13 h old when Instagram metrics were last collected (Dec 16 19:41 UTC). Small samples (98-438 reach): hints, not proof.
+
+| Video | IG views | IG reach | IG avg watch | IG likes | FB | YT views |
+|---|---|---|---|---|---|---|
+| Friends Had Levels (Dec 15) | 455 | 372 | 10.1 s | 3 | no data | 1 |
+| Parents Stealth Mode (Dec 16) | 155 | 131 | 9.3 s | 0 | FAILED | 1 |
+| Moms Stamina Bar (Dec 16) | 162 | 141 | 8.5 s | 1 | FAILED | 2 |
+| Dads Achievements (Dec 15) | 139 | 119 | 7.9 s | 0 | no data | 1 |
+| Sisters Annoyed Bar (Dec 15) | 143 | 117 | 7.9 s | 0 | no data | 0 |
+| Moms Patience Bar (Dec 14) | 118 | 102 | 7.7 s | 2 | 225 reach | 1 |
+| First Date Dialogue (Dec 15) | 130 | 121 | 7.4 s | 0 | no data | 0 |
+| Introverts Battery (Dec 16) | 158 | 143 | 7.3 s | 1 | FAILED | 0 |
+| Dogs Quest Log (Dec 15) | 112 | 98 | 4.5 s | 0 | no data | 1 |
+
+- Watch time, plain average per video: Dec 13 posts 6.0 s (5 videos), Dec 15 posts 7.6 s (5), Dec 16 posts 8.4 s (3). Rising, but topics and lengths differ.
+- Best of yesterday: Stealth Mode 9.3 s, a comedy plan with a secret promised in the hook. Second best of the new format after Friends Had Levels.
+- social_battery copied the Friends Had Levels structure but held 7.3 s, not 10.1 s. The structure alone does not explain that result.
+- Reach is flat at about 100-145 for most videos. Shares, saves and What-If comments are still 0 everywhere.
+- YouTube: 0-4 views per upload (16:9, not a Short).
+
+### Changes applied today
+- friend_subtitles: the viewer reads a secret before the character admits it (the Stealth Mode appeal) with the friend cast. One joke per line.
+- brother_nonchalant: built on a current meme phrase. Bar starts at 2 %, a tear under the sunglasses in frame 1.
+- dad_wallet: dated December spending topic, with a new creature character (the wallet) in place of a list panel.
+- End card questions ask for a one-word or one-number answer.
+
+### Research notes (2026-12-17)
+Read through a summarising fetch tool, so check quotes before reuse. No Reels were opened.
+- "December Really Said" 1.8M Reels, peak — socialpilot.co, 14 Dec. "Where Did All Your Money Go" (gift spending) 8K Reels — newengen.com, 11 Dec.
+- "When my brother tries to act nonchalant but there was a time" — newengen.com TikTok trends, 11 Dec; example 7.9M views — sosial.app, 1 Dec. TikTok only; spread to Reels not confirmed.
+- Length vs reach (Buffer, 2.7M Reels, via tutkit.com, 12 Nov): under 30 s is -0.9 to -1.5 %, 30-59 s +2.7 %. Small correlations, so no reason to change 18-24 s.
+- No source gave share data for these topics, or any recent data on "life as a video game" animations. Topic choice is judgement plus our own watch time.

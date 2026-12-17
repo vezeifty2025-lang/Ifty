@@ -110,3 +110,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Emoji such as ⚡ need `font-family:Noto Color Emoji`. Inside the JS strings write the font name without quotes.
 - Keep fixed bars at top 100-215 and aim the camera `look` y at 2.0-2.45 so the bar does not cover faces.
 - `python3 chkfinal.py vid1 vid2` (tts/) transcribes the finished final.mp4 with music, as the last audio check. Run it after all renders.
+
+## Session notes 2026-12-17
+- First check `list_channels`: `isDisconnected: true` means every post to that channel will fail. Tell the user to reconnect it in Buffer (Facebook dropped on Dec 16).
+- Per-line pauses: add `"gaps": {"1": 0.7}` to a vid in episodes.json (seconds after that line). Use it when the viewer has to read a joke on screen. Keep end + 2.2 at or under 24 s.
+- `st.sh <vid>` (copy it to /home/claude/otl/) renders 13 stills from the real timeline and writes one contact sheet to v3/st/C_<vid>.jpg.
+- `all.sh` idea: loop render.sh + enc.sh over the 3 vids with nohup, then poll.
+- world.js additions: `shades(drop, tilt)` sunglasses on hero, `cross(ch)` folded arms, `TUTU`, `PIZZA` (friend), `SOCKS` and `CONSOLE` (hero), `BAGS` (mom), `FPHONE` (friend), `boots(x,y,z,ry,s)`, `suitcase(x,z,ry)`, `wallet(x,z,ry,t,{mood,bills,s,hit})` creature, `tear(ch,p,side)`, new set `SHOP` (x 360).
+- Hug pose that keeps both faces visible: the two about 1.34 apart, rotation +0.8 / -0.8.
+- hideAll() now resets root scale, so a scaled-down kid version does not leak into the next scene.

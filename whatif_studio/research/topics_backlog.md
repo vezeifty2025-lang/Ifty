@@ -35,3 +35,12 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 28. Mom's December stamina bar. / Everyone finally does one chore; the bar refills. (USED: mom_december)
 29. Life has an end-of-year stats screen. / Top stat: "calls from Mom you answered later". (Dec 27-31)
 30. Life has a copy-paste button. / He pastes the wrong moment, then the right one.
+
+## Added 2026-12-17
+31. Friends have real subtitles. / "I'm fine" = "please don't leave". (USED: friend_subtitles)
+32. Brothers have a nonchalant bar. / It survives everything except his sister moving out. (USED: brother_nonchalant)
+33. Dad's wallet has a health bar. / The final hit is a hug. (USED: dad_wallet)
+34. Family dinner has a mute-player button. / Dad mutes everyone and misses "dessert's ready".
+35. Group trip has a matchmaking lobby. / The one who planned it disconnects.
+36. Work meetings have a skip-cutscene button. / You spawn as project lead.
+37. Grandma's house has an inventory weight limit. / Over-encumbered by leftovers, she adds one more box.
