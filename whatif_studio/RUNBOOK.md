@@ -119,3 +119,10 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - world.js additions: `shades(drop, tilt)` sunglasses on hero, `cross(ch)` folded arms, `TUTU`, `PIZZA` (friend), `SOCKS` and `CONSOLE` (hero), `BAGS` (mom), `FPHONE` (friend), `boots(x,y,z,ry,s)`, `suitcase(x,z,ry)`, `wallet(x,z,ry,t,{mood,bills,s,hit})` creature, `tear(ch,p,side)`, new set `SHOP` (x 360).
 - Hug pose that keeps both faces visible: the two about 1.34 apart, rotation +0.8 / -0.8.
 - hideAll() now resets root scale, so a scaled-down kid version does not leak into the next scene.
+
+## Session notes 2026-12-18
+- Facebook still `isDisconnected: true`; FB posts are still created so they go out if the user reconnects before the slot.
+- all.sh now loops over a list at the top: edit the vid names on that line by hand (a greedy `sed` wiped the loop body once).
+- Patch one scene without a full re-render: render only frames from `int(lines[i].s*24)` to N with shot3.mjs into a temp folder, rename them into `fr/` with the frame offset, then `bash enc.sh <vid>` (~5 min instead of 20).
+- Fixed top bars (boss HP, timers): aim the camera `look` y at 2.3 or the bar sits on the faces. Banners that pop late: put them low (`top:770px`) above the caption, not over the cast.
+- New in specs (copy freely): `dlg()` typewriter RPG dialogue box + `tag()` NPC label (vid_npc_family), speedrun `timer()`/`splits()` + `run()` pose (vid_gift_speedrun), centred `boss()` HP bar (vid_her_dad_boss).
