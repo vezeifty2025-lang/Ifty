@@ -71,7 +71,7 @@ export const lines = [
     win(S, W); const { seg, lerp, banner } = W; S.mood = { dad: 'happy', hero: 'love', date: 'love' };
     W.shot([H - 0.1, 2.35, lerp(4.4, 5.0, S.k)], [H - 0.1, 2.3, -2.9]);
     const p = seg(S.lt, 0.1, 1.0);
-    S.h += boss(W, lerp(100, 0, p), { flash: p > 0 && p < 1 }) + dmg('−9999', '#ffe600', seg(S.lt, 0.1, 1.6), 1150, 420) + banner('🏆 BOSS DEFEATED', seg(S.lt, 1.0, 1.3), '#55ffa0').replace('style="', 'style="left:72%;top:420px;') + `<div style="position:absolute;right:70px;top:480px;padding:12px 28px;border-radius:18px;background:rgba(20,10,60,.88);border:4px solid #ffb02b;color:#fff;font:900 42px 'Fira Sans';opacity:${seg(S.lt, 1.6, 1.9)}">🐶 DECIDING VOTE</div>`;
+    S.h += boss(W, lerp(100, 0, p), { flash: p > 0 && p < 1 }) + dmg('−9999', '#ffe600', seg(S.lt, 0.1, 1.6), 1150, 420) + banner('🏆 BOSS DEFEATED', seg(S.lt, 1.0, 1.3), '#55ffa0').replace('style="', 'style="top:770px;') + `<div style="position:absolute;left:70px;top:300px;padding:12px 28px;border-radius:18px;background:rgba(20,10,60,.88);border:4px solid #ffb02b;color:#fff;font:900 42px 'Fira Sans';opacity:${seg(S.lt, 1.6, 1.9)}">🐶 DECIDING VOTE</div>`;
   },
 ];
 function win(S, W) {
