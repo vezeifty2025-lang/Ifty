@@ -44,3 +44,11 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 35. Group trip has a matchmaking lobby. / The one who planned it disconnects.
 36. Work meetings have a skip-cutscene button. / You spawn as project lead.
 37. Grandma's house has an inventory weight limit. / Over-encumbered by leftovers, she adds one more box.
+
+## Added 2026-12-18
+38. Family are NPCs with one line each. / Mom gets a new line when he leaves for college. (USED: npc_family)
+39. Gift shopping is a speedrun. / Dad holds the world record: same perfume, 17 years. (USED: gift_speedrun)
+40. Meeting her dad is a boss fight. / The dog casts the deciding vote. (USED: her_dad_boss)
+41. Life has a FOMO notification ("everyone ___ except me"). / It is mom: the family call is happening without you.
+42. Year-end "Wrapped" stats screen. / 400 of his "on my way" texts went to his best friend. (Dec 27-31)
+43. Relatives at Christmas dinner have one NPC line each. / Grandma's "have you eaten?" is the only one that loops forever. (Dec 24-25)

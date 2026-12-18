@@ -112,3 +112,36 @@ Read through a summarising fetch tool, so check quotes before reuse. No Reels we
 - "When my brother tries to act nonchalant but there was a time" — newengen.com TikTok trends, 11 Dec; example 7.9M views — sosial.app, 1 Dec. TikTok only; spread to Reels not confirmed.
 - Length vs reach (Buffer, 2.7M Reels, via tutkit.com, 12 Nov): under 30 s is -0.9 to -1.5 %, 30-59 s +2.7 %. Small correlations, so no reason to change 18-24 s.
 - No source gave share data for these topics, or any recent data on "life as a video game" animations. Topic choice is judgement plus our own watch time.
+
+## 2026-12-18 (day 4 of 10) — Buffer metrics, posts due Dec 15-17, read 08:00 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`). All six Dec 16-17 Facebook posts failed ("Buffer has lost authorization"). Instagram and YouTube are connected.
+Instagram metrics last collected Dec 17 18:41 UTC, so the Dec 17 posts were only 5-12 h old: small samples, hints not proof.
+
+| Video | IG views | IG reach | IG avg watch | IG likes | FB | YT views |
+|---|---|---|---|---|---|---|
+| Dad's Wallet Had a Health Bar (Dec 17) | 262 | 220 | **11.7 s** | 1 | FAILED | 0 |
+| Brothers Nonchalant Bar (Dec 17) | 242 | 197 | 9.5 s | 2 | FAILED | 0 |
+| Friends Had Levels (Dec 15) | 456 | 373 | 10.1 s | 3 | no data | 1 |
+| Parents Stealth Mode (Dec 16) | 157 | 134 | 9.2 s | 0 | FAILED | 1 |
+| Moms Stamina Bar (Dec 16) | 175 | 152 | 8.5 s | 1 | FAILED | 2 |
+| Friends Had Subtitles (Dec 17) | 203 | 171 | 7.7 s | 1 | FAILED | 0 |
+| Introverts Battery (Dec 16) | 161 | 146 | 7.2 s | 1 | FAILED | 0 |
+
+- **Best watch time ever: Dad's Wallet, 11.7 s** (dad + December money + a creature character, final hit = hug). Brother Nonchalant 9.5 s (meme phrase) is second for the day.
+- Watch time, plain average per day of posts: Dec 15 7.6 s → Dec 16 8.3 s → Dec 17 9.6 s. Third rise in a row.
+- Reach per new video rose for the first time: Dec 17 posts 171-220 within hours, older posts settled at ~100-150.
+- Weakest of yesterday: Friends Had Subtitles 7.7 s (the joke has to be read; reading lines slow the hook).
+- Shares, saves and What-If comments are still 0 everywhere. YouTube: 0-2 views (16:9 regular video, not a Short).
+
+### Changes applied today
+- Two of three videos star DAD (the winning character): gift_speedrun (dad is the world-record twist) and her_dad_boss (dad as final boss).
+- Ride current formats: GTA 6 "NPC" memes → npc_family; "Boss vs New Guy" skits → her_dad_boss; last-minute holiday shopping (peak Dec 14-22) → gift_speedrun.
+- Less reading: on-screen text is short labels/timers; the narrator says every joke out loud.
+- Each video keeps one big number on screen that moves (timer, boss HP, dialogue counter).
+
+### Research notes (2026-12-18)
+From a research subagent using aggregator sites (not checked against Instagram itself):
+- GTA 6 launch (Nov 19) memes still live; NPC-realism memes 236K views/hr — virlo.ai/trending/gta-6-memes (Dec 17).
+- "Boss vs New Guy" skit, Dec 9 episode 1.3M views; "In My Hood" animated setup/punchline format from Dec 11 — socialpilot.co TikTok trends (Dec 15).
+- #holidayhaul / last-minute gifts peak Dec 14-22; "December Really Said" 1.8M Reels — socialpilot.co (Dec 14-15).
+- Still no source with share data for "life as a video game" animation.

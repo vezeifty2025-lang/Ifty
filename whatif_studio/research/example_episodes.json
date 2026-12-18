@@ -1,14 +1,832 @@
 {
-"mom_patience": {"lines": [["NARR", 0.7, "What if moms had a patience bar? Watch what empties it."], ["HERO", 0.6, "Mom, where's my other sock?"], ["NARR", 0.55, "Muddy shoes on the clean floor. Minus twenty."], ["HERO", 0.55, "Five more minutes, please?"], ["NARR", 0.75, "Her bar hit three percent."], ["NARR", 0.6, "Then her own phone buzzed. Work again."], ["HERO", 0.5, "Mom... are you okay?"], ["NARR", 0.6, "One hug. Patience fully restored."]], "sfx": {"1": "buzz", "2": "buzz", "3": "buzz", "4": "alarm", "5": "buzz", "7": "chime"}, "beat": 0.5},
-"friend_xp": {"lines": [["NARR", 0.7, "What if your friends had levels? The quiet one will shock you."], ["FRIEND", 0.85, "Bro, I'm your best friend! Level ninety-nine!"], ["NARR", 0.55, "He always showed up for the parties."], ["NARR", 0.6, "Then the hero got sick."], ["FRIEND", 0.4, "Can't come, bro. Kinda busy."], ["NARR", 0.6, "But someone knocked on the door."], ["QUIET", 0.45, "Hey. I brought you soup."], ["NARR", 0.6, "Real level: max. He never said a word."]], "sfx": {"1": "chime", "4": "glitch", "6": "chime", "7": "chime"}, "beat": 0.5},
-"dad_achievement": {"lines": [["NARR", 0.7, "What if dads unlocked achievements? Wait for the hidden one."], ["NARR", 0.6, "Achievement: fixed everything with tape."], ["DAD", 0.7, "Who touched the thermostat?"], ["NARR", 0.55, "Achievement: dad joke, level ten."], ["HERO", 0.5, "Dad, you never buy anything for yourself."], ["DAD", 0.4, "I'm good, son. I don't need anything."], ["NARR", 0.7, "Hidden achievement unlocked."], ["NARR", 0.6, "Gave everything. Asked for nothing."]], "sfx": {"1": "chime", "2": "chime", "3": "chime", "6": "chime", "7": "chime"}, "beat": 0.5},
-"sister_annoyed": {"lines": [["NARR", 0.7, "What if your sister had an annoyed bar? Wait till it hits one hundred."], ["HERO", 0.75, "Hey! Are you busy? What about now?"], ["NARR", 0.55, "He stole her favorite hoodie. Plus thirty."], ["NARR", 0.6, "He ate her last cookie. Plus forty."], ["HERO", 0.6, "So, I kinda broke your phone."], ["NARR", 0.8, "One hundred percent. Run!"], ["NARR", 0.6, "Then a bully laughed at her brother."], ["NARR", 0.7, "Nobody gets to annoy him. Except her."]], "sfx": {"0": "buzz", "1": "buzz", "2": "buzz", "3": "buzz", "4": "glitch", "5": "alarm", "6": "buzz", "7": "chime"}, "beat": 0.45},
-"dog_quest": {"lines": [["NARR", 0.7, "What if your dog had a quest log? The last quest will break you."], ["NARR", 0.65, "Main quest. Defend the house from mailmen."], ["NARR", 0.6, "Side quest. Steal one sock. Legendary loot."], ["HERO", 0.75, "Buddy! That was my last pair!"], ["NARR", 0.5, "But every morning, the same quest came back."], ["NARR", 0.45, "Wait for him. Eight hours. Every day."], ["HERO", 0.8, "Buddy! I'm home!"], ["NARR", 0.6, "Quest complete. His favorite reward was always you."]], "sfx": {"0": "chime", "1": "alarm", "2": "chime", "3": "buzz", "6": "chime", "7": "chime"}, "beat": 0.55},
-"first_date": {"lines": [["NARR", 0.7, "What if first dates had dialogue options? Only one actually works."], ["HERO", 0.65, "Are you a magnet? I feel attracted."], ["NARR", 0.65, "Critical fail. Her interest dropped to ten."], ["HERO", 0.65, "So, I basically own three islands."], ["NARR", 0.7, "Lie detected! One chance left."], ["NARR", 0.55, "Then a hidden option appeared. Be yourself."], ["HERO", 0.45, "Honestly? I'm really nervous."], ["NARR", 0.6, "She smiled. Me too. Best ending unlocked."]], "sfx": {"0": "chime", "2": "buzz", "4": "alarm", "5": "chime", "7": "chime"}, "beat": 0.5},
-"mom_december": {"lines": [["NARR", 0.7, "What if moms had a December stamina bar? Watch who refills it."], ["NARR", 0.6, "Forty presents to wrap. Minus thirty."], ["HERO", 0.75, "Mom! I need a costume by tomorrow!"], ["NARR", 0.6, "She cooked for twelve. Sat down for zero."], ["NARR", 0.65, "One percent left. And she still smiled."], ["NARR", 0.5, "Then he read her gift list. Her own name was missing."], ["HERO", 0.5, "Sit down, Mom. It's your turn."], ["NARR", 0.6, "Stamina restored. Someone finally noticed."]], "sfx": {"0": "buzz", "1": "buzz", "2": "alarm", "3": "buzz", "4": "alarm", "6": "chime", "7": "chime"}, "beat": 0.5},
-"gift_stealth": {"lines": [["NARR", 0.7, "What if parents had stealth mode? Wait for the kid's secret."], ["DAD", 0.5, "Okay. He's asleep. Go, go, go."], ["NARR", 0.6, "Step one. Avoid the squeaky floor."], ["NARR", 0.8, "Noise level, one hundred. Freeze!"], ["DAD", 0.6, "I am just a lamp."], ["NARR", 0.6, "Mission passed. Gifts hidden. Nobody saw a thing."], ["NARR", 0.55, "But the kid was awake. Every single year."], ["HERO", 0.5, "Shh. Don't tell them I know."]], "sfx": {"0": "chime", "2": "buzz", "3": "alarm", "5": "chime", "6": "glitch", "7": "chime"}, "beat": 0.45},
-"social_battery": {"lines": [["NARR", 0.7, "What if introverts had a social battery? Watch who charges it."], ["FRIEND", 0.85, "Bro, you came! Meet all forty of my friends!"], ["NARR", 0.6, "Small talk. Minus twenty."], ["NARR", 0.65, "Group dancing. Minus fifty."], ["HERO", 0.7, "One percent! Where is the door?"], ["NARR", 0.55, "He hid in the kitchen. Someone was already there."], ["QUIET", 0.45, "Hey. We don't have to talk."], ["NARR", 0.6, "Fully charged. The right friend never drains you."]], "sfx": {"0": "buzz", "2": "buzz", "3": "buzz", "4": "alarm", "6": "chime", "7": "chime"}, "beat": 0.45},
-"friend_subtitles": {"lines": [["NARR", 0.7, "What if friends had real subtitles? The last one hits hard."], ["FRIEND", 0.85, "Bro, I'm five minutes away!"], ["FRIEND", 0.7, "Dude, I will pay you back tomorrow."], ["FRIEND", 0.7, "Her? No, I'm totally over her."], ["HERO", 0.7, "Wow, socks! I love them!"], ["NARR", 0.55, "Then he asked the quiet one, are you okay?"], ["QUIET", 0.4, "Yeah. I'm fine. You can go."], ["NARR", 0.6, "So he stayed. That's what real friends read."]], "sfx": {"0": "chime", "1": "buzz", "2": "buzz", "3": "buzz", "4": "buzz", "6": "glitch", "7": "chime"}, "beat": 0.5, "gaps": {"1": 0.7, "2": 0.7, "3": 0.7, "4": 0.65, "6": 0.95}},
-"brother_nonchalant": {"lines": [["NARR", 0.7, "What if brothers had a nonchalant bar? Watch what breaks it."], ["HERO", 0.4, "Whatever. I don't even care."], ["NARR", 0.6, "Free pizza? He didn't even blink."], ["NARR", 0.7, "Then mom played his old dance video."], ["HERO", 0.85, "Mom! Turn it off! Turn it off!"], ["NARR", 0.5, "But that night, his sister packed her bags."], ["HERO", 0.45, "That's cool. Have fun. I don't care."], ["NARR", 0.6, "Zero percent. He hugged her first."]], "sfx": {"0": "buzz", "1": "chime", "3": "glitch", "4": "alarm", "6": "buzz", "7": "chime"}, "beat": 0.45, "gaps": {"1": 0.4, "2": 0.5, "3": 0.8, "4": 0.6, "6": 0.7}},
-"dad_wallet": {"lines": [["NARR", 0.7, "What if dad's wallet had a health bar? Wait for the final hit."], ["HERO", 0.8, "Dad! Can I get the new console?"], ["NARR", 0.65, "Critical hit. Minus forty."], ["DAD", 0.75, "Who left all the lights on?"], ["NARR", 0.65, "Then mom said, it was on sale. Minus thirty."], ["NARR", 0.5, "He found new boots for himself. He put them back."], ["HERO", 0.5, "Dad, open this one first."], ["NARR", 0.6, "The final hit was a hug. Full health."]], "sfx": {"0": "alarm", "1": "buzz", "2": "glitch", "3": "buzz", "4": "glitch", "6": "chime", "7": "chime"}, "beat": 0.5, "gaps": {"2": 0.45, "3": 0.5, "4": 0.35, "5": 0.5}}
+ "mom_patience": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if moms had a patience bar? Watch what empties it."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Mom, where's my other sock?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Muddy shoes on the clean floor. Minus twenty."
+   ],
+   [
+    "HERO",
+    0.55,
+    "Five more minutes, please?"
+   ],
+   [
+    "NARR",
+    0.75,
+    "Her bar hit three percent."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then her own phone buzzed. Work again."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Mom... are you okay?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "One hug. Patience fully restored."
+   ]
+  ],
+  "sfx": {
+   "1": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "alarm",
+   "5": "buzz",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "friend_xp": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your friends had levels? The quiet one will shock you."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, I'm your best friend! Level ninety-nine!"
+   ],
+   [
+    "NARR",
+    0.55,
+    "He always showed up for the parties."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then the hero got sick."
+   ],
+   [
+    "FRIEND",
+    0.4,
+    "Can't come, bro. Kinda busy."
+   ],
+   [
+    "NARR",
+    0.6,
+    "But someone knocked on the door."
+   ],
+   [
+    "QUIET",
+    0.45,
+    "Hey. I brought you soup."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Real level: max. He never said a word."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "4": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "dad_achievement": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if dads unlocked achievements? Wait for the hidden one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Achievement: fixed everything with tape."
+   ],
+   [
+    "DAD",
+    0.7,
+    "Who touched the thermostat?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Achievement: dad joke, level ten."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Dad, you never buy anything for yourself."
+   ],
+   [
+    "DAD",
+    0.4,
+    "I'm good, son. I don't need anything."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Hidden achievement unlocked."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Gave everything. Asked for nothing."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "chime",
+   "3": "chime",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "sister_annoyed": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your sister had an annoyed bar? Wait till it hits one hundred."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Hey! Are you busy? What about now?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "He stole her favorite hoodie. Plus thirty."
+   ],
+   [
+    "NARR",
+    0.6,
+    "He ate her last cookie. Plus forty."
+   ],
+   [
+    "HERO",
+    0.6,
+    "So, I kinda broke your phone."
+   ],
+   [
+    "NARR",
+    0.8,
+    "One hundred percent. Run!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then a bully laughed at her brother."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Nobody gets to annoy him. Except her."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "1": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "glitch",
+   "5": "alarm",
+   "6": "buzz",
+   "7": "chime"
+  },
+  "beat": 0.45
+ },
+ "dog_quest": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your dog had a quest log? The last quest will break you."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Main quest. Defend the house from mailmen."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Side quest. Steal one sock. Legendary loot."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Buddy! That was my last pair!"
+   ],
+   [
+    "NARR",
+    0.5,
+    "But every morning, the same quest came back."
+   ],
+   [
+    "NARR",
+    0.45,
+    "Wait for him. Eight hours. Every day."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Buddy! I'm home!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Quest complete. His favorite reward was always you."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "1": "alarm",
+   "2": "chime",
+   "3": "buzz",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.55
+ },
+ "first_date": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if first dates had dialogue options? Only one actually works."
+   ],
+   [
+    "HERO",
+    0.65,
+    "Are you a magnet? I feel attracted."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Critical fail. Her interest dropped to ten."
+   ],
+   [
+    "HERO",
+    0.65,
+    "So, I basically own three islands."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Lie detected! One chance left."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Then a hidden option appeared. Be yourself."
+   ],
+   [
+    "HERO",
+    0.45,
+    "Honestly? I'm really nervous."
+   ],
+   [
+    "NARR",
+    0.6,
+    "She smiled. Me too. Best ending unlocked."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "buzz",
+   "4": "alarm",
+   "5": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "mom_december": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if moms had a December stamina bar? Watch who refills it."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Forty presents to wrap. Minus thirty."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Mom! I need a costume by tomorrow!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "She cooked for twelve. Sat down for zero."
+   ],
+   [
+    "NARR",
+    0.65,
+    "One percent left. And she still smiled."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then he read her gift list. Her own name was missing."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Sit down, Mom. It's your turn."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Stamina restored. Someone finally noticed."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "1": "buzz",
+   "2": "alarm",
+   "3": "buzz",
+   "4": "alarm",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "gift_stealth": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if parents had stealth mode? Wait for the kid's secret."
+   ],
+   [
+    "DAD",
+    0.5,
+    "Okay. He's asleep. Go, go, go."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Step one. Avoid the squeaky floor."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Noise level, one hundred. Freeze!"
+   ],
+   [
+    "DAD",
+    0.6,
+    "I am just a lamp."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Mission passed. Gifts hidden. Nobody saw a thing."
+   ],
+   [
+    "NARR",
+    0.55,
+    "But the kid was awake. Every single year."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Shh. Don't tell them I know."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "buzz",
+   "3": "alarm",
+   "5": "chime",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.45
+ },
+ "social_battery": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if introverts had a social battery? Watch who charges it."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, you came! Meet all forty of my friends!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Small talk. Minus twenty."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Group dancing. Minus fifty."
+   ],
+   [
+    "HERO",
+    0.7,
+    "One percent! Where is the door?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "He hid in the kitchen. Someone was already there."
+   ],
+   [
+    "QUIET",
+    0.45,
+    "Hey. We don't have to talk."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Fully charged. The right friend never drains you."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "alarm",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.45
+ },
+ "friend_subtitles": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if friends had real subtitles? The last one hits hard."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, I'm five minutes away!"
+   ],
+   [
+    "FRIEND",
+    0.7,
+    "Dude, I will pay you back tomorrow."
+   ],
+   [
+    "FRIEND",
+    0.7,
+    "Her? No, I'm totally over her."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Wow, socks! I love them!"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Then he asked the quiet one, are you okay?"
+   ],
+   [
+    "QUIET",
+    0.4,
+    "Yeah. I'm fine. You can go."
+   ],
+   [
+    "NARR",
+    0.6,
+    "So he stayed. That's what real friends read."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "1": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "buzz",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "1": 0.7,
+   "2": 0.7,
+   "3": 0.7,
+   "4": 0.65,
+   "6": 0.95
+  }
+ },
+ "brother_nonchalant": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if brothers had a nonchalant bar? Watch what breaks it."
+   ],
+   [
+    "HERO",
+    0.4,
+    "Whatever. I don't even care."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Free pizza? He didn't even blink."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Then mom played his old dance video."
+   ],
+   [
+    "HERO",
+    0.85,
+    "Mom! Turn it off! Turn it off!"
+   ],
+   [
+    "NARR",
+    0.5,
+    "But that night, his sister packed her bags."
+   ],
+   [
+    "HERO",
+    0.45,
+    "That's cool. Have fun. I don't care."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Zero percent. He hugged her first."
+   ]
+  ],
+  "sfx": {
+   "0": "buzz",
+   "1": "chime",
+   "3": "glitch",
+   "4": "alarm",
+   "6": "buzz",
+   "7": "chime"
+  },
+  "beat": 0.45,
+  "gaps": {
+   "1": 0.4,
+   "2": 0.5,
+   "3": 0.8,
+   "4": 0.6,
+   "6": 0.7
+  }
+ },
+ "dad_wallet": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if dad's wallet had a health bar? Wait for the final hit."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Dad! Can I get the new console?"
+   ],
+   [
+    "NARR",
+    0.65,
+    "Critical hit. Minus forty."
+   ],
+   [
+    "DAD",
+    0.75,
+    "Who left all the lights on?"
+   ],
+   [
+    "NARR",
+    0.65,
+    "Then mom said, it was on sale. Minus thirty."
+   ],
+   [
+    "NARR",
+    0.5,
+    "He found new boots for himself. He put them back."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Dad, open this one first."
+   ],
+   [
+    "NARR",
+    0.6,
+    "The final hit was a hug. Full health."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "buzz",
+   "2": "glitch",
+   "3": "buzz",
+   "4": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.45,
+   "3": 0.5,
+   "4": 0.35,
+   "5": 0.5
+  }
+ },
+ "npc_family": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your family were NPCs? Wait for mom's new line."
+   ],
+   [
+    "DAD",
+    0.75,
+    "Close the door! Heating isn't free!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Sister's only line: it wasn't me."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Mom's only line: have you eaten?"
+   ],
+   [
+    "HERO",
+    0.75,
+    "Yes, mom! I ate three times!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "She gave him a full plate anyway."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then he packed his bags for college."
+   ],
+   [
+    "NARR",
+    0.55,
+    "And for the first time, mom got a new line. Text me when you get there."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "buzz",
+   "2": "glitch",
+   "3": "chime",
+   "5": "buzz",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.4,
+   "3": 0.4,
+   "5": 0.4
+  }
+ },
+ "gift_speedrun": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if gift shopping was a speedrun? Wait for the world record."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Ten minutes till closing. Let's go, go, go!"
+   ],
+   [
+    "NARR",
+    0.65,
+    "Gift for mom. Out of stock."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Sister's gift. Wrong size."
+   ],
+   [
+    "HERO",
+    0.85,
+    "Three seconds left! Socks for everyone!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then dad walked in."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Same perfume as every year. Four seconds flat."
+   ],
+   [
+    "NARR",
+    0.6,
+    "And somehow, mom loves it every single time."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "chime",
+   "2": "buzz",
+   "3": "buzz",
+   "4": "alarm",
+   "5": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "5": 0.3
+  }
+ },
+ "her_dad_boss": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if meeting her dad was a boss fight? Wait for the move that wins."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Good evening, sir. Nice to meet you."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Firm handshake. Zero damage."
+   ],
+   [
+    "DAD",
+    0.7,
+    "So. What do you do for a living?"
+   ],
+   [
+    "HERO",
+    0.75,
+    "Umm. I'm between jobs?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Bad answer. The boss healed to full."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then her dog ran straight to him."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Boss defeated. The dog had the final vote."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "2": "buzz",
+   "3": "buzz",
+   "5": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.3
+  }
+ }
 }
