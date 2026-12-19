@@ -133,3 +133,5 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - all.sh: write the whole line with `echo '…' > all.sh`; a bad `sed` left the old vid list in place once and it started rendering old videos.
 - New in specs: GTA wanted `stars()` + police `pol()` vignette and `passed()` MISSION PASSED (vid_wanted_level), `det()` SVG polygraph panel with LIE/LOVE stamp (vid_lie_detector), arcade `slot()` player panels + co-op meter (vid_player_two).
 - Thumb fonts used so far: Fira Sans italic, Bitter, Anton, Archivo Black, Inter, Montserrat, Poppins, Comic Relief, DM Sans. Still unused: Gelasio, Crimson Text, Caladea.
+- The session was cut once mid-render: the render loop AND the `http.server` died (shot3 then fails at once with "done" and 0 frames). Start both with `setsid nohup … < /dev/null & disown`. Resume a half-rendered video with `studio/resume.sh <vid> <first missing frame>` (copy to /home/claude/otl), then `bash enc.sh <vid>` (see `studio/all2.sh`).
+- Keep sleeps while waiting at ≤ 5 min per command.
