@@ -145,3 +145,37 @@ From a research subagent using aggregator sites (not checked against Instagram i
 - "Boss vs New Guy" skit, Dec 9 episode 1.3M views; "In My Hood" animated setup/punchline format from Dec 11 — socialpilot.co TikTok trends (Dec 15).
 - #holidayhaul / last-minute gifts peak Dec 14-22; "December Really Said" 1.8M Reels — socialpilot.co (Dec 14-15).
 - Still no source with share data for "life as a video game" animation.
+
+## 2026-12-19 (day 5 of 10) — Buffer metrics, posts due Dec 15-18, read 08:05 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`): every Facebook post since Dec 16 has failed. Instagram and YouTube are connected.
+Instagram metrics last collected Dec 18 17:41 UTC, so the Dec 18 evening post was only ~4 h old.
+
+| Video | IG views | IG reach | IG avg watch | IG likes / saves | YT views |
+|---|---|---|---|---|---|
+| Dad's Wallet Had a Health Bar (Dec 17) | 312 | 262 | **11.4 s** | 1 / **1 save** | 0 |
+| Her Dad Was a Boss Fight (Dec 18, 4 h old) | 171 | 139 | **10.7 s** | 1 / 0 | 0 |
+| Friends Had Levels (Dec 15) | 456 | 373 | 10.1 s | 3 / 0 | 1 |
+| Brothers Nonchalant Bar (Dec 17) | 247 | 202 | 9.3 s | 2 / 0 | 1 |
+| Parents Stealth Mode (Dec 16) | 157 | 134 | 9.2 s | 0 / 0 | 1 |
+| Friends Had Subtitles (Dec 17) | 206 | 174 | 7.5 s | 1 / 0 | 1 |
+| Family Were NPCs (Dec 18) | 205 | 176 | 7.4 s | 0 / 0 | 0 |
+| Gift Shopping Speedrun (Dec 18) | 126 | 114 | 7.3 s | 0 / 0 | 0 |
+
+- Winners keep the same shape: **one clear game threat on screen (boss HP, wallet HP) + dad + a soft final hit**. Her Dad Boss Fight 10.7 s after only 4 h is the best start of any video so far.
+- Losers of Dec 18: NPC Family and Gift Speedrun (7.3-7.4 s). Both open on a list/menu or timer the viewer must read, not on a person in trouble.
+- Dad's Wallet got the first save of the series. Shares and comments are still 0 everywhere.
+- Day average (avg watch): Dec 16 8.3 s → Dec 17 9.4 s → Dec 18 8.5 s (dragged down by two reading-heavy openings).
+- YouTube: 0-1 views per upload (16:9 regular video, not a Short).
+
+### Changes applied today
+- Every hook opens on a character in visible trouble with one big UI threat already live in frame 1 (wanted stars + police lights; a lie detector spiking; an empty Player 2 slot blinking).
+- Two videos keep DAD as the twist (wanted_level: dad covers for him; player_two: dad and mom's save file since 1998); lie_detector moves the soft hit to MOM.
+- Trend riding: GTA 6 wanted level / "Mission Passed" (GTA 6 out Nov 19), "Why would I deceive you?"-style lie calls at Christmas dinner, couple/"Player 2" content.
+- No reading needed to get the jokes: narrator says every verdict out loud; on-screen text is 2-4 word labels.
+
+### Research notes (2026-12-19)
+From a research subagent, mostly aggregator sites, not checked against Instagram itself:
+- "In this town everybody goes out partying except me" Roblox meme: 36M views in 6 days from Nov 13 — knowyourmeme.com; still #2 on virlo.ai Dec 18 but marked fading.
+- GTA 6 launch memes (Nov 19) — newskarnataka.com; "A girl's version of GTA6" Reels format — blog.mean.ceo (Dec 9).
+- "My Moon My Man" couple montage, rising — thetab.com (Nov 17), virlo.ai.
+- "I feel like I haven't done much this year" recap; "Why would I deceive you?"; "Dear Santa, I'm a size…" — startups.co.uk (Dec 1).

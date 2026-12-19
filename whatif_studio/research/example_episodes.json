@@ -828,5 +828,166 @@
   "gaps": {
    "2": 0.3
   }
+ },
+ "wanted_level": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if sneaking home late gave you a wanted level? Watch who saves him."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Two a.m. One creaky stair. One star."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Okay, okay. Nobody is awake."
+   ],
+   [
+    "NARR",
+    0.7,
+    "The kitchen light turns on. Three stars."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Then Mom's door opens. Five stars!"
+   ],
+   [
+    "DAD",
+    0.6,
+    "Relax. He was with me."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Wanted level gone. Dad was out late too, buying Mom's gift."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Mission passed. Co-op unlocked."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "buzz",
+   "3": "alarm",
+   "4": "alarm",
+   "5": "glitch",
+   "6": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "lie_detector": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if Christmas dinner had a lie detector? The last one got me."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Wow, socks again? I love them!"
+   ],
+   [
+    "DAD",
+    0.6,
+    "I'm not sleeping. I'm resting my eyes."
+   ],
+   [
+    "NARR",
+    0.7,
+    "His sister swore she ate zero cookies. Crumbs everywhere."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Then Mom gave him the last plate."
+   ],
+   [
+    "NARR",
+    0.5,
+    "She said, I'm not hungry."
+   ],
+   [
+    "NARR",
+    0.65,
+    "The detector said lie. Then it changed to love."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Some lies are just love in disguise."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "buzz",
+   "2": "buzz",
+   "3": "buzz",
+   "5": "alarm",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "player_two": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if life had a Player Two button? Wait for the oldest save file."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Press start. Press start. Please press start."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Player Two has joined!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Co-op unlocked. Shared fries. Shared playlist."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Level ten: he meets her parents."
+   ],
+   [
+    "HERO",
+    0.7,
+    "So, sir, any tips for co-op mode?"
+   ],
+   [
+    "DAD",
+    0.6,
+    "Just never quit the game."
+   ],
+   [
+    "NARR",
+    0.65,
+    "His save file: Player Two, since nineteen ninety-eight."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "2": "chime",
+   "3": "chime",
+   "4": "buzz",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5
  }
 }

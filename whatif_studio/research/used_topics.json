@@ -18,5 +18,8 @@
  "dad_wallet",
  "npc_family",
  "gift_speedrun",
- "her_dad_boss"
+ "her_dad_boss",
+ "wanted_level",
+ "lie_detector",
+ "player_two"
 ]

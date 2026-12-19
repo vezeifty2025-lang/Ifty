@@ -126,3 +126,10 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Patch one scene without a full re-render: render only frames from `int(lines[i].s*24)` to N with shot3.mjs into a temp folder, rename them into `fr/` with the frame offset, then `bash enc.sh <vid>` (~5 min instead of 20).
 - Fixed top bars (boss HP, timers): aim the camera `look` y at 2.3 or the bar sits on the faces. Banners that pop late: put them low (`top:770px`) above the caption, not over the cast.
 - New in specs (copy freely): `dlg()` typewriter RPG dialogue box + `tag()` NPC label (vid_npc_family), speedrun `timer()`/`splits()` + `run()` pose (vid_gift_speedrun), centred `boss()` HP bar (vid_her_dad_boss).
+
+## Session notes 2026-12-19
+- Whisper scored "What a sneaking…" 0.96 against "What if…", so gen.py kept a hook that misses "if". Read the line-0 transcript yourself. If "What if" is not heard, `tts/redo_whatif.py` (edit text/ref) retries until whisper hears "what if".
+- Close-ups: the camera needs ~2.5-3.5 units of distance from a face; 1.5 or less fills the frame with one head. 
+- all.sh: write the whole line with `echo '…' > all.sh`; a bad `sed` left the old vid list in place once and it started rendering old videos.
+- New in specs: GTA wanted `stars()` + police `pol()` vignette and `passed()` MISSION PASSED (vid_wanted_level), `det()` SVG polygraph panel with LIE/LOVE stamp (vid_lie_detector), arcade `slot()` player panels + co-op meter (vid_player_two).
+- Thumb fonts used so far: Fira Sans italic, Bitter, Anton, Archivo Black, Inter, Montserrat, Poppins, Comic Relief, DM Sans. Still unused: Gelasio, Crimson Text, Caladea.

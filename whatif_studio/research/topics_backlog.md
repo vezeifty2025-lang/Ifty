@@ -52,3 +52,11 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 41. Life has a FOMO notification ("everyone ___ except me"). / It is mom: the family call is happening without you.
 42. Year-end "Wrapped" stats screen. / 400 of his "on my way" texts went to his best friend. (Dec 27-31)
 43. Relatives at Christmas dinner have one NPC line each. / Grandma's "have you eaten?" is the only one that loops forever. (Dec 24-25)
+
+## Added 2026-12-19
+44. Life has a GTA wanted level. / Dad covers for him: he was out late buying Mom's gift. (USED: wanted_level)
+45. Christmas dinner has a lie detector. / Mom's "I'm not hungry" reads LIE, then LOVE. (USED: lie_detector)
+46. Life has a Player 2 join screen. / Her dad's save file: Player 2 since 1998. (USED: player_two)
+47. Holidays have a server lobby. / The match can't start: dad is holding your slot until your flight lands. (Dec 22-24)
+48. The year ends with a stats screen. / Hidden stat: "times Mom checked you were asleep: 365". (Dec 27-31)
+49. Gifts drop with rarity. / Dad's gift is grey "common" until your drawing drops as "Mythic". (Dec 24-25)
