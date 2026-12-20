@@ -135,3 +135,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Thumb fonts used so far: Fira Sans italic, Bitter, Anton, Archivo Black, Inter, Montserrat, Poppins, Comic Relief, DM Sans. Still unused: Gelasio, Crimson Text, Caladea.
 - The session was cut once mid-render: the render loop AND the `http.server` died (shot3 then fails at once with "done" and 0 frames). Start both with `setsid nohup … < /dev/null & disown`. Resume a half-rendered video with `studio/resume.sh <vid> <first missing frame>` (copy to /home/claude/otl), then `bash enc.sh <vid>` (see `studio/all2.sh`).
 - Keep sleeps while waiting at ≤ 5 min per command.
+
+## Session notes 2026-12-20
+- The working copy may already exist at /home/claude/ifty (not sparse): `git fetch --depth 1 origin && git reset --hard origin/main` instead of re-cloning.
+- `fake.py` and `st.sh` now use the real line count (9-line scripts were cut at line 8 before).
+- DAD and TEACH share ref v10_1; BOSS and QUIET share v10_4. Never let two characters with the same ref talk in one video (relatives video: one uncle speaks).
+- Whisper misheard "marks"→"march", "seat"→"seed", "combo"→"cobbo", "grades"→"grace": avoid short words that sound like other words in the last line; re-check with chk.py (small.en) every time.
+- Table scenes (KIT + FEAST): hero ry 0.75 / dad ry -0.75 (not ±1.3) so their faces turn to the camera.
+- Thumb fonts used: + Gelasio, Caladea, Liberation Sans Narrow italic. Keep thumb text ASCII (curly quotes and "·" garbled in Gelasio). Emoji on the end card question render as outlines: prefer ❤️/🎄/💘 that showed in colour.
+- New in specs: `qte()` button + shrinking ring (vid_crush_qte), `lobby()` 5-slot party panel + KICK PLAYER? dialog (vid_home_lobby), projectile question `shotQ()` + shield ring (vid_relative_damage).
