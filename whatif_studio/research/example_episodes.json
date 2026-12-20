@@ -989,5 +989,177 @@
    "7": "chime"
   },
   "beat": 0.5
+ },
+ "relative_damage": {
+  "beat": 0.5,
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if relatives' questions did real damage? Wait for who saves him."
+   ],
+   [
+    "BOSS",
+    0.75,
+    "So, still single?"
+   ],
+   [
+    "BOSS",
+    0.8,
+    "And what about your grades?"
+   ],
+   [
+    "NARR",
+    0.8,
+    "Critical hit! Ten HP left."
+   ],
+   [
+    "BOSS",
+    0.8,
+    "When will you get a real job?"
+   ],
+   [
+    "DAD",
+    0.6,
+    "Enough. I'm proud of my son."
+   ],
+   [
+    "NARR",
+    0.75,
+    "Dad shield! Full HP."
+   ],
+   [
+    "BOSS",
+    0.75,
+    "So, when are you losing that belly?"
+   ],
+   [
+    "NARR",
+    0.75,
+    "Critical hit on Dad. Now it's the son's turn."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "buzz",
+   "2": "buzz",
+   "3": "glitch",
+   "5": "chime",
+   "6": "chime",
+   "7": "buzz",
+   "8": "chime"
+  }
+ },
+ "home_lobby": {
+  "beat": 0.5,
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if Christmas at home was a game lobby? Wait for player five."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Mom ready. Sister ready. Dog very ready."
+   ],
+   [
+    "NARR",
+    0.55,
+    "One slot is empty. He's still at work."
+   ],
+   [
+    "HERO",
+    0.5,
+    "Start without me. I'll join next year."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Kick player?"
+   ],
+   [
+    "DAD",
+    0.55,
+    "No. We wait for my son."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Then the door opens. Player five has joined!"
+   ],
+   [
+    "HERO",
+    0.8,
+    "Surprise! I took the last flight."
+   ],
+   [
+    "NARR",
+    0.65,
+    "The match begins. Dad never gave up on him."
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "chime",
+   "2": "buzz",
+   "4": "alarm",
+   "5": "glitch",
+   "6": "chime",
+   "8": "chime"
+  }
+ },
+ "crush_qte": {
+  "beat": 0.5,
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if your crush was a quick-time event? Wait for who presses first."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Press X to say hi. Three seconds."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Hi! I mean hello! I mean, nice shoes?"
+   ],
+   [
+    "NARR",
+    0.75,
+    "Failed! Try again."
+   ],
+   [
+    "FRIEND",
+    0.8,
+    "Bro, just press it!"
+   ],
+   [
+    "HERO",
+    0.65,
+    "Okay. Here I go..."
+   ],
+   [
+    "NARR",
+    0.8,
+    "But she pressed X first."
+   ],
+   [
+    "NARR",
+    0.7,
+    "She asks him out for coffee. Level complete!"
+   ]
+  ],
+  "sfx": {
+   "0": "alarm",
+   "1": "alarm",
+   "3": "buzz",
+   "4": "glitch",
+   "6": "chime",
+   "7": "chime"
+  }
  }
 }

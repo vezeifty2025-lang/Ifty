@@ -179,3 +179,37 @@ From a research subagent, mostly aggregator sites, not checked against Instagram
 - GTA 6 launch memes (Nov 19) — newskarnataka.com; "A girl's version of GTA6" Reels format — blog.mean.ceo (Dec 9).
 - "My Moon My Man" couple montage, rising — thetab.com (Nov 17), virlo.ai.
 - "I feel like I haven't done much this year" recap; "Why would I deceive you?"; "Dear Santa, I'm a size…" — startups.co.uk (Dec 1).
+
+## 2026-12-20 (day 6 of 10) — Buffer metrics, posts due Dec 17-19, read 07:57 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`, 5th day): every Facebook post fails until the user reconnects ITZ Dynorix AI in Buffer. Instagram and YouTube are connected.
+Instagram metrics last collected Dec 19 16:42 UTC (Dec 19 evening post was only ~3 h old).
+
+| Video | IG views | IG reach | IG avg watch | IG likes / saves | YT views |
+|---|---|---|---|---|---|
+| Dad's Wallet Had a Health Bar (Dec 17) | 312 | 262 | **11.4 s** | 1 / 1 | 4 |
+| Her Dad Was a Boss Fight (Dec 18) | 182 | 149 | **10.3 s** | 1 / 0 | 0 |
+| Brothers Nonchalant Bar (Dec 17) | 247 | 202 | 9.3 s | 2 / 0 | 0 |
+| Wanted Level (Dec 19) | 209 | 175 | **9.1 s** | **2** / 0 | 0 |
+| Christmas Lie Detector (Dec 19) | 139 | 114 | 8.7 s | 0 / 0 | 0 |
+| Player 2 Button (Dec 19, ~3 h old) | 107 | 89 | 7.6 s | 0 / 0 | 0 |
+| Friends Had Subtitles (Dec 17) | 206 | 174 | 7.5 s | 1 / 0 | 1 |
+| Family Were NPCs (Dec 18) | 206 | 177 | 7.4 s | 0 / 0 | 0 |
+| Gift Shopping Speedrun (Dec 18) | 128 | 116 | 7.2 s | 0 / 0 | 5 |
+
+- Best of Dec 19: **Wanted Level** (9.1 s, 2 likes, best engagement rate 1.14 %): one big game threat (stars + police lights) in frame 1, family chase, dad twist. Same winning shape as Dad's Wallet / Her Dad Boss.
+- Weakest: Player 2 (7.6 s) opens on an empty lobby/menu (a reading screen); Lie Detector (8.7 s) opens on a panel the viewer has to read.
+- Day average avg watch: Dec 17 9.4 s → Dec 18 8.3 s → Dec 19 8.5 s. Shares and comments are still 0 on every post; reach per post 90-260 (non-follower reach, no snowball yet).
+- YouTube: 0-5 views per upload (16:9 regular video, not a Short).
+
+### Changes applied today
+- Every hook = a person in trouble + one big, readable threat (HP bar about to be hit, a QTE ring shrinking, an empty "P5" slot blinking), no list to read.
+- 2 of 3 videos keep DAD as the twist (relatives: dad blocks the hit, then takes one; lobby: dad refuses to kick his son's slot).
+- Trend riding: going home for the holidays ("Driving Home for Christmas"), relatives' questions at holiday dinners, quick-time-event / button-prompt gamer meme for the crush video.
+- Damage numbers and labels are 2-4 words; the narrator says every verdict out loud.
+
+### Research notes (2026-12-20)
+From a research subagent, marketing-blog sources, not checked against Instagram itself:
+- "December Really Said…" chaos overlay ~1.8M Reels, peaking — socialpilot.co/blog/instagram-reels-trends.
+- Year-end Wrapped recaps (Spotify / ChatGPT Wrapped) — buzzincontent.com (Dec 2026).
+- Going home for the holidays ("Driving Home for Christmas" rising, "Rockin' Around the Christmas Tree" ~2M Reels) — socialpilot.co.
+- "In My Hood" animated meme and "Losing Our Baby Faces Together" then-vs-now — socialpilot.co/fr/blog/tiktok-trends.

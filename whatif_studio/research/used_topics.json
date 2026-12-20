@@ -21,5 +21,8 @@
  "her_dad_boss",
  "wanted_level",
  "lie_detector",
- "player_two"
+ "player_two",
+ "relative_damage",
+ "home_lobby",
+ "crush_qte"
 ]

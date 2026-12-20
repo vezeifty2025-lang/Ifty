@@ -60,3 +60,11 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 47. Holidays have a server lobby. / The match can't start: dad is holding your slot until your flight lands. (Dec 22-24)
 48. The year ends with a stats screen. / Hidden stat: "times Mom checked you were asleep: 365". (Dec 27-31)
 49. Gifts drop with rarity. / Dad's gift is grey "common" until your drawing drops as "Mythic". (Dec 24-25)
+
+## Added 2026-12-20
+50. Relatives' questions deal damage. / Dad blocks "real job?", then takes "that belly?" himself. (USED: relative_damage)
+51. Christmas at home is a game lobby. / Dad refuses to kick P5; the son walks in with a suitcase. (USED: home_lobby)
+52. Talking to your crush is a quick-time event. / She presses X first. (USED: crush_qte)
+53. New Year resolutions have a cooldown. / "Gym" goes on a 365-day cooldown by Jan 3. (Dec 30-Jan 2)
+54. Winter break has a loading bar stuck at 99 %. / It hits 100 % the night before school. (Jan 1-4)
+55. Dads have patch notes. / v2027: fixed nothing, thermostat still admin-only. (any day)
