@@ -144,3 +144,11 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Table scenes (KIT + FEAST): hero ry 0.75 / dad ry -0.75 (not ±1.3) so their faces turn to the camera.
 - Thumb fonts used: + Gelasio, Caladea, Liberation Sans Narrow italic. Keep thumb text ASCII (curly quotes and "·" garbled in Gelasio). Emoji on the end card question render as outlines: prefer ❤️/🎄/💘 that showed in colour.
 - New in specs: `qte()` button + shrinking ring (vid_crush_qte), `lobby()` 5-slot party panel + KICK PLAYER? dialog (vid_home_lobby), projectile question `shotQ()` + shield ring (vid_relative_damage).
+
+## Session notes 2026-12-21
+- Facebook still `isDisconnected: true` (6th day); FB posts are still created.
+- A raw `<div class="pop" style="left:…">` has no translate(-50%) (only `pop()` adds it): long labels run off the right edge. Use `left:70px;transform:none` or the `pop()` helper.
+- `read A B < file` fails when the file has no trailing newline: pass patch frame numbers literally.
+- Camera rule of thumb in this engine: a single standing character needs ~4.5-5.5 units of camera distance (look y ~2.0); 3 units already fills the frame with the head and puts it under the top HUD.
+- Thumb fonts used: + Crimson Text (mom_remember), Gillius ADF (dad_dialogue), Carlito italic (friend_streak).
+- New in specs: GTA-style `gta()` notification (vid_mom_remember), radial reply `wheel()` + `msg()` text bubble + drafts panel (vid_dad_dialogue), streak `hud()` with countdown timer (vid_friend_streak).
