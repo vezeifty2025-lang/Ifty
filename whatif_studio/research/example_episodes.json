@@ -1161,5 +1161,161 @@
    "6": "chime",
    "7": "chime"
   }
+ },
+ "mom_remember": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if life had GTA popups? Mom remembers everything. Wait for the last one."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Mom, I did all the dishes!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Mud on her clean floor. Mom will remember that."
+   ],
+   [
+    "HERO",
+    0.5,
+    "I'll call you later, Mom."
+   ],
+   [
+    "NARR",
+    0.5,
+    "He never called. Years later, he came home."
+   ],
+   [
+    "NARR",
+    0.6,
+    "She cooked his favourite food from age seven."
+   ],
+   [
+    "HERO",
+    0.45,
+    "Mom... you never forgot?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Now he calls her daily. Mom will remember that."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "3": "buzz",
+   "5": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "dad_dialogue": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if dads texted with a dialogue wheel? Only three options. Wait for the last one."
+   ],
+   [
+    "HERO",
+    0.85,
+    "Dad! I got the job!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Options: okay, K, or thumbs up. He picks thumbs up."
+   ],
+   [
+    "HERO",
+    0.45,
+    "I miss you, Dad."
+   ],
+   [
+    "NARR",
+    0.55,
+    "He picks... K."
+   ],
+   [
+    "NARR",
+    0.6,
+    "But his drafts say: so proud of you. I miss you too."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Then the doorbell rings."
+   ],
+   [
+    "DAD",
+    0.5,
+    "Okay. I came to say it in person."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "4": "buzz",
+   "5": "glitch",
+   "6": "chime"
+  },
+  "beat": 0.5
+ },
+ "friend_streak": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if best friends had a daily streak? Day ninety nine. Then he stops replying."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro! Day one hundred tonight! Let's go!"
+   ],
+   [
+    "NARR",
+    0.5,
+    "But he was having the worst week of his life."
+   ],
+   [
+    "FRIEND",
+    0.6,
+    "Bro? You there?"
+   ],
+   [
+    "NARR",
+    0.65,
+    "Streak ends in ten seconds."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Then someone knocks on the door."
+   ],
+   [
+    "FRIEND",
+    0.5,
+    "Your streak is safe. I showed up for you."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Day one hundred. Best reward yet."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "3": "buzz",
+   "4": "alarm",
+   "5": "chime",
+   "7": "chime"
+  },
+  "beat": 0.5
  }
 }

@@ -213,3 +213,41 @@ From a research subagent, marketing-blog sources, not checked against Instagram 
 - Year-end Wrapped recaps (Spotify / ChatGPT Wrapped) — buzzincontent.com (Dec 2026).
 - Going home for the holidays ("Driving Home for Christmas" rising, "Rockin' Around the Christmas Tree" ~2M Reels) — socialpilot.co.
 - "In My Hood" animated meme and "Losing Our Baby Faces Together" then-vs-now — socialpilot.co/fr/blog/tiktok-trends.
+
+## 2026-12-21 (day 7 of 10) — Buffer metrics, posts due Dec 17-20, read 07:58 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`, 6th day): Facebook posts keep failing until the user reconnects ITZ Dynorix AI in Buffer.
+Instagram metrics last collected Dec 20 15:42 UTC (Dec 20 evening post was only ~2 h old then).
+
+| Video | IG views | IG reach | IG avg watch | IG likes / comments / shares / saves | YT views |
+|---|---|---|---|---|---|
+| Dad's Wallet Had a Health Bar (Dec 17) | 312 | 262 | **11.4 s** | 1 / 0 / 0 / 1 | 4 |
+| Christmas Game Lobby (Dec 20, ~2 h old) | 9 | 4 | 11.1 s (too early) | 0 / 0 / 0 / 0 | 0 |
+| Her Dad Was a Boss Fight (Dec 18) | 182 | 149 | **10.3 s** | 1 / 0 / 0 / 0 | 0 |
+| Brothers Nonchalant Bar (Dec 17) | 247 | 202 | 9.3 s | 2 / 0 / 0 / 0 | 0 |
+| Wanted Level (Dec 19) | 210 | 176 | 9.0 s | 2 / 0 / 0 / 0 | 0 |
+| Crush Quick-Time Event (Dec 20) | **224** | 191 | 8.7 s | **2** / 0 / 0 / 0 | 0 |
+| Christmas Lie Detector (Dec 19) | 142 | 116 | 8.6 s | 0 / 0 / 0 / 0 | 0 |
+| Player 2 Button (Dec 19) | 121 | 103 | 7.8 s | 0 / **1** / **1** / 0 | 0 |
+| Friends Had Subtitles (Dec 17) | 206 | 174 | 7.5 s | 1 / 0 / 0 / 0 | 1 |
+| Family Were NPCs (Dec 18) | 206 | 177 | 7.4 s | 0 / 0 / 0 / 0 | 0 |
+| Gift Shopping Speedrun (Dec 18) | 128 | 116 | 7.2 s | 0 / 0 / 0 / 0 | 5 |
+| Relatives' Questions Did Damage (Dec 20) | 192 | 170 | **5.7 s (worst ever)** | 1 / 0 / 0 / 0 | 0 |
+
+- **First share and first comment of the series**: Player 2 Button (couple/"send this to your Player 2" trigger). Low watch time but the only post people passed on.
+- Crush QTE: best views of Dec 20 (224) and 2 likes; 8.7 s.
+- **Relatives' Damage 5.7 s is the worst ever**: opens on a crowded dinner table with a projectile question to read; many characters, no single face in trouble in frame 1.
+- Day average avg watch: Dec 18 8.3 s → Dec 19 8.5 s → Dec 20 7.2 s (pulled down by Relatives; lobby still too early to judge).
+- YouTube: 0 views on all Dec 19-20 uploads (16:9 regular videos do not enter the Shorts feed).
+
+### Changes applied today
+- One face, one threat in frame 1, close camera: mom staring at mud with a GTA "Mom will remember that." popup; dad holding his phone with a reply wheel (OK / K / 👍) spinning; hero in bed with a 🔥99 streak timer counting down.
+- Two of three videos keep DAD/MOM as the soft final hit (dad drives 4 hours to say it in person; mom cooks his age-7 favourite food). One friend video with a shareable "send this to your best friend" trigger (like Player 2, the only shared post).
+- Trend riding: GTA 6 "Lucia would appreciate it" popup meme (now "Mom will remember that"), GTA 6 "silent Jason" one-word replies (dad's OK/K/👍 wheel), Fortnite Winterfest / daily-login streaks (friendship streak).
+- Every UI label is 1-4 words; the narrator reads every verdict out loud.
+
+### Research notes (2026-12-21)
+From a research subagent, trend-aggregator and game-news sites, not checked against Instagram itself:
+- GTA 6 memes after the Nov 19 launch: "Lucia would appreciate it" pink popup over chores, "Silent Jason" one-word replies, "nobody leaves Chapter 1" — t-j.ru/gta-6-main-memes (Dec 8, single source).
+- "In this town everybody ___ except me" animated format still #2 on virlo.ai/trends/2026-12 (Dec 20).
+- Fortnite Winterfest 2026 (Dec 17-Jan 8) daily presents — notebookcheck.net (Dec 17); Roblox "Giftsplosion" (Dec 17-31) — progameguides.com (Dec 17).
+- "December really said…" (~1.8M Reels) and "Driving Home for Christmas" rising — socialpilot.co/blog/instagram-reels-trends (Dec 14).

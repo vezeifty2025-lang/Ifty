@@ -68,3 +68,12 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 53. New Year resolutions have a cooldown. / "Gym" goes on a 365-day cooldown by Jan 3. (Dec 30-Jan 2)
 54. Winter break has a loading bar stuck at 99 %. / It hits 100 % the night before school. (Jan 1-4)
 55. Dads have patch notes. / v2027: fixed nothing, thermostat still admin-only. (any day)
+
+## Added 2026-12-21
+56. Life has GTA popups: "Mom will remember that." / She remembered his age-7 favourite food. (USED: mom_remember)
+57. Dads text with a dialogue wheel (OK / K / 👍). / Drafts: "so proud of you"; he drives 4 hours to say it. (USED: dad_dialogue)
+58. Best friends have a daily streak. / He doesn't reply on day 99; the friend shows up with pizza. (USED: friend_streak)
+59. Winter break is GTA "Chapter 1" you never leave. / Chapter 2 "Moving out" is locked: mom holds the padlock. (Dec 22-31)
+60. "In this house everybody gets legendary loot except me." / Dad's old console drops as Mythic. (Dec 24-26)
+61. Going home has loading-screen tips. / Last tip: "Mom has been at the window since 6 AM". (Dec 22-24)
+62. Secret Santa is a random-gift drop. / The random player is your crush; she knitted the scarf. (Dec 22-25)

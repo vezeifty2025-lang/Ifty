@@ -24,5 +24,8 @@
  "player_two",
  "relative_damage",
  "home_lobby",
- "crush_qte"
+ "crush_qte",
+ "mom_remember",
+ "dad_dialogue",
+ "friend_streak"
 ]
