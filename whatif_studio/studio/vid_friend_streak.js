@@ -56,13 +56,13 @@ export const lines = [
   (S, W) => { // knock knock, timer frozen at 1
     bed(S, W, 'shocked'); const { C, lerp, shot, seg } = W; C.hero.head.rotation.y = -0.5; C.hero.head.rotation.x = 0.05; C.hero.body.rotation.x = 0.05;
     shot([lerp(0.8, 1.1, S.k), 2.6, 0.5], [3.3, 1.85, -3.7], undefined, 0.004);
-    S.h += vig('rgba(255,0,40,.25)') + hud(S, 99, { timer: 1 }) + `<div class="pop" style="left:66%;top:560px;background:rgba(30,25,70,.92);font-size:72px;opacity:${seg(S.lt, 0.1, 0.3)}">🚪 KNOCK KNOCK</div>`;
+    S.h += vig('rgba(255,0,40,.25)') + hud(S, 99, { timer: 1 }) + `<div class="pop" style="left:70px;top:560px;transform:none;background:rgba(30,25,70,.92);font-size:72px;opacity:${seg(S.lt, 0.1, 0.3)}">🚪 KNOCK KNOCK</div>`;
   },
   (S, W) => { // friend with pizza: streak protected
     const { C, place, only, idle, lerp, shot, seg, PIZZA } = W; only('BED'); W.bloom.strength = 0.15; W.night(0.55);
     place(C.friend, -1.4, -1.2, 0.6); idle(C.friend, S.t, 1); PIZZA.visible = true;
     S.mood = { friend: 'love' };
-    shot([lerp(-0.4, -0.1, S.k), 2.4, lerp(4.8, 4.4, S.k)], [-1.4, 1.6, -1.2]);
+    shot([lerp(-0.4, -0.1, S.k), 2.6, lerp(4.6, 4.2, S.k)], [-1.4, 2.45, -1.2]);
     const p = seg(S.lt, 0.9, 1.2);
     S.h += vig('rgba(0,220,140,.3)') + hud(S, 99, { timer: 1 }).replace('⏱ 00:01', p > 0 ? '🛡️ SAVED' : '⏱ 00:01') + W.banner('🛡️ STREAK PROTECTED', p, '#3dff9a').replace('style="', 'style="top:770px;');
   },
