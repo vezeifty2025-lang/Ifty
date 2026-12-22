@@ -161,3 +161,4 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - `tts/redo2.py vid:idx …` regenerates single lines and checks them with whisper small.en (line 0 must start with "what if"). Whisper misheard "knits"→"needs", "where is my bed"→"guide", "Walking speed"→"Walk in speed": rewrote those lines.
 - Thumb fonts used: + Anonymous Pro (home_tips), Bitstream Charter italic (mom_inventory), Cardo (secret_santa).
 - New in specs: loading bar with tips `load()` (vid_home_tips), 4x4 inventory grid + weight bar `inv()` (vid_mom_inventory), rarity loot `card()` common/rare/legendary with flip-in (vid_secret_santa).
+- The session was cut again mid-render of video 3 (container restart at frame 379): `resume.sh secret_santa 378` + `enc.sh` finished it in ~9 min. Upload each video as soon as it is encoded, so a cut never costs an already-finished slot.
