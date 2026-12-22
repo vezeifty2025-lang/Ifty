@@ -152,3 +152,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Camera rule of thumb in this engine: a single standing character needs ~4.5-5.5 units of camera distance (look y ~2.0); 3 units already fills the frame with the head and puts it under the top HUD.
 - Thumb fonts used: + Crimson Text (mom_remember), Gillius ADF (dad_dialogue), Carlito italic (friend_streak).
 - New in specs: GTA-style `gta()` notification (vid_mom_remember), radial reply `wheel()` + `msg()` text bubble + drafts panel (vid_dad_dialogue), streak `hud()` with countdown timer (vid_friend_streak).
+
+## Session notes 2026-12-22
+- Facebook still `isDisconnected: true` (7th day); FB posts are still created.
+- Specs can build their own props: `import { clay, mesh, rbox, glow } from './engine.js'` and `import { THREE, scene, C } from './world.js'` at the top of the spec; add a Group to `scene` or a character's `body`, and set its `.visible` yourself in EVERY line/endScene (decoReset does not know it). Examples: food-tub tower on the hero's back + floor pile (vid_mom_inventory), scarf + loot beam (vid_secret_santa), storage boxes on the bed (vid_home_tips).
+- OFF set: the hero at z -1.4 hides behind a desk monitor; put him at z 0.7 and keep the camera z ≤ 5.7 (camera beyond ~6 sits behind the room's front wall and shows a blank wall).
+- Thumb title over faces: the hook frame is the thumbnail, so put the title at `top:auto;bottom:150px` when the cast's heads are in the top half.
+- `tts/redo2.py vid:idx …` regenerates single lines and checks them with whisper small.en (line 0 must start with "what if"). Whisper misheard "knits"→"needs", "where is my bed"→"guide", "Walking speed"→"Walk in speed": rewrote those lines.
+- Thumb fonts used: + Anonymous Pro (home_tips), Bitstream Charter italic (mom_inventory), Cardo (secret_santa).
+- New in specs: loading bar with tips `load()` (vid_home_tips), 4x4 inventory grid + weight bar `inv()` (vid_mom_inventory), rarity loot `card()` common/rare/legendary with flip-in (vid_secret_santa).

@@ -1317,5 +1317,158 @@
    "7": "chime"
   },
   "beat": 0.5
+ },
+ "home_tips": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if going home had loading screen tips? Wait for the last one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Tip one: Mom will ask if you are eating."
+   ],
+   [
+    "HERO",
+    0.75,
+    "I'm literally eating right now!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Tip two: your old room is now storage."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Wait! Where did my bed go?"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Stuck at ninety nine. Flight delayed."
+   ],
+   [
+    "NARR",
+    0.45,
+    "Last tip: Dad has been at the door since six in the morning."
+   ],
+   [
+    "DAD",
+    0.55,
+    "There he is. Your room is ready, son."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "3": "chime",
+   "5": "buzz",
+   "6": "chime"
+  },
+  "beat": 0.5
+ },
+ "mom_inventory": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if leaving Mom's house had a weight limit? She always wins."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Mom, I only need one bag."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Plus twelve boxes of food. Weight: ninety percent."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Over encumbered. Speed: grandpa."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Mom, I can't even move!"
+   ],
+   [
+    "NARR",
+    0.7,
+    "So she adds one more box. Inventory full."
+   ],
+   [
+    "NARR",
+    0.55,
+    "One week later, the inventory is empty."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Mom? Can you send more?"
+   ]
+  ],
+  "sfx": {
+   "2": "chime",
+   "3": "alarm",
+   "5": "buzz",
+   "6": "glitch"
+  },
+  "beat": 0.5
+ },
+ "secret_santa": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if Secret Santa was a loot drop? The last one is legendary."
+   ],
+   [
+    "HERO",
+    0.65,
+    "Common socks. Again?"
+   ],
+   [
+    "FRIEND",
+    0.8,
+    "I got a rare mug! Let's go!"
+   ],
+   [
+    "NARR",
+    0.55,
+    "One gift left. No name on it."
+   ],
+   [
+    "NARR",
+    0.8,
+    "Legendary drop. A hand knitted scarf."
+   ],
+   [
+    "HERO",
+    0.7,
+    "A scarf? Who makes a scarf for Secret Santa?"
+   ],
+   [
+    "NARR",
+    0.55,
+    "She does. It took her three weeks, and she picked his name on purpose."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro. That was never random."
+   ]
+  ],
+  "sfx": {
+   "1": "buzz",
+   "2": "chime",
+   "4": "chime",
+   "6": "chime"
+  },
+  "beat": 0.5
  }
 }

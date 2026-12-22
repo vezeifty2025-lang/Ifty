@@ -43,7 +43,7 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 34. Family dinner has a mute-player button. / Dad mutes everyone and misses "dessert's ready".
 35. Group trip has a matchmaking lobby. / The one who planned it disconnects.
 36. Work meetings have a skip-cutscene button. / You spawn as project lead.
-37. Grandma's house has an inventory weight limit. / Over-encumbered by leftovers, she adds one more box.
+37. Grandma's house has an inventory weight limit. / Over-encumbered by leftovers, she adds one more box. (USED as mom: mom_inventory)
 
 ## Added 2026-12-18
 38. Family are NPCs with one line each. / Mom gets a new line when he leaves for college. (USED: npc_family)
@@ -75,5 +75,10 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 58. Best friends have a daily streak. / He doesn't reply on day 99; the friend shows up with pizza. (USED: friend_streak)
 59. Winter break is GTA "Chapter 1" you never leave. / Chapter 2 "Moving out" is locked: mom holds the padlock. (Dec 22-31)
 60. "In this house everybody gets legendary loot except me." / Dad's old console drops as Mythic. (Dec 24-26)
-61. Going home has loading-screen tips. / Last tip: "Mom has been at the window since 6 AM". (Dec 22-24)
-62. Secret Santa is a random-gift drop. / The random player is your crush; she knitted the scarf. (Dec 22-25)
+61. Going home has loading-screen tips. / Last tip: "Mom has been at the window since 6 AM". (Dec 22-24) (USED: home_tips, dad at the door)
+62. Secret Santa is a random-gift drop. / The random player is your crush; she knitted the scarf. (Dec 22-25) (USED: secret_santa)
+
+## Added 2026-12-22
+63. "In this house everyone gets a day off except Mom." / Christmas morning: everyone cooks, she gets the day off. (Dec 24-26)
+64. GTA "I'm not leaving chapter 1": he never leaves the holidays at home; mom quietly unpacks his suitcase. (Dec 26-31)
+65. Life has a "Wrapped" year recap for dads. / Top song: the one you played in his car at age 6. (Dec 27-31)

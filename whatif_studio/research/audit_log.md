@@ -251,3 +251,37 @@ From a research subagent, trend-aggregator and game-news sites, not checked agai
 - "In this town everybody ___ except me" animated format still #2 on virlo.ai/trends/2026-12 (Dec 20).
 - Fortnite Winterfest 2026 (Dec 17-Jan 8) daily presents — notebookcheck.net (Dec 17); Roblox "Giftsplosion" (Dec 17-31) — progameguides.com (Dec 17).
 - "December really said…" (~1.8M Reels) and "Driving Home for Christmas" rising — socialpilot.co/blog/instagram-reels-trends (Dec 14).
+
+## 2026-12-22 (day 8 of 10) — Buffer metrics, posts due Dec 19-21, read 08:05 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`, 7th day): every Facebook post since Dec 16 failed with "Buffer has lost authorization". The user must reconnect ITZ Dynorix AI in Buffer.
+
+| Video | IG views | IG reach | IG avg watch | IG likes / comments / shares | YT views |
+|---|---|---|---|---|---|
+| Wanted Level (Dec 19) | 210 | 176 | **9.0 s** | 2 / 0 / 0 | 0 |
+| Crush Quick-Time Event (Dec 20) | **227** | 193 | 8.7 s | **2** / 0 / 0 | 0 |
+| Christmas Lie Detector (Dec 19) | 142 | 116 | 8.6 s | 0 / 0 / 0 | 0 |
+| Dad Dialogue Wheel (Dec 21) | 140 | 118 | 8.0 s | 0 / 0 / 0 | 0 |
+| Player 2 Button (Dec 19) | 121 | 103 | 7.8 s | 0 / **1** / **1** | 0 |
+| Friend Streak (Dec 21, newest) | 95 | 71 | 7.2 s | 1 / 0 / 0 | 0 |
+| Mom GTA Popups (Dec 21) | 187 | 164 | 5.7 s | 1 / 0 / 0 | 1 |
+| Relatives' Questions Did Damage (Dec 20) | 195 | 172 | 5.6 s | 1 / 0 / 0 | 0 |
+| Christmas Game Lobby (Dec 20) | 30 | 25 | **3.6 s (worst)** | 0 / 0 / 0 | 7 |
+
+- Winners: one clear game threat + a chase/tension (Wanted Level 9.0 s) and a crush (QTE 227 views, 2 likes). Dialogue wheel (dad) held 8.0 s.
+- Losers: Christmas Lobby (3.6 s, 30 views) and Mom GTA Popups (5.7 s): both open on a calm scene with a text-heavy panel; the "threat" needs reading.
+- Day average IG avg watch: Dec 19 8.5 s → Dec 20 6.0 s → Dec 21 7.0 s. Views per post flat at ~100-230: reach comes from non-followers, no breakout yet.
+- YouTube: almost 0 views (16:9 regular videos stay out of the Shorts feed).
+
+### Changes applied today
+- Frame 1 shows the problem with a big moving element, not a text panel: a filling LOADING bar (home_tips), a wobbling tower of food boxes with a flashing 98% weight bar (mom_inventory), a glowing legendary loot beam (secret_santa).
+- Hooks promise a payoff ("Wait for the last one", "She always wins", "The last one is legendary").
+- One crush video (the strongest topic family) and one funny mom video with a loop ending ("Can you send more?") to push rewatches.
+- Short UI labels (1-4 words), the narrator reads every key label.
+
+### Research notes (2026-12-22)
+From a research subagent (trend aggregators, not checked on Instagram itself):
+- "In this town everyone ___ except me" format still running, now with a GTA 6 variant — virlo.ai/trends/2026-12 (fetched Dec 21) + socialpilot.co/blog/tiktok-trends (Dec 1-10).
+- GTA 6 "I'm not leaving chapter 3" stalling meme — cut.pro (Dec 10, single source); GTA 6 phone-while-driving memes — dexerto.com (Nov 19).
+- Roblox 2026 Replay: Brookhaven, Steal An Egg, 99 Nights in the Forest; "Scary Shawarma Kiosk" searches — alvinology.com (Dec 18, single source).
+- Christmas formats: Elf on the Shelf, "Report to the North Pole for Work" — virlo.ai + socialpilot.co.
+- Nothing dated this week found for Secret Santa / going home; picked from the backlog (#61, #62, #37 adapted) for Christmas week timing.
