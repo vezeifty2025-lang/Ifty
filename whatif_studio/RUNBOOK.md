@@ -162,3 +162,14 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Thumb fonts used: + Anonymous Pro (home_tips), Bitstream Charter italic (mom_inventory), Cardo (secret_santa).
 - New in specs: loading bar with tips `load()` (vid_home_tips), 4x4 inventory grid + weight bar `inv()` (vid_mom_inventory), rarity loot `card()` common/rare/legendary with flip-in (vid_secret_santa).
 - The session was cut again mid-render of video 3 (container restart at frame 379): `resume.sh secret_santa 378` + `enc.sh` finished it in ~9 min. Upload each video as soon as it is encoded, so a cut never costs an already-finished slot.
+
+## Session notes 2026-12-23
+- Facebook: Buffer now REFUSES new posts to the disconnected page ("This channel is disconnected", HTTP 400), so no FB posts were created. Only YT + IG went out until the user reconnects ITZ Dynorix AI.
+- The container restarted mid-render again (frame 349 of video 1): `resume.sh` + `enc.sh` via all2.sh finished it. Restart `http.server` first.
+- Own 3D props in a spec: a glowing spawn beam (`BEAM`, torus rings + additive cylinder). Keep the cylinder opacity ≤ 0.05 or it washes out faces standing inside it.
+- Kitchen scenes look hazy with the default bloom: set `W.bloom.strength = 0.2` there.
+- A dark "paused" overlay with `backdrop-filter:grayscale` killed the neon look: use a light purple tint (alpha ≤ 0.2) and night(≥0.8) instead.
+- hpBar takes 0-100, not 0-1.
+- Whisper heard "Dad... I'm hungry" as "that I'm hungry": rewrote to "Hey Dad, I'm hungry." "I only know" → "I only note": use "I just know".
+- Thumb fonts used: + Lora (mom_respawn), FreeSans bold oblique (dad_combo), DejaVu Serif Condensed (crush_pause).
+- New in specs: GAME OVER + respawn ring `gameOver()` and lives counter (vid_mom_respawn), fighting-game `combo()` counter with draining timer (vid_dad_combo), PAUSED badge + `pmenu()` pause menu + phone chat panel + crossed-out drafts (vid_crush_pause).

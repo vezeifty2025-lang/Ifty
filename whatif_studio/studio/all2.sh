@@ -1,2 +1,2 @@
-cd /home/claude/otl && ./resume.sh lie_detector 144 && (cd v3 && bash enc.sh lie_detector > lie_detector/enc.log 2>&1)
-cd /home/claude/otl/v3 && ./render.sh player_two && bash enc.sh player_two > player_two/enc.log 2>&1; touch ALLDONE
+cd /home/claude/otl && ./resume.sh mom_respawn 349 && (cd v3 && bash enc.sh mom_respawn > mom_respawn/enc.log 2>&1)
+cd /home/claude/otl/v3 && for v in dad_combo crush_pause; do ./render.sh $v; bash enc.sh $v > $v/enc.log 2>&1; done; touch ALLDONE
