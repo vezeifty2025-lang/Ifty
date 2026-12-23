@@ -285,3 +285,34 @@ From a research subagent (trend aggregators, not checked on Instagram itself):
 - Roblox 2026 Replay: Brookhaven, Steal An Egg, 99 Nights in the Forest; "Scary Shawarma Kiosk" searches — alvinology.com (Dec 18, single source).
 - Christmas formats: Elf on the Shelf, "Report to the North Pole for Work" — virlo.ai + socialpilot.co.
 - Nothing dated this week found for Secret Santa / going home; picked from the backlog (#61, #62, #37 adapted) for Christmas week timing.
+
+## 2026-12-23 (day 9 of 10) — Buffer metrics, posts due Dec 20-22, read 08:10 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`, 8th day): every Facebook post since Dec 16 failed ("Buffer has lost authorization"). The user must reconnect ITZ Dynorix AI in Buffer.
+
+| Video | IG views | IG reach | IG avg watch | IG likes | YT views |
+|---|---|---|---|---|---|
+| Crush Quick-Time Event (Dec 20) | **227** | 193 | **8.7 s** | **2** | 0 |
+| Going Home Loading Tips (Dec 22) | 153 | 125 | 8.5 s | 1 | 2 |
+| Mom's House Weight Limit (Dec 22) | 118 | 101 | 8.0 s | 0 | 0 |
+| Dad Dialogue Wheel (Dec 21) | 141 | 119 | 7.9 s | 0 | 3 |
+| Friend Streak (Dec 21) | 119 | 105 | 7.1 s | 1 | 1 |
+| Mom GTA Popups (Dec 21) | 187 | 164 | 5.7 s | 1 | 1 |
+| Relatives' Damage (Dec 20) | 195 | 172 | 5.6 s | 1 | 0 |
+| Christmas Game Lobby (Dec 20) | 30 | 25 | 3.6 s | 0 | 7 |
+| Secret Santa Loot (Dec 22, newest) | no data yet | | | | 1 |
+
+- Comments and shares: 0 on every post in this window (the only share so far was Player 2, Dec 19).
+- Day average IG avg watch: Dec 20 6.0 s → Dec 21 6.9 s → **Dec 22 8.3 s** (best day). Yesterday's change (a big moving element in frame 1 + a payoff promise in the hook) worked.
+- Winners: crush (QTE still #1 in views and likes) and "going home / mom" with a moving bar in frame 1. Losers stay the text-panel openers.
+- YouTube: still ~0-7 views (16:9 regular videos are not pushed in the Shorts feed).
+
+### Changes applied today
+- Keep frame 1 big and moving: GAME OVER + spinning respawn ring (mom_respawn), giant combo counter with draining timer (dad_combo), full-screen PAUSED with her text on the phone (crush_pause).
+- One crush video (strongest family), one emotional mom video, one funny dad video, each with a hook promise ("Watch where Mom put his", "Wait for the last hit", "Watch what he picks").
+- Share lines name one person: mom / dad / "the friend who overthinks".
+
+### Research notes (2026-12-23)
+From two research subagents (trend aggregators; search snippets only, not checked on Instagram itself):
+- Year-end recap / "I feel like I haven't done much this year" format and New Year resolution jokes (punch cards, "rebrand" backlash) — startups.co.uk/news/social-media-trends-december-2026, aol.com.
+- "Earth is a game with no respawn" gaming-life meme — digg.com/gaming; IRL loading screens — knowyourmeme.com.
+- Instagram ranks on sends per reach (Mosseri, via searchenginejournal.com): put one specific person in the share line.

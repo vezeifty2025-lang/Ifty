@@ -1470,5 +1470,164 @@
    "6": "chime"
   },
   "beat": 0.5
+ },
+ "mom_respawn": {
+  "lines": [
+   [
+    "NARR",
+    0.75,
+    "What if life had respawn points? Watch where Mom put his."
+   ],
+   [
+    "HERO",
+    0.75,
+    "I'm moving out! New city, new life!"
+   ],
+   [
+    "NARR",
+    0.7,
+    "Day one. He burnt his dinner. Game over."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Respawning at Mom's kitchen. Hot food ready."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Wait, how am I back here again?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Lost his job. Game over. Respawn: Mom's kitchen."
+   ],
+   [
+    "NARR",
+    0.45,
+    "Twist: she set his spawn point the day he was born."
+   ],
+   [
+    "HERO",
+    0.55,
+    "Thanks, Mom. I'm home."
+   ]
+  ],
+  "sfx": {
+   "2": "buzz",
+   "3": "chime",
+   "5": "buzz",
+   "6": "chime"
+  },
+  "beat": 0.5
+ },
+ "dad_combo": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if Dad jokes had a combo meter? Wait for the last hit."
+   ],
+   [
+    "DAD",
+    0.7,
+    "I'm reading a book on glue. I can't put it down."
+   ],
+   [
+    "NARR",
+    0.75,
+    "Combo times two! The family takes damage."
+   ],
+   [
+    "DAD",
+    0.75,
+    "I just know twenty five letters. I don't know Y."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Dad, stop! I'm at one HP!"
+   ],
+   [
+    "NARR",
+    0.8,
+    "Combo times ten! Then Dad goes quiet."
+   ],
+   [
+    "NARR",
+    0.55,
+    "The combo is about to drop."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Hey Dad, I'm hungry."
+   ],
+   [
+    "DAD",
+    0.85,
+    "Hi hungry, I'm Dad!"
+   ]
+  ],
+  "sfx": {
+   "2": "chime",
+   "3": "chime",
+   "5": "alarm",
+   "6": "glitch",
+   "8": "chime"
+  },
+  "beat": 0.5
+ },
+ "crush_pause": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if life had a pause menu? Watch what he picks."
+   ],
+   [
+    "NARR",
+    0.7,
+    "She texted him: Are you free on New Year's Eve?"
+   ],
+   [
+    "HERO",
+    0.85,
+    "Pause! Pause the game!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Options: act cool, send forty emojis, or run."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Option four: pretend I'm asleep."
+   ],
+   [
+    "NARR",
+    0.7,
+    "Two hundred replies later, the game is still paused."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Twist: she has a pause menu too. She's been typing for an hour."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, just say yes!"
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "glitch",
+   "5": "alarm",
+   "6": "chime"
+  },
+  "beat": 0.5
  }
 }
