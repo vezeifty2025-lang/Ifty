@@ -316,3 +316,36 @@ From two research subagents (trend aggregators; search snippets only, not checke
 - Year-end recap / "I feel like I haven't done much this year" format and New Year resolution jokes (punch cards, "rebrand" backlash) — startups.co.uk/news/social-media-trends-december-2026, aol.com.
 - "Earth is a game with no respawn" gaming-life meme — digg.com/gaming; IRL loading screens — knowyourmeme.com.
 - Instagram ranks on sends per reach (Mosseri, via searchenginejournal.com): put one specific person in the share line.
+
+## 2026-12-24 (day 10 of 10, last audit) — Buffer metrics, posts due Dec 21-23, read 08:00 Dhaka
+**Facebook is still disconnected in Buffer** (`isDisconnected: true`, 9th day): no Facebook posts can be created. The user must reconnect ITZ Dynorix AI in Buffer.
+
+| Video | IG views | IG reach | IG avg watch | IG likes | YT views |
+|---|---|---|---|---|---|
+| Dad Joke Combo Meter (Dec 23) | 154 | 130 | **9.0 s (best so far)** | 0 | 2 |
+| Going Home Loading Tips (Dec 22) | 155 | 126 | 8.5 s | 1 | 2 |
+| Secret Santa Loot (Dec 22) | 124 | 98 | 8.2 s | 0 | 1 |
+| Mom's House Weight Limit (Dec 22) | 119 | 103 | 7.9 s | 0 | 0 |
+| Dad Dialogue Wheel (Dec 21) | 141 | 119 | 7.9 s | 0 | 3 |
+| Friend Streak (Dec 21) | 119 | 105 | 7.1 s | 1 | 1 |
+| Mom Respawn Points (Dec 23) | 135 | 119 | 5.9 s | 0 | 2 (1 like) |
+| Mom GTA Popups (Dec 21) | 187 | 164 | 5.8 s | 1 | 1 |
+| Crush Pause Menu (Dec 23, newest) | no data yet | | | | 2 |
+
+- Comments and shares: 0 on every post in this window.
+- Day average IG avg watch: Dec 21 6.9 s → Dec 22 8.2 s → Dec 23 7.5 s (dad combo up, mom respawn down).
+- Winner: Dad Joke Combo (9.0 s): real jokes the viewer reads + a counter that keeps rising. Funny dad beats sad mom on watch time.
+- Loser: Mom Respawn (5.9 s): opened on a dark, red GAME OVER with a sad hero; the emotional mom opener lost viewers in the first seconds (same pattern as GTA Popups 5.8 s).
+- 10-day summary: avg watch rose from ~6 s (Dec 15-16) to 8-9 s; views stay ~120-230 per reel (no breakout, 0 shares). YouTube 16:9 regular videos stay at 0-7 views.
+
+### Changes applied today
+- Brighter, happier openers: the emotional mom video opens on a bright, glowing login calendar with a pulsing golden DAY 365 box (not a dark game-over).
+- Counters that keep rising on screen (battle pass tier 0→100, days offline 12→300, miles left 9→0.2), like the combo meter that won.
+- One funny dad (strongest today), one emotional mom, one crush twist with a loopable ending.
+
+### Research notes (2026-12-24)
+From a research subagent (trend aggregators, snippets only; not checked on Instagram itself):
+- "In this town everybody ___ except me" still December's top TikTok format — virlo.ai/trends/2026-12 (Dec 23 snapshot).
+- Fortnite Winterfest (Dec 17 - Jan 8) daily-login presents — fortnite.com/news/fortnite-winterfest-2026 (Dec 17) → "login rewards" topic.
+- GTA 6 taking over family time (dads playing alone) — cybernews.com/tech/gta-6-taking-over (Nov 18) → "Dad claims the battle pass reward" twist.
+- "I feel like I haven't done much this year" and "Dear Santa" formats — startups.co.uk/news/social-media-trends-december-2026 (Dec 1).

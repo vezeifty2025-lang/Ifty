@@ -1629,5 +1629,166 @@
    "6": "chime"
   },
   "beat": 0.5
+ },
+ "mom_login": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if Mom had login rewards? Wait for the last one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Day one. He calls Mom. Reward: a cookie."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Hello Mom! Yes, I ate. Gotta go!"
+   ],
+   [
+    "NARR",
+    0.65,
+    "Day ten. Reward: a scarf in the mail."
+   ],
+   [
+    "NARR",
+    0.75,
+    "Then he got busy. Login missed."
+   ],
+   [
+    "HERO",
+    0.55,
+    "Wait, how long has it been?"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Three hundred days. Her box never closed."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Twist: she saved every reward for him."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Merry Christmas, Mom. I'm home."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "3": "chime",
+   "4": "buzz",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "dad_battlepass": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if chores had a battle pass? Watch who claims the reward."
+   ],
+   [
+    "DAD",
+    0.7,
+    "Free tier gets you socks. Premium gets you a new console!"
+   ],
+   [
+    "HERO",
+    0.85,
+    "Let's go! Dishes done! Tier ten!"
+   ],
+   [
+    "NARR",
+    0.7,
+    "Trash, tier thirty. Laundry, tier sixty."
+   ],
+   [
+    "HERO",
+    0.75,
+    "I washed the car! Tier one hundred!"
+   ],
+   [
+    "NARR",
+    0.55,
+    "Reward unlocked, but the box is open."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Twist: Dad has been playing it all week."
+   ],
+   [
+    "DAD",
+    0.8,
+    "Son, you are carrying this family!"
+   ]
+  ],
+  "sfx": {
+   "2": "chime",
+   "3": "chime",
+   "4": "alarm",
+   "5": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "crush_travel": {
+  "lines": [
+   [
+    "NARR",
+    0.8,
+    "What if life had fast travel? Watch where he lands."
+   ],
+   [
+    "NARR",
+    0.65,
+    "She texted him: Come to my New Year party?"
+   ],
+   [
+    "HERO",
+    0.85,
+    "Fast travel! Right now!"
+   ],
+   [
+    "NARR",
+    0.7,
+    "Error. You can't fast travel while Mom is nearby."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Fine. I'll walk. It's only ten miles."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Snow. Traffic. A dog chased him for a mile."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Twist: the party was next door the whole time."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "Bro, she is your neighbor!"
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "glitch",
+   "3": "buzz",
+   "5": "alarm",
+   "6": "chime"
+  },
+  "beat": 0.5
  }
 }

@@ -173,3 +173,11 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Whisper heard "Dad... I'm hungry" as "that I'm hungry": rewrote to "Hey Dad, I'm hungry." "I only know" → "I only note": use "I just know".
 - Thumb fonts used: + Lora (mom_respawn), FreeSans bold oblique (dad_combo), DejaVu Serif Condensed (crush_pause).
 - New in specs: GAME OVER + respawn ring `gameOver()` and lives counter (vid_mom_respawn), fighting-game `combo()` counter with draining timer (vid_dad_combo), PAUSED badge + `pmenu()` pause menu + phone chat panel + crossed-out drafts (vid_crush_pause).
+
+## Session notes 2026-12-24 (last audit day)
+- Audit period ended (Dec 14-24). From Dec 25: skip step 2, keep 3 videos/day. Facebook still `isDisconnected: true` (9th day): only YT + IG.
+- HOME/OFF cameras: keep camera z ≤ 5.6 (6.4 showed only the orange front wall). To fit a top HUD over a standing cast, move the cast back to z -2 and aim look y 2.5-2.6 instead of pulling the camera back.
+- Compact full-width top bar (battle-pass track, ~170 px tall at top 60) leaves faces free with look y ≥ 2.5.
+- Whisper heard "Hi Mom" as "I'm out", "Free tier gets socks" as "sucks": use "Hello Mom", "gets you socks". redo2.py fixed both in 1-2 tries.
+- Thumb fonts used: + Open Sans (mom_login), Roboto (dad_battlepass), Liberation Serif (crush_travel). Still unused: GFS Baskerville, Source Sans 3, Inter Display.
+- New in specs: login calendar `cal()` + flip reward `card()` (vid_mom_login), battle-pass track `pass()` + own 3D controller PAD / open BOX / TV light (vid_dad_battlepass), `map()` with fast-travel button, `errBox()`, portal `ring()` (vid_crush_travel).
