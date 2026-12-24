@@ -181,3 +181,4 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Whisper heard "Hi Mom" as "I'm out", "Free tier gets socks" as "sucks": use "Hello Mom", "gets you socks". redo2.py fixed both in 1-2 tries.
 - Thumb fonts used: + Open Sans (mom_login), Roboto (dad_battlepass), Liberation Serif (crush_travel). Still unused: GFS Baskerville, Source Sans 3, Inter Display.
 - New in specs: login calendar `cal()` + flip reward `card()` (vid_mom_login), battle-pass track `pass()` + own 3D controller PAD / open BOX / TV light (vid_dad_battlepass), `map()` with fast-travel button, `errBox()`, portal `ring()` (vid_crush_travel).
+- An own 3D prop placed off-screen "behind the camera" must really be behind it: the TV at z 3.6 sat in front of the end-scene camera (z 4.0) and the whole end card went black. Check the end-card still too. Patched only frames 515-567 and re-encoded.
