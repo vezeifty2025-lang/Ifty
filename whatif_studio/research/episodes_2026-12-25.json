@@ -1,0 +1,178 @@
+{
+ "dad_patch": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if dads got patch notes? Wait for the hidden fix."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Dad's Christmas update is live."
+   ],
+   [
+    "DAD",
+    0.7,
+    "Thermostat? Still admin only."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Dad jokes: buffed. Again."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Hey Dad, you fell asleep during the movie again!"
+   ],
+   [
+    "DAD",
+    0.6,
+    "Known bug. Not fixing it."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then one line, hidden at the bottom."
+   ],
+   [
+    "DAD",
+    0.45,
+    "Fixed: forgot to say I'm proud of you."
+   ],
+   [
+    "HERO",
+    0.65,
+    "Okay... that's the best update ever."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "buzz",
+   "3": "chime",
+   "5": "buzz",
+   "7": "glitch",
+   "8": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.4,
+   "3": 0.5
+  }
+ },
+ "mom_dayoff": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if moms had a days-off counter? Watch it move."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Twenty years. Zero days off."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Mom, have you seen my charger?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "She found it. Then cooked. Then cleaned."
+   ],
+   [
+    "DAD",
+    0.6,
+    "Honey, what's for Christmas lunch?"
+   ],
+   [
+    "NARR",
+    0.5,
+    "The counter did not move. Not once."
+   ],
+   [
+    "HERO",
+    0.75,
+    "This year, we're cooking. You sit down."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Twenty years later... one day off."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Merry Christmas, Mom. You get to rest."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "3": "buzz",
+   "4": "buzz",
+   "6": "alarm",
+   "7": "chime"
+  },
+  "beat": 0.5
+ },
+ "friend_secrets": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if friends had a secrets counter? Wait for his number."
+   ],
+   [
+    "HERO",
+    0.65,
+    "Don't tell anyone I cried at that movie."
+   ],
+   [
+    "FRIEND",
+    0.6,
+    "Locked. 999."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Every one he kept was his best friend's."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Wait. How many of yours do I have?"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Zero. He never tells his own."
+   ],
+   [
+    "HERO",
+    0.6,
+    "So tell me one. I'll keep it."
+   ],
+   [
+    "FRIEND",
+    0.45,
+    "I hate spending Christmas alone."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Then you're having Christmas with us."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "chime",
+   "5": "buzz",
+   "7": "glitch",
+   "8": "chime"
+  },
+  "beat": 0.5
+ }
+}

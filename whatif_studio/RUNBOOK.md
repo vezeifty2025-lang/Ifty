@@ -182,3 +182,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Thumb fonts used: + Open Sans (mom_login), Roboto (dad_battlepass), Liberation Serif (crush_travel). Still unused: GFS Baskerville, Source Sans 3, Inter Display.
 - New in specs: login calendar `cal()` + flip reward `card()` (vid_mom_login), battle-pass track `pass()` + own 3D controller PAD / open BOX / TV light (vid_dad_battlepass), `map()` with fast-travel button, `errBox()`, portal `ring()` (vid_crush_travel).
 - An own 3D prop placed off-screen "behind the camera" must really be behind it: the TV at z 3.6 sat in front of the end-scene camera (z 4.0) and the whole end card went black. Check the end-card still too. Patched only frames 515-567 and re-encoded.
+
+## Session notes 2026-12-25 (first day after the audit)
+- Facebook still `isDisconnected: true` (10th day): only YT + IG. A quick IG metrics glance still helps: battle pass (funny dad) 18 s avg watch early, mom login 6.4 s, crush pause 6.0 s, dad combo 8.7 s. Funny dad keeps winning.
+- The default `hero` has a white round toy head (no hair): that is the design, not a missing texture.
+- Voices took only ~11 min for 27 lines; whisper again heard "Dad, you…" as "that you" (use "Hey Dad, …") and "Your turn to rest" as "Your tend" (use "You get to rest").
+- Captions show the episodes.json text: after the voice is made you can change a line's text to digits ("Locked. 999.") without regenerating the wav.
+- PARK bench (seated) cameras: look y 2.3 and camera distance ≥ 4 (look y 1.9 put the heads under the top HUD, distance 3 filled the frame with heads).
+- Thumb fonts used: + Source Sans 3 (dad_patch), GFS Baskerville (mom_dayoff), Inter Display (friend_secrets). Still unused: Lora was used; try Merriweather/Oswald if installed (check fc-list).
+- New in specs: `notes()` patch-notes window with BUFF/NERF/BUG tags + glitching HIDDEN FIX row (vid_dad_patch), flipping `days()` counter + `tick()` task checklist (vid_mom_dayoff), `vault()` secrets counter + `files()` owner list (vid_friend_secrets).

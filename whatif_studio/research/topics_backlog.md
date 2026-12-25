@@ -82,3 +82,10 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 63. "In this house everyone gets a day off except Mom." / Christmas morning: everyone cooks, she gets the day off. (Dec 24-26)
 64. GTA "I'm not leaving chapter 1": he never leaves the holidays at home; mom quietly unpacks his suitcase. (Dec 26-31)
 65. Life has a "Wrapped" year recap for dads. / Top song: the one you played in his car at age 6. (Dec 27-31)
+
+## Added 2026-12-25
+66. Dads get patch notes. / Hidden fix at the bottom: "said I'm proud of you". (USED: dad_patch)
+67. Moms have a days-off counter. / 20 years at 0; on Christmas the family cooks and it flips to 1. (USED: mom_dayoff, from #63)
+68. Best friends have a secrets-kept counter. / 999, all his friend's; his own 0, until "I hate spending Christmas alone". (USED: friend_secrets, from #25)
+69. "Reverting to my 15-year-old self at home": a second save file predicts every holiday move, then it happens. (Dec 26-31, trend dailydot Dec 21)
+70. Life is all side quests. / The main quest was calling home. (any day, Dazed "side quest" trend)
