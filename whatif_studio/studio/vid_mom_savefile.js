@@ -45,8 +45,8 @@ export const lines = [
     const { C, place, idle, lerp, shot } = W; const a = S.k;
     if (a < 0.3) { bed(S, W); place(C.hero, B + 0.6, -1.6, 0.1); idle(C.hero, S.t, 1); C.hero.armL.sh.rotation.set(0, 0, -2.9); C.hero.armR.sh.rotation.set(0, 0, 2.9); S.mood = { hero: 'neutral' }; S.after = () => { W.C.hero.eyes?.forEach?.(e => e.scale.y = 0.15); };
       shot([B + 0.6, 2.7, 4.6], [B + 0.6, 2.3, -1.6]); S.h += W.chip('😴 WOKE UP: 2:00 PM', { left: 70, top: 70, col: '#7d3cff' }); }
-    else if (a < 0.62) { kit(S, W); place(C.hero, K - 0.6, -3.5, 2.9); idle(C.hero, S.t, 1); C.hero.armR.sh.rotation.set(-1.5, 0, 0.2); C.hero.armR.el.rotation.x = -0.3; S.mood = { hero: 'happy' };
-      shot([K - 0.6, 2.8, -0.8], [K - 0.6, 2.2, -3.8]); S.h += W.chip('🧊 FRIDGE RAID +1', { left: 70, top: 70, col: '#00e0ff' }); }
+    else if (a < 0.62) { kit(S, W); place(C.hero, K - 0.6, -3.3, 0.2); idle(C.hero, S.t, 1); C.hero.armR.sh.rotation.set(0, 0, 2.5); C.hero.armR.el.rotation.x = -0.3; S.mood = { hero: 'happy' };
+      shot([K - 0.4, 2.8, 1.4], [K - 0.6, 2.3, -3.3]); S.h += W.chip('🧊 FRIDGE RAID +1', { left: 70, top: 70, col: '#00e0ff' }); }
     else { home(S, W, 0); place(C.hero, H + 2.05, -2.95, 0, { seated: true }); idle(C.hero, S.t, 1); S.mood = { hero: 'smug' };
       shot([H + lerp(1.4, 1.7, S.k), 2.6, lerp(4.4, 4.0, S.k)], [H + 2.0, 2.1, -2.9]); S.h += W.chip('🛋 COUCH MODE', { left: 70, top: 70, col: '#ff2bd6' }); }
     S.h += `<div style="position:absolute;right:70px;top:70px;padding:10px 30px;border-radius:999px;background:#ffd23f;font:bold 56px ${F};color:#3a0a6a;box-shadow:0 0 40px #ffd23f">🔁 LOOP x${a < 0.3 ? 1 : a < 0.62 ? 2 : 3}</div>`;
