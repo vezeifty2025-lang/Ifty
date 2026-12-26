@@ -89,3 +89,11 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 68. Best friends have a secrets-kept counter. / 999, all his friend's; his own 0, until "I hate spending Christmas alone". (USED: friend_secrets, from #25)
 69. "Reverting to my 15-year-old self at home": a second save file predicts every holiday move, then it happens. (Dec 26-31, trend dailydot Dec 21)
 70. Life is all side quests. / The main quest was calling home. (any day, Dazed "side quest" trend)
+
+## Added 2026-12-26
+71. Leftovers have durability. / Everything breaks by day six except Dad's turkey: Mom makes him a new one every night. (USED: dad_leftovers)
+72. Going home loads your age-15 save file. / Mom's save file: she kept his room the same every day. (USED: mom_savefile, from #69)
+73. Best friends get a Wrapped. / 400 "on my way" texts from bed; top stat: showed up when it mattered, every time. (USED: friend_wrapped, from #42)
+74. "In this house everybody ___ except me" (virlo Dec 25: still Rising, Roblox-style story version peaking). / Everybody gets New Year plans except Dad: his plan is the family. (Dec 27-31)
+75. Christmas-to-New-Year loading screen stuck at 99 % ("no one knows what day it is"). / It finishes and the back-to-work boss spawns. (Dec 27-Jan 2)
+76. New Year resolutions as a quest log with a cooldown. / Best friend completes "gym" for you by gifting a membership. (Dec 30-Jan 2)

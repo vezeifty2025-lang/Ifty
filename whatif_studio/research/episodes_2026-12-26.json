@@ -1,0 +1,176 @@
+{
+ "dad_leftovers": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if leftovers had durability? Wait for Dad's turkey."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Day one. The fridge is full."
+   ],
+   [
+    "HERO",
+    0.8,
+    "Mom's pie is already at 10%!"
+   ],
+   [
+    "DAD",
+    0.7,
+    "Nobody touch my turkey."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Day six. Everything else is gone."
+   ],
+   [
+    "NARR",
+    0.6,
+    "But Dad's turkey is still at 100."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Because Mom makes him a new one every night."
+   ],
+   [
+    "DAD",
+    0.8,
+    "So that's why it never breaks!"
+   ],
+   [
+    "HERO",
+    0.7,
+    "Wow. Mom is the real legendary item."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "2": "alarm",
+   "3": "buzz",
+   "5": "chime",
+   "6": "glitch",
+   "8": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.3,
+   "5": 0.3
+  }
+ },
+ "mom_savefile": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if going home loaded your old save file? Wait for Mom's."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Save file loaded. Age 15."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Hey Mom, what are we eating tonight?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Sleep till two. Fridge. Couch. Repeat."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Why does this feel so good?"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then he opens Mom's save file."
+   ],
+   [
+    "NARR",
+    0.45,
+    "She kept his room exactly the same. Every day."
+   ],
+   [
+    "HERO",
+    0.6,
+    "Okay. I'm staying one more week."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "1": "chime",
+   "3": "buzz",
+   "5": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "3": 0.3,
+   "6": 0.4
+  }
+ },
+ "friend_wrapped": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if best friends got a Wrapped? Wait for the top one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "\"On my way\" texts: 400."
+   ],
+   [
+    "FRIEND",
+    0.8,
+    "You were still in bed every time!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Hours late, total: 90."
+   ],
+   [
+    "HERO",
+    0.7,
+    "Okay, that one is fair."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then the top stat loads."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Times he showed up when it mattered: every single one."
+   ],
+   [
+    "FRIEND",
+    0.7,
+    "Late, but always there. Same time next year?"
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "1": "buzz",
+   "3": "alarm",
+   "5": "glitch",
+   "6": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "1": 0.3,
+   "6": 0.4
+  }
+ }
+}
