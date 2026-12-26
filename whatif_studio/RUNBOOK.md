@@ -191,3 +191,13 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - PARK bench (seated) cameras: look y 2.3 and camera distance ≥ 4 (look y 1.9 put the heads under the top HUD, distance 3 filled the frame with heads).
 - Thumb fonts used: + Source Sans 3 (dad_patch), GFS Baskerville (mom_dayoff), Inter Display (friend_secrets). Still unused: Lora was used; try Merriweather/Oswald if installed (check fc-list).
 - New in specs: `notes()` patch-notes window with BUFF/NERF/BUG tags + glitching HIDDEN FIX row (vid_dad_patch), flipping `days()` counter + `tick()` task checklist (vid_mom_dayoff), `vault()` secrets counter + `files()` owner list (vid_friend_secrets).
+
+## Session notes 2026-12-26
+- Facebook still `isDisconnected: true` (11th day): only YT + IG. IG glance (metrics last refreshed Dec 25 11:09 UTC): battle pass 14.8 s avg watch (best ever), dad patch 7.2 s, mom login 6.0 s, crush travel 5.5 s.
+- Fresh container: `/home/claude/otl` did not exist; setup + Chatterbox install took ~5 min, voices ~25 min for 25 lines (model download included).
+- Own 3D containers (fridge) must be hollow: a solid rbox body hides everything placed inside. Build back/side/top/bottom panels and put the glowing back panel at the back (it blocked the shelves at the front).
+- `.thumb div` is `display:inline-block` (index.html): stacked title lines in a thumb need `display:block` on each inner div, or they sit side by side and run off-screen.
+- `W.meter()` with left 70 was cut off at the top; use a chip-style div for single values.
+- Whisper: "Wait for the top stat" heard as "top staff" (use "top one"); "Mom is the …" lost "Mom" at the start (use "Wow. Mom is …"); "what's for dinner" heard as "what for dinner" (use "what are we eating tonight?"); "always there" → "all is there" fixed on a redo.
+- Thumb fonts used: + TeX Gyre Heros Cn (dad_leftovers), TeX Gyre Schola (mom_savefile), TeX Gyre Adventor (friend_wrapped). Still unused: TeX Gyre Bonum/Pagella/Termes, Utopia, Loma, Latin Modern Sans Demi Cond.
+- New in specs: durability bars `dur()` with BROKEN state + hollow 3D fridge with door + turkey/pie props (vid_dad_leftovers), save-select `slots()` with locked MOM.SAV + `momSav()` rows and AGE counter (vid_mom_savefile), Wrapped story `card()` with big counter / loading bar / YES-NO renew buttons + "on my way" bubbles (vid_friend_wrapped).
