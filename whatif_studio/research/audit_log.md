@@ -349,3 +349,20 @@ From a research subagent (trend aggregators, snippets only; not checked on Insta
 - Fortnite Winterfest (Dec 17 - Jan 8) daily-login presents — fortnite.com/news/fortnite-winterfest-2026 (Dec 17) → "login rewards" topic.
 - GTA 6 taking over family time (dads playing alone) — cybernews.com/tech/gta-6-taking-over (Nov 18) → "Dad claims the battle pass reward" twist.
 - "I feel like I haven't done much this year" and "Dear Santa" formats — startups.co.uk/news/social-media-trends-december-2026 (Dec 1).
+
+## 2026-12-27 (after the audit period) — quick IG glance, metrics refreshed Dec 26 11:09 UTC
+Facebook still disconnected in Buffer (12th day): only YouTube + Instagram.
+| Video | IG views | IG reach | IG avg watch | likes |
+|---|---|---|---|---|
+| Chores Battle Pass (Dec 24) | 120 | 102 | **14.8 s** | 1 |
+| Dad Joke Combo (Dec 23) | 158 | 133 | 8.7 s | 0 |
+| Dad Patch Notes (Dec 25) | 129 | 114 | 7.1 s | 0 |
+| Mom Days Off (Dec 25) | 144 | 122 | 7.1 s | 1 |
+| Dad Leftovers (Dec 26) | **185** | 157 | 7.0 s | 1 |
+| Friend Secrets (Dec 25) | 116 | 103 | 6.7 s | 0 |
+| Mom Login (Dec 24) | 115 | 103 | 6.0 s | 0 |
+| Crush Fast Travel (Dec 24) | 128 | 112 | 5.5 s | 0 |
+| Crush Pause (Dec 23) | 69 | 57 | 5.5 s | 0 |
+- Shares and comments still 0 everywhere. Funny dad keeps the best watch time and views; crush videos are the weakest (5.5 s).
+- Today: one funny dad (what day is it, rides the "nobody knows what day it is" week), one bright-opening mom (year stats), one crush built on the trending "wish for 2027" format, all with counters/menus moving in frame 1.
+- Research (subagents, trend aggregators): virlo.ai/trends/whats-your-wish-for-2027 (Dec 21-26, cooling), "in this town everybody ___ except me" still peaking (virlo.ai/trends/2026-12), Instagram ranks sends per reach + watch time (socialpilot.co/blog/instagram-reels-algorithm, Dec 18).

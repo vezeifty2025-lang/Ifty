@@ -202,3 +202,12 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Thumb fonts used: + TeX Gyre Heros Cn (dad_leftovers), TeX Gyre Schola (mom_savefile), TeX Gyre Adventor (friend_wrapped). Still unused: TeX Gyre Bonum/Pagella/Termes, Utopia, Loma, Latin Modern Sans Demi Cond.
 - New in specs: durability bars `dur()` with BROKEN state + hollow 3D fridge with door + turkey/pie props (vid_dad_leftovers), save-select `slots()` with locked MOM.SAV + `momSav()` rows and AGE counter (vid_mom_savefile), Wrapped story `card()` with big counter / loading bar / YES-NO renew buttons + "on my way" bubbles (vid_friend_wrapped).
 - chkfinal heard the friend_wrapped hook as "But his best friends…" under the line-0 chime; dropping the line-0 sfx + `mix3.py` + `enc.sh` (no re-render, ~1 min) made "What if" clear. Check the hook in chkfinal before uploading; skip the chime on line 0 when the hook starts on a soft "What".
+
+## Session notes 2026-12-27
+- Facebook still `isDisconnected: true` (12th day): only YT + IG. Fresh container again; Chatterbox install ~4 min, voices ~22 min for 26 lines (HF throttling warning printed, download still worked).
+- Whisper: "Bro, pick money" heard as "roll" (use "Dude"); "Year complete" heard as "You're complete" (use "The year is over"); "Calls from Mom he missed" heard as "calls her mom" (use "Missed calls from Mom: 30").
+- Panels at top-right (600-700 px wide) cover the face of whoever sits in the frame centre: aim the camera `look` x ~0.9 units toward the panel side so the cast sits on the other half (PARK bench duo: look P+0.9 with the panel right, P-0.9 with it left).
+- The hook title (thumb) hides the cast when both sit in the same half: a compact title at top-left (top:40-50px, ~110 px font) + look y 2.9-2.95 (heads lower) worked for KIT and PARK.
+- CSS `zoom:1.2` on a whole HTML panel is a quick way to enlarge small text panels without rewriting every font size.
+- Thumb fonts used: + TeX Gyre Bonum (dad_whatday), Utopia (mom_yearstats), Loma (crush_wish). Still unused: TeX Gyre Pagella/Termes, Latin Modern Sans Demi Cond.
+- New in specs: spinning weekday `counter()` with spin/unknown/lock modes + rubber `stamp()` (vid_dad_whatday), golden year `stats()` panel with locked hidden row + 12-month check grid (vid_mom_yearstats), `wish()` menu with cursor/CONFIRM, stuck `loadBar()` at 99 %, typewriter phone text + CSS `fireworks()` (vid_crush_wish).

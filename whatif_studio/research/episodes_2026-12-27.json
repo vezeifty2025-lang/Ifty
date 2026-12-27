@@ -1,0 +1,180 @@
+{
+ "dad_whatday": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if life showed what day it is after Christmas? Wait for Mom."
+   ],
+   [
+    "DAD",
+    0.8,
+    "Easy. Today is Saturday."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Wrong. Day counter: unknown."
+   ],
+   [
+    "HERO",
+    0.75,
+    "I think it's Friday... or Tuesday?"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Dad had pie for breakfast four days straight."
+   ],
+   [
+    "DAD",
+    0.8,
+    "Who cares? Every day is the weekend now!"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then Mom walks in."
+   ],
+   [
+    "NARR",
+    0.6,
+    "It's Sunday. And you both work tomorrow."
+   ],
+   [
+    "DAD",
+    0.75,
+    "Hey son, quick. Hide the calendar!"
+   ]
+  ],
+  "sfx": {
+   "1": "buzz",
+   "2": "glitch",
+   "4": "alarm",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "4": 0.3,
+   "7": 0.4
+  }
+ },
+ "mom_yearstats": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if your year had a stats screen? Wait for the hidden one."
+   ],
+   [
+    "NARR",
+    0.6,
+    "The year is over. Loading his stats."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Only two gym visits. Wow, great year."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Missed calls from Mom: 30."
+   ],
+   [
+    "HERO",
+    0.6,
+    "I kept telling her I was busy."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then one hidden stat unlocks."
+   ],
+   [
+    "NARR",
+    0.45,
+    "Nights Mom checked if he got home safe: every single one."
+   ],
+   [
+    "HERO",
+    0.65,
+    "Hello Mom. I'm calling back. All of them."
+   ]
+  ],
+  "sfx": {
+   "0": "chime",
+   "1": "chime",
+   "3": "buzz",
+   "5": "glitch",
+   "6": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "3": 0.3,
+   "6": 0.4
+  }
+ },
+ "crush_wish": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if New Year wishes had a confirm button? Watch what he picks."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Pick one wish for next year."
+   ],
+   [
+    "FRIEND",
+    0.8,
+    "Dude, pick money. Pick the money!"
+   ],
+   [
+    "HERO",
+    0.7,
+    "No. I pick... she texts me back."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Loading. 99%. Stuck."
+   ],
+   [
+    "FRIEND",
+    0.75,
+    "Told you. Should have picked money."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then his phone lights up."
+   ],
+   [
+    "NARR",
+    0.55,
+    "Happy New Year. I made a wish too. I picked you."
+   ],
+   [
+    "HERO",
+    0.85,
+    "Best wish ever. Confirm!"
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "4": "alarm",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "4": 0.3,
+   "7": 0.4
+  }
+ }
+}

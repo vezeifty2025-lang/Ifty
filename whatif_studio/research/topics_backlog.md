@@ -97,3 +97,10 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 74. "In this house everybody ___ except me" (virlo Dec 25: still Rising, Roblox-style story version peaking). / Everybody gets New Year plans except Dad: his plan is the family. (Dec 27-31)
 75. Christmas-to-New-Year loading screen stuck at 99 % ("no one knows what day it is"). / It finishes and the back-to-work boss spawns. (Dec 27-Jan 2)
 76. New Year resolutions as a quest log with a cooldown. / Best friend completes "gym" for you by gifting a membership. (Dec 30-Jan 2)
+
+## Added 2026-12-27
+77. Life shows what day it is after Christmas ("nobody knows what day it is"). / Dad says Saturday; Mom: "It's Sunday, you both work tomorrow." (USED: dad_whatday, from #75)
+78. Your year gets a stats screen. / Hidden stat: nights Mom waited up to check he got home safe: every single one. (USED: mom_yearstats, from #29/#48)
+79. New Year wishes have a confirm button (virlo "What's your wish for 2027?" Dec 21-26). / Loading stuck at 99 %, then her text: "I made a wish too. I picked you." (USED: crush_wish)
+80. Fridge leftovers drop with rarity. / The legendary last slice is gone: sibling left an empty box, "respawns: never". (Dec 27-30)
+81. Back-to-work loading screen tips ("Tip: you said you'd go to the gym"). / "Previous save: Childhood" can't be loaded, only remembered. (Jan 1-4)

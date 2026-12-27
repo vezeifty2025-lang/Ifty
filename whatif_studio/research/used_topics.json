@@ -42,5 +42,8 @@
  "friend_secrets",
  "dad_leftovers",
  "mom_savefile",
- "friend_wrapped"
+ "friend_wrapped",
+ "dad_whatday",
+ "mom_yearstats",
+ "crush_wish"
 ]
