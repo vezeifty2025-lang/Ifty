@@ -1,0 +1,266 @@
+{
+ "title": "What If Your JANITOR Was Secretly Protecting You?",
+ "lead": 0.12,
+ "tail": 1.9,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "ex": 0.6,
+   "en": "What if your school janitor had been secretly protecting you... for ten years?",
+   "gap": 0.3
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "When you find out why, you will never walk past anyone again.",
+   "gap": 0.5
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "This is Mister Gray. He mops the floors. He never talks.",
+   "gap": 0.25
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "ex": 0.4,
+   "en": "And you have never even said hello.",
+   "gap": 0.45
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "ex": 0.55,
+   "en": "Monday. You slip on the stairs! But you land on a big pile of gym mats.",
+   "gap": 0.25
+  },
+  {
+   "id": "05",
+   "who": "NARR",
+   "ex": 0.6,
+   "en": "Wait. Who put those there?",
+   "gap": 0.4
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "ex": 0.6,
+   "en": "Tuesday. A shelf falls in the library! And a mop stops it, one inch from your head.",
+   "gap": 0.4
+  },
+  {
+   "id": "07",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "Wednesday. Three big kids are waiting at the gate.",
+   "gap": 0.25
+  },
+  {
+   "id": "08",
+   "who": "BULLY",
+   "ex": 0.7,
+   "en": "Hey! Give me that backpack!",
+   "gap": 0.3
+  },
+  {
+   "id": "09",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "Then the floor gets very, very wet.",
+   "gap": 0.3
+  },
+  {
+   "id": "10",
+   "who": "OLD",
+   "ex": 0.5,
+   "en": "Oops. Careful. It's slippery.",
+   "gap": 0.5
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "ex": 0.55,
+   "en": "Three days. Three accidents. One janitor.",
+   "gap": 0.4
+  },
+  {
+   "id": "12",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "So on Thursday, you follow him.",
+   "gap": 0.25
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "Down the hall. Down the stairs. To a door with no name.",
+   "gap": 0.4
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "ex": 0.55,
+   "en": "Inside, the walls are covered with pictures. And they are all of you.",
+   "gap": 0.4
+  },
+  {
+   "id": "15",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "You at five. You at eight. You, this morning.",
+   "gap": 0.3
+  },
+  {
+   "id": "16",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "Every fall he caught. Every car he stopped. Ten whole years.",
+   "gap": 0.45
+  },
+  {
+   "id": "17",
+   "who": "KID",
+   "ex": 0.7,
+   "en": "Who are you?",
+   "gap": 0.5
+  },
+  {
+   "id": "18",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "He turns around. And on his left hand, you see your own scar.",
+   "gap": 0.35
+  },
+  {
+   "id": "19",
+   "who": "NARR",
+   "ex": 0.65,
+   "en": "He is not a stranger. He is you, forty years from now.",
+   "gap": 0.6
+  },
+  {
+   "id": "20",
+   "who": "KID",
+   "ex": 0.65,
+   "en": "Why would I come back?",
+   "gap": 0.35
+  },
+  {
+   "id": "21",
+   "who": "OLD",
+   "ex": 0.5,
+   "en": "Because of one day. Today. At three fifteen.",
+   "gap": 0.5
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "ex": 0.4,
+   "en": "Forty years ago, there was a boy crying by the lockers. And you walked right past him.",
+   "gap": 0.3
+  },
+  {
+   "id": "23",
+   "who": "NARR",
+   "ex": 0.4,
+   "en": "You were in a hurry. The next day, his chair was empty.",
+   "gap": 0.35
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "ex": 0.4,
+   "en": "You never saw him again. And you never forgot him.",
+   "gap": 0.5
+  },
+  {
+   "id": "25",
+   "who": "OLD",
+   "ex": 0.55,
+   "en": "I kept you safe for ten years, so you could get this one minute right.",
+   "gap": 0.5
+  },
+  {
+   "id": "26",
+   "who": "NARR",
+   "ex": 0.6,
+   "en": "You look at the clock. Three fourteen.",
+   "gap": 0.2
+  },
+  {
+   "id": "27",
+   "who": "NARR",
+   "ex": 0.75,
+   "en": "You run!",
+   "gap": 0.45
+  },
+  {
+   "id": "28",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "There he is. Same lockers. Same tears.",
+   "gap": 0.3
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "Everybody walks past him. But you sit down.",
+   "gap": 0.4
+  },
+  {
+   "id": "30",
+   "who": "KID",
+   "ex": 0.45,
+   "en": "Hey. Are you okay?",
+   "gap": 0.5
+  },
+  {
+   "id": "31",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "He looks up. And for the first time all year, he smiles.",
+   "gap": 0.5
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "Behind you, a mop falls to the floor. The janitor is gone.",
+   "gap": 0.4
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "Only his name tag is left. You turn it over. It has your name on it.",
+   "gap": 0.5
+  },
+  {
+   "id": "34",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "And forty years from now, two old friends are laughing by those same lockers.",
+   "gap": 0.4
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "ex": 0.5,
+   "en": "So tomorrow, if you see someone sitting alone, stop.",
+   "gap": 0.2
+  },
+  {
+   "id": "36",
+   "who": "NARR",
+   "ex": 0.45,
+   "en": "Maybe that is the minute you came back for.",
+   "gap": 0.0
+  }
+ ]
+}

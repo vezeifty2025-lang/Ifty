@@ -1,0 +1,299 @@
+{
+ "duration": 113.26666666666667,
+ "phrases": [
+  {
+   "id": "a",
+   "text": "What if you could be the luckiest person alive... every single day?",
+   "start": 0.12,
+   "end": 3.493
+  },
+  {
+   "id": "b",
+   "text": "All it takes is one tap.",
+   "start": 3.773,
+   "end": 5.006
+  },
+  {
+   "id": "c",
+   "text": "But your luck isn't free. And at the end, you'll see who's been paying for it.",
+   "start": 5.411,
+   "end": 8.965
+  },
+  {
+   "id": "d",
+   "text": "One morning, there's a glass jar next to your bed.",
+   "start": 9.708,
+   "end": 12.02
+  },
+  {
+   "id": "e",
+   "text": "Half full of golden light.",
+   "start": 12.244,
+   "end": 13.567
+  },
+  {
+   "id": "e2",
+   "text": "You tap it. And the light goes up.",
+   "start": 13.847,
+   "end": 15.363
+  },
+  {
+   "id": "e3",
+   "text": "More light... more luck.",
+   "start": 15.613,
+   "end": 17.068
+  },
+  {
+   "id": "g",
+   "text": "That day, the bus waits for you.",
+   "start": 17.568,
+   "end": 19.05
+  },
+  {
+   "id": "h",
+   "text": "You guess every answer on the test...",
+   "start": 19.274,
+   "end": 20.969
+  },
+  {
+   "id": "i",
+   "text": "Perfect score!",
+   "start": 21.193,
+   "end": 22.068
+  },
+  {
+   "id": "i2",
+   "text": "That night, Grandma can't find her keys. You barely notice.",
+   "start": 22.676,
+   "end": 25.731
+  },
+  {
+   "id": "j",
+   "text": "Day two. Two taps.",
+   "start": 26.339,
+   "end": 27.386
+  },
+  {
+   "id": "k",
+   "text": "You trip... and score the winning goal!",
+   "start": 27.791,
+   "end": 29.655
+  },
+  {
+   "id": "l",
+   "text": "You sneeze... and catch a hundred dollar bill.",
+   "start": 30.06,
+   "end": 32.304
+  },
+  {
+   "id": "m",
+   "text": "Now the whole school knows your name.",
+   "start": 32.709,
+   "end": 34.21
+  },
+  {
+   "id": "m2",
+   "text": "That night, Grandma breaks her glasses. You're too busy being famous.",
+   "start": 34.682,
+   "end": 38.17
+  },
+  {
+   "id": "n",
+   "text": "Day three. You fill it to the top.",
+   "start": 38.845,
+   "end": 40.28
+  },
+  {
+   "id": "p",
+   "text": "Your bully swings, slips, and lands in the trash!",
+   "start": 40.888,
+   "end": 43.206
+  },
+  {
+   "id": "q",
+   "text": "The girl you like says hi first.",
+   "start": 43.611,
+   "end": 45.152
+  },
+  {
+   "id": "r",
+   "text": "It rains on everyone... except you.",
+   "start": 45.432,
+   "end": 47.528
+  },
+  {
+   "id": "s",
+   "text": "Best day of your life!",
+   "start": 47.808,
+   "end": 48.78
+  },
+  {
+   "id": "t",
+   "text": "Then... you get home.",
+   "start": 49.523,
+   "end": 50.567
+  },
+  {
+   "id": "u",
+   "text": "Grandma has her arm in a sling.",
+   "start": 51.107,
+   "end": 52.63
+  },
+  {
+   "id": "v",
+   "text": "Just an unlucky day, sweetheart.",
+   "start": 53.102,
+   "end": 54.87
+  },
+  {
+   "id": "w",
+   "text": "And your stomach drops.",
+   "start": 55.478,
+   "end": 56.644
+  },
+  {
+   "id": "x1",
+   "text": "The keys.",
+   "start": 57.116,
+   "end": 57.794
+  },
+  {
+   "id": "x2",
+   "text": "The glasses.",
+   "start": 58.018,
+   "end": 58.821
+  },
+  {
+   "id": "x3",
+   "text": "The fall.",
+   "start": 59.045,
+   "end": 59.73
+  },
+  {
+   "id": "y",
+   "text": "You can't make luck. You can only move it.",
+   "start": 60.405,
+   "end": 62.633
+  },
+  {
+   "id": "z",
+   "text": "And you were taking it... from her.",
+   "start": 63.105,
+   "end": 65.009
+  },
+  {
+   "id": "aa",
+   "text": "You don't sleep. You just stare at the light. Her light.",
+   "start": 65.887,
+   "end": 68.542
+  },
+  {
+   "id": "ab",
+   "text": "And in the morning, you open the jar... and let it all go.",
+   "start": 69.082,
+   "end": 71.895
+  },
+  {
+   "id": "ad",
+   "text": "The bus leaves without you.",
+   "start": 72.84,
+   "end": 74.058
+  },
+  {
+   "id": "ae",
+   "text": "One cloud rains... only on you.",
+   "start": 74.282,
+   "end": 76.186
+  },
+  {
+   "id": "ae2",
+   "text": "A bird steals your lunch.",
+   "start": 76.41,
+   "end": 77.624
+  },
+  {
+   "id": "af",
+   "text": "And the ball? It finds your face.",
+   "start": 77.848,
+   "end": 79.33
+  },
+  {
+   "id": "ag",
+   "text": "It's the worst day of your life. And you smile through all of it.",
+   "start": 79.87,
+   "end": 82.726
+  },
+  {
+   "id": "ah",
+   "text": "Because when you get home...",
+   "start": 83.198,
+   "end": 84.361
+  },
+  {
+   "id": "ai",
+   "text": "Grandma is dancing!",
+   "start": 84.585,
+   "end": 85.656
+  },
+  {
+   "id": "aj",
+   "text": "You won't believe it! I found my wedding ring! It was lost for twelve years!",
+   "start": 86.061,
+   "end": 89.562
+  },
+  {
+   "id": "al",
+   "text": "But then you see it. In her drawer, covered in dust.",
+   "start": 90.237,
+   "end": 92.83
+  },
+  {
+   "id": "am",
+   "text": "Another jar.",
+   "start": 93.235,
+   "end": 94.09
+  },
+  {
+   "id": "an",
+   "text": "Empty.",
+   "start": 94.63,
+   "end": 95.377
+  },
+  {
+   "id": "ao",
+   "text": "How long has it been empty?",
+   "start": 96.255,
+   "end": 97.683
+  },
+  {
+   "id": "aq",
+   "text": "Since the day you were born.",
+   "start": 98.291,
+   "end": 99.647
+  },
+  {
+   "id": "ar",
+   "text": "Every fall that didn't hurt you. Every bus that stopped. Every good day you ever had.",
+   "start": 100.66,
+   "end": 105.103
+  },
+  {
+   "id": "as",
+   "text": "You were never lucky.",
+   "start": 105.643,
+   "end": 106.794
+  },
+  {
+   "id": "at",
+   "text": "You were loved.",
+   "start": 107.469,
+   "end": 108.393
+  },
+  {
+   "id": "au",
+   "text": "So... who has been giving you their luck?",
+   "start": 109.743,
+   "end": 111.351
+  }
+ ]
+}

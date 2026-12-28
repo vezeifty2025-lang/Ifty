@@ -1,0 +1,58 @@
+# TOI studio: one "What If" film a day (YouTube + Facebook only)
+Owner speaks Bangla: talk to them in Bangla. Since 2026-12-29 this is the ONLY content for YouTube "Beyond Logic By Ifty" and Facebook "ITZ Dynorix AI".
+Nothing goes to Instagram or TikTok. All older routines (What-If 3D toy, stickman, science, trading) are off: ignore their rules.
+
+## 0. Setup (~5 min)
+```bash
+mkdir -p /home/claude/work && cp -r /home/claude/ifty/toi_studio/. /home/claude/work/ && cd /home/claude/work && npm i --no-audit --no-fund
+pip install -q --break-system-packages -r requirements.txt; pip install -q --break-system-packages chatterbox-tts faster-whisper   # several minutes; use setsid nohup
+```
+Read `SKILL.md` (engine), `references/toi-master-prompt.md`, `references/make-toi-thumbnail.md`, `references/sound.md`, `references/animation-camera.md`.
+Copy scenes from `projects/luck/story.js` (65 shots), `projects/lies30/story.js` and `projects/example_mind_reader/story.js`; look in `library/` before drawing anything new.
+
+## 1. Research (every day, before writing)
+- Web search the TOI channel (@TOI-Histoire) and similar second-person "What if you..." cartoon channels; what is getting views now.
+- Known TOI winners: secretly training for 10 years (41M), choose your SPEED every morning (25M), understand every language (13M), Mom secretly training (11M), everyone thinks you're weak (10M), mafia boss as student (9.5M), breathe underwater (8.7M), talk to animals (8.4M), "in this city..." rules (5.5-7.3M), go back 60 seconds (6.7M).
+- Write 10 ideas, score them (curiosity in the title, visual gag potential, emotional twist, not already on YouTube), pick the best one not in `research/used_topics.json`. Search the chosen title on the web first; if the same video exists, change the angle. Never copy TOI's script, characters or thumbnail.
+- VARY day to day: family twist / funny city rule / superpower / school secret / time / mystery. Never the same type, setting or twist two days running.
+
+## 2. Script
+- About 2 minutes, 1,600-1,900 characters, 35-45 short lines, simple words. Line 1 is the "What if" hook, line 2 promises the ending. Turn at ~55%, twist at ~75%, warm or funny last line.
+- Give characters their own spoken lines (owner asked for varied dialogue). New sentence patterns every time: do not reuse openings or closings from earlier scripts.
+- No subscribe ask in the middle. No captions.
+
+## 3. Voice: LOUD AND CLEAR (owner's complaint: words could not be understood)
+- `setsid nohup python3 scripts/make_vo_loud.py projects/NAME > /tmp/vo.log 2>&1 &` (~20-30 min for 2 minutes). Never run it while rendering (memory).
+- `who`: NARR deep narrator, OLD older man, KID hero, BULLY, MAN. Change which reference is the narrator between days (edit `REF`: v10_5 and v10_1 are the brightest and clearest; v09_3 is dull, use it only for short kid lines).
+- Do not use the old Kokoro voice (`make_vo_en.py`) for the narrator; it is the one that was hard to understand. Never the "Rayhan" voice.
+- Read `vo_report.json` yourself. Any line where a word is missing or wrong: reword it simpler, delete its wav in `vo_lines/`, run again.
+- In `cues.json`: `"music_level": 0.11, "sfx_level": 0.22`. After mixing, transcribe the FINAL mp4 with faster-whisper small.en: at least 95% of the words must match the script, otherwise lower the music. Loudness about -14 LUFS, peak below -1 dB.
+
+## 4. Picture
+- 1920x1080, 30 fps, 50-65 shots, each a pure function of `t` timed from `timings.json`. Mouth of the speaking character only, from `env.json` (`timings.json` gives `who`).
+- Hero: the blue-hoodie boy exactly on model (`assets/cast.png`). Nobody has a forehead dot. Both arms visible, nothing covers a face, feet on the floor, no sliding.
+- Check with `node engine/render.js projects/NAME sheet t1 t2 ...` and LOOK at every shot before rendering. Then `... video` in the background, `python3 scripts/merge.py projects/NAME/out/final.mp4 projects/NAME --crf 20`, `python3 scripts/qc.py`.
+- Final file must be under 95 MB (GitHub and Buffer both stop at 100 MB).
+
+## 5. Thumbnail (1920x1080 JPG, under 2 MB)
+- Copy the drawing helpers in `thumbs/thumb7.js` (approved look: `thumbs/reference_stolen_luck.jpg`). One clean scene, one huge prop in the middle with the label on it, relaxed hero with half-closed lids and pink cheeks, someone secretly doing something, bright real setting, thick black outlines, 0-4 words.
+- Neat, not busy. Different setting, colours, prop and font each day (`fonts/`). LOOK at it at 320 px wide too.
+
+## 6. Upload (Buffer only; org 6b071b67bda49129ae5431f0)
+1. Copy to `/home/claude/ifty/videos/toi/NAME.mp4` and `NAME.jpg`, commit, push to main. Remove `videos/toi/*.mp4` older than 7 days in the same commit.
+2. `upload_asset` with `https://raw.githubusercontent.com/vezeifty2025-lang/Ifty/main/videos/toi/NAME.mp4`; wait for ready.
+3. `list_channels` first. YouTube `6b071dca8541f09ecba0786f`: customScheduled, 21:00 Asia/Dhaka the same day (10 a.m. New York), metadata.youtube {type: regularVideo, title, categoryId "1", madeForKids false, privacy public}. If 21:00 has passed, use shareNow.
+4. Facebook `6b072cbe8541f09ecba18eab`: same time, metadata.facebook {type: post}. If `isDisconnected` is true Buffer refuses it: skip it, and tell the owner to reconnect the page in Buffer.
+5. Before posting, `list_posts` for today: never post the same film twice (the owner sometimes uploads by hand; check the titles).
+6. Buffer cannot set a custom YouTube thumbnail. Send the JPG with SendUserFile and tell the owner to set it: YouTube Studio app > the video > pencil > thumbnail.
+
+## 7. SEO
+Title short, English, "What If ...?" + "| Shorts Animation Cartoon". Description: 2-3 lines incl. Shorts, Animation, Cartoon, one question, and a follow line. Lowercase hashtags including #shorts. 12-15 keywords.
+Report: title / description+hashtags / keywords, each in its own code box.
+
+## 8. Save
+Add the topic to `research/used_topics.json`, copy the project's `story.js`, `script.json`, `cues.json`, `timings.json` and the thumbnail script back into this folder, add a dated line under "Session notes" with anything learned, commit, push.
+
+## Session notes
+- 2026-12-29: studio created. `projects/janitor` has script and finished voice; it needs shots, thumbnail, upload. It is the first film of the routine.
+- Voice generation can die if the session goes idle; it resumes where it stopped (finished lines are cached). Keep polling in the foreground, at most 10 minutes per command.

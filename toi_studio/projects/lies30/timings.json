@@ -1,0 +1,119 @@
+{
+ "duration": 29.5,
+ "phrases": [
+  {
+   "id": "a",
+   "text": "What if every lie you told",
+   "start": 0.12,
+   "end": 1.36
+  },
+  {
+   "id": "b",
+   "text": "made something you love... disappear?",
+   "start": 1.48,
+   "end": 2.95
+  },
+  {
+   "id": "c",
+   "text": "Did you do your homework?",
+   "start": 3.35,
+   "end": 4.63
+  },
+  {
+   "id": "d",
+   "text": "Yes, Mom!",
+   "start": 4.81,
+   "end": 5.31
+  },
+  {
+   "id": "e",
+   "text": "And your phone... is gone.",
+   "start": 5.66,
+   "end": 7.02
+  },
+  {
+   "id": "f",
+   "text": "Like my new haircut?",
+   "start": 7.37,
+   "end": 8.34
+  },
+  {
+   "id": "g",
+   "text": "Love it!",
+   "start": 8.52,
+   "end": 8.88
+  },
+  {
+   "id": "h",
+   "text": "Goodbye, backpack.",
+   "start": 9.18,
+   "end": 10.27
+  },
+  {
+   "id": "i",
+   "text": "So you stop talking.",
+   "start": 10.67,
+   "end": 11.52
+  },
+  {
+   "id": "j",
+   "text": "Until your best friend asks:",
+   "start": 11.82,
+   "end": 12.83
+  },
+  {
+   "id": "k",
+   "text": "Are you mad at me?",
+   "start": 12.95,
+   "end": 13.63
+  },
+  {
+   "id": "l",
+   "text": "No.",
+   "start": 13.93,
+   "end": 14.23
+  },
+  {
+   "id": "m",
+   "text": "And the whole hallway goes empty.",
+   "start": 14.98,
+   "end": 16.51
+  },
+  {
+   "id": "n",
+   "text": "You run home.",
+   "start": 16.86,
+   "end": 17.53
+  },
+  {
+   "id": "o",
+   "text": "And Mom... is still there.",
+   "start": 17.73,
+   "end": 19.35
+  },
+  {
+   "id": "p",
+   "text": "Are you okay?",
+   "start": 19.65,
+   "end": 20.43
+  },
+  {
+   "id": "q",
+   "text": "And you tell the smallest lie in the world.",
+   "start": 20.78,
+   "end": 22.9
+  },
+  {
+   "id": "r",
+   "text": "I'm fine.",
+   "start": 23.25,
+   "end": 23.78
+  },
+  {
+   "id": "s",
+   "text": "So... how are you, really?",
+   "start": 26.23,
+   "end": 28.12
+  }
+ ]
+}
