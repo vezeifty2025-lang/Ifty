@@ -1,0 +1,180 @@
+{
+ "dad_stamina": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if Dad had a stamina bar on New Year's Eve? Wait for midnight."
+   ],
+   [
+    "DAD",
+    0.8,
+    "This year I'm staying up. Easy!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Nine PM. Stamina at sixty percent."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Hey Dad, it's only ten. Stay up!"
+   ],
+   [
+    "NARR",
+    0.6,
+    "Eleven fifty. Two percent left. Dad has fainted."
+   ],
+   [
+    "HERO",
+    0.8,
+    "No way. Ten minutes to go!"
+   ],
+   [
+    "NARR",
+    0.5,
+    "Then Mom says one sentence."
+   ],
+   [
+    "NARR",
+    0.65,
+    "Who turned the heater up?"
+   ],
+   [
+    "DAD",
+    0.85,
+    "Stamina full! Don't touch my heater!"
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "4": "alarm",
+   "6": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "4": 0.3,
+   "7": 0.3
+  }
+ },
+ "mom_quest": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if Mom had a New Year quest log? Wait for the last quest."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Main quest: get the house ready."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Clean the house. Cook for ten. Three more guests."
+   ],
+   [
+    "DAD",
+    0.75,
+    "Relax. It's just a few people."
+   ],
+   [
+    "NARR",
+    0.55,
+    "She finishes every single quest. Alone."
+   ],
+   [
+    "NARR",
+    0.5,
+    "But one quest stays open."
+   ],
+   [
+    "NARR",
+    0.45,
+    "Wait for her son to come home."
+   ],
+   [
+    "HERO",
+    0.75,
+    "Hello Mom. Surprise! I'm home."
+   ],
+   [
+    "NARR",
+    0.6,
+    "Quest complete. Best guest ever."
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "4": "chime",
+   "5": "glitch",
+   "7": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "2": 0.3,
+   "6": 0.4
+  }
+ },
+ "friend_readycheck": {
+  "lines": [
+   [
+    "NARR",
+    0.7,
+    "What if New Year plans had a ready check? Watch who shows up."
+   ],
+   [
+    "NARR",
+    0.6,
+    "New Year squad. Five out of five ready."
+   ],
+   [
+    "FRIEND",
+    0.75,
+    "Sorry man, I'm sick tonight."
+   ],
+   [
+    "NARR",
+    0.6,
+    "One by one, they cancel. Zero out of five."
+   ],
+   [
+    "HERO",
+    0.55,
+    "Cool. Just me and the TV again."
+   ],
+   [
+    "NARR",
+    0.5,
+    "Eleven fifty nine. The doorbell rings."
+   ],
+   [
+    "FRIEND",
+    0.85,
+    "We cancelled the party. Not you!"
+   ],
+   [
+    "HERO",
+    0.8,
+    "Ready check. Five out of five!"
+   ]
+  ],
+  "sfx": {
+   "1": "chime",
+   "2": "buzz",
+   "3": "buzz",
+   "5": "glitch",
+   "6": "chime"
+  },
+  "beat": 0.5,
+  "gaps": {
+   "3": 0.3,
+   "6": 0.3
+  }
+ }
+}
