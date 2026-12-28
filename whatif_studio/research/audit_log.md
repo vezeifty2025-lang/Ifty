@@ -366,3 +366,20 @@ Facebook still disconnected in Buffer (12th day): only YouTube + Instagram.
 - Shares and comments still 0 everywhere. Funny dad keeps the best watch time and views; crush videos are the weakest (5.5 s).
 - Today: one funny dad (what day is it, rides the "nobody knows what day it is" week), one bright-opening mom (year stats), one crush built on the trending "wish for 2027" format, all with counters/menus moving in frame 1.
 - Research (subagents, trend aggregators): virlo.ai/trends/whats-your-wish-for-2027 (Dec 21-26, cooling), "in this town everybody ___ except me" still peaking (virlo.ai/trends/2026-12), Instagram ranks sends per reach + watch time (socialpilot.co/blog/instagram-reels-algorithm, Dec 18).
+
+## 2026-12-28 (after the audit period) — quick IG glance, metrics refreshed Dec 27 11:10 UTC
+Facebook still disconnected in Buffer (13th day): only YouTube + Instagram.
+| Video | IG views | IG reach | IG avg watch | likes |
+|---|---|---|---|---|
+| Dad What Day (Dec 27, ~5 h old) | 147 | 114 | **11.6 s** | 0 |
+| Dad Leftovers (Dec 26) | **187** | 159 | 7.0 s | 1 |
+| Mom Days Off (Dec 25) | 144 | 122 | 7.1 s | 1 |
+| Dad Patch Notes (Dec 25) | 129 | 114 | 7.1 s | 0 |
+| Friend Wrapped (Dec 26) | 127 | 113 | 6.8 s | 0 |
+| Mom Save File (Dec 26) | 130 | 112 | 6.7 s | 0 |
+| Friend Secrets (Dec 25) | 117 | 104 | 6.6 s | 0 |
+| Mom Year Stats (Dec 27) | 46 (no watch data yet) | | | 0 |
+| Crush Wish (Dec 27) | no data yet | | | |
+- Funny dad on a "this week" topic (what day is it) gave the second-best watch time ever (11.6 s, after battle pass 14.8 s). Shares/comments still 0.
+- Today: funny dad again on the NYE "dad can't stay up till midnight" meme (stamina bar that refills when Mom touches the heater), one emotional mom (quest log, final quest = son comes home), and a friend video instead of a crush (crush videos stay weakest): NYE squad ready check 5/5 → 0/5 → 5/5 at the door.
+- Research (subagents): sleepy golden retriever who can't make midnight (aol.com/articles/viewers-relating-hard-sleepy-golden-174000358.html), parents' 9 PM "midnight" (scarymommy.com/new-years-eve-kids-parenting-tweets), Fortnite New Year 2027 countdown event (gfinityesports.com), "what's your wish for 2027" cooling (virlo.ai/trends/whats-your-wish-for-2027), "in my hood everybody ___ except me" peaked Dec 22 (virlo.ai/trends/in-my-hood-everybody-got-a-baby-but).

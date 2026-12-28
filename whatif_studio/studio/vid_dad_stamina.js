@@ -27,7 +27,7 @@ export const lines = [
     C.dad.armL.sh.rotation.set(0, 0, -2.5); C.dad.armL.el.rotation.x = -0.9; W.cross(C.hero);
     S.mood = { dad: 'smug', hero: 'nervous' }; S.look = { dad: [0.25, 0], hero: [-0.3, 0] };
     shot([H + lerp(2.6, 2.8, S.k), 2.95, lerp(5.6, 5.2, S.k)], [H + 2.95, 2.9, -2.9]);
-    S.h += vig('rgba(61,255,154,.2)') + stamina(S, { val: 100 - 2 * Math.sin(S.t * 3) - 1 });
+    S.h += vig('rgba(61,255,154,.2)') + stamina(S, { val: 97 + 2 * Math.sin(S.t * 3) });
   },
   (S, W) => { // dad: this year I'm staying up. easy!
     home(S, W, 0.75); const { C, place, idle, lerp, shot, seg } = W; place(C.dad, H + 1.3, -2.0, 0.25); idle(C.dad, S.t);

@@ -104,3 +104,13 @@ Format per topic: hook / twist. Mark used ones in used_topics.json.
 79. New Year wishes have a confirm button (virlo "What's your wish for 2027?" Dec 21-26). / Loading stuck at 99 %, then her text: "I made a wish too. I picked you." (USED: crush_wish)
 80. Fridge leftovers drop with rarity. / The legendary last slice is gone: sibling left an empty box, "respawns: never". (Dec 27-30)
 81. Back-to-work loading screen tips ("Tip: you said you'd go to the gym"). / "Previous save: Childhood" can't be loaded, only remembered. (Jan 1-4)
+
+## Added 2026-12-28
+82. Dad has a stamina bar on New Year's Eve. / 2 % at 11:50, Mom asks "who turned the heater up?" and he's at 100 %. (USED: dad_stamina)
+83. Mom has a New Year quest log. / Last quest: wait for her son to come home. (USED: mom_quest)
+84. NYE plans have a ready check. / 5/5 → 0/5 "sick", 11:59 doorbell: "we cancelled the party, not you". (USED: friend_readycheck)
+85. New Year resolutions have a cooldown timer. / Jan 3: gym on 362-day cooldown; Dad's "carry groceries" never cools down. (Dec 30-Jan 2)
+86. Life has buffs/debuffs at midnight. / Dad: "Asleep" debuff from 11:40; Mom's party hat turns it into "Loved (permanent)". (Dec 30-31)
+87. Siblings get a trade window for gifts. / Little sibling adds "I'll tell Mom" and the trade auto-accepts. (any day)
+88. Moms have an aggro meter. / Kid says "in a minute" 3x, then Dad says it and the aggro switches to him. (any day)
+89. 2027 has a difficulty slider. / Hard mode on Dec 31; by Jan 2 the alarm drops it to Story Mode. (Jan 1-3)

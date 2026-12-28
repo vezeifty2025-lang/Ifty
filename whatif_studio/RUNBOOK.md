@@ -212,3 +212,13 @@ copy-ready code boxes (title / description+hashtags / keywords — 12 YouTube ke
 - Thumb fonts used: + TeX Gyre Bonum (dad_whatday), Utopia (mom_yearstats), Loma (crush_wish). Still unused: TeX Gyre Pagella/Termes, Latin Modern Sans Demi Cond.
 - New in specs: spinning weekday `counter()` with spin/unknown/lock modes + rubber `stamp()` (vid_dad_whatday), golden year `stats()` panel with locked hidden row + 12-month check grid (vid_mom_yearstats), `wish()` menu with cursor/CONFIRM, stuck `loadBar()` at 99 %, typewriter phone text + CSS `fireworks()` (vid_crush_wish).
 - The container restarted again mid-render (dad_whatday frame 281): restarted `http.server`, `resume.sh dad_whatday 280` + enc.sh via all2.sh. Commit the spec files BEFORE rendering so a restart cannot lose them. `git push` to the lowercase remote prints "repository moved": push to https://github.com/vezeifty2025-lang/Ifty.git.
+
+## Session notes 2026-12-28
+- Facebook still `isDisconnected: true` (13th day): only YT + IG. Fresh container; Chatterbox install ~4 min, voices ~30 min for 26 lines.
+- Hugging Face returned 429 for `faster-whisper-small.en` (only base.en was cached by gen.py): `tts/redo2b.py` and `tts/chkfinal_b.py` are the same scripts on base.en; run them with `HF_HUB_OFFLINE=1`.
+- base.en heard "What if Mom had…" as "would have mom had" (gen.py kept it at 0.9): always read the line-0 transcript; redo2b fixed it on the first try. "I'm staying up" heard as "on staying up": wrote "I am staying up".
+- Engine pose() overrides head/body rotation set inside a line: put slumped/sleeping poses (body.rotation.z, head tilt, closed eyes) in `S.after` (see `sleepy()` in vid_dad_stamina).
+- KIT set camera: bigger z = farther. Mom at the stove (z -3.9) framed well at camera z 3.5-3.9, look y 2.85-2.95 (z 0.9 filled the frame with her head). HOME sofa close-up of a seated character: camera z ~2.6-2.9, look y 2.35.
+- A value that wobbles (e.g. `100 - 2*sin - 1`) can print 101 %: keep wobbles under the max. Patched by rendering only frames 0-94 straight into fr/ and re-running enc.sh (~4 min).
+- Thumb fonts used: + TeX Gyre Pagella (dad_stamina), TeX Gyre Termes (mom_quest), Latin Modern Sans Demi Cond (friend_readycheck). Still unused: Latin Modern Roman Demi, TeX Gyre Heros (plain), LM Mono.
+- New in specs: `stamina()` panel with clock + drain/refill and floating `zzz()` (vid_dad_stamina), `quest()` main-quest log with done/on rows, progress bar and a locked final row that changes text (vid_mom_quest), `ready()` 5-player NYE ready-check with ✔/✖ and cancel reasons (vid_friend_readycheck).
