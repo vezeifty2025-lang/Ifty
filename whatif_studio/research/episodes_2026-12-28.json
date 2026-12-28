@@ -9,12 +9,12 @@
    [
     "DAD",
     0.8,
-    "This year I'm staying up. Easy!"
+    "This year, I am staying up. Easy!"
    ],
    [
     "NARR",
     0.6,
-    "Nine PM. Stamina at sixty percent."
+    "9 PM. Stamina at 60%."
    ],
    [
     "HERO",
@@ -24,7 +24,7 @@
    [
     "NARR",
     0.6,
-    "Eleven fifty. Two percent left. Dad has fainted."
+    "11:50. Only 2% left. Dad has fainted."
    ],
    [
     "HERO",
@@ -56,8 +56,8 @@
   },
   "beat": 0.5,
   "gaps": {
-   "4": 0.3,
-   "7": 0.3
+   "4": 0.2,
+   "7": 0.2
   }
  },
  "mom_quest": {
@@ -117,8 +117,8 @@
   },
   "beat": 0.5,
   "gaps": {
-   "2": 0.3,
-   "6": 0.4
+   "2": 0.25,
+   "6": 0.3
   }
  },
  "friend_readycheck": {
@@ -151,7 +151,7 @@
    [
     "NARR",
     0.5,
-    "Eleven fifty nine. The doorbell rings."
+    "11:59. The doorbell rings."
    ],
    [
     "FRIEND",

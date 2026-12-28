@@ -2,7 +2,7 @@
 export const meta = {
   question: 'Who in <em>YOUR</em> squad would<br>show up at 11:59? 🎉',
   send: 'Send this to your squad 🍕',
-  thumb: p => `<div class="thumb" style="opacity:${p};top:44px;left:auto;right:60px;width:980px;text-align:right"><div style="display:block"><div style="display:inline-block;padding:8px 32px;background:#00e0ff;border-radius:10px;font:bold 52px 'Latin Modern Sans Demi Cond';color:#14002e;letter-spacing:2px;transform:skewX(-8deg);box-shadow:0 0 40px #00e0ff">WHAT IF NEW YEAR PLANS HAD A</div></div><div style="display:block;margin-top:10px"><div style="display:inline-block;padding:0 40px 10px;border-radius:14px;background:#14002e;border:8px solid #3dff9a;box-shadow:0 0 90px rgba(61,255,154,.8),-12px 12px 0 #ff2bd6;transform:skewX(-8deg)"><div style="font:bold 150px 'Latin Modern Sans Demi Cond';line-height:1.05;color:#3dff9a;text-shadow:0 0 30px #3dff9a">READY CHECK?</div></div></div></div>`,
+  thumb: p => `<div class="thumb" style="opacity:${p};top:40px;left:60px;right:auto;width:1100px;text-align:left"><div style="display:block"><div style="display:inline-block;padding:8px 32px;background:#00e0ff;border-radius:10px;font:bold 44px 'Latin Modern Sans Demi Cond';color:#14002e;letter-spacing:2px;white-space:nowrap;transform:skewX(-8deg);box-shadow:0 0 40px #00e0ff">WHAT IF NEW YEAR PLANS HAD A</div></div><div style="display:block;margin-top:10px"><div style="display:inline-block;padding:0 40px 10px;border-radius:14px;background:#14002e;border:8px solid #3dff9a;box-shadow:0 0 90px rgba(61,255,154,.8),12px 12px 0 #ff2bd6;transform:skewX(-8deg)"><div style="font:bold 150px 'Latin Modern Sans Demi Cond';line-height:1.05;color:#3dff9a;text-shadow:0 0 30px #3dff9a">READY CHECK?</div></div></div></div>`,
 };
 const P = 120, H = 280;
 const F = "'Latin Modern Sans Demi Cond'";
@@ -25,14 +25,14 @@ export const lines = [
     home(S, W, 0.7); solo(S, W); W.PARTY.visible = true; const { C, lerp, shot } = W;
     C.hero.armL.sh.rotation.set(0, 0, -2.5); C.hero.armR.sh.rotation.set(0, 0, 2.5); C.hero.armL.el.rotation.x = C.hero.armR.el.rotation.x = -0.5 - 0.2 * Math.sin(S.t * 8);
     S.mood = { hero: 'happy' }; S.look = { hero: [-0.2, 0] };
-    shot([H + lerp(1.0, 1.2, S.k), 2.9, lerp(5.4, 5.0, S.k)], [H + 1.1, 2.85, -2.9]);
-    S.h += vig('rgba(61,255,154,.2)') + ready(S, { st: [1, 1, 1, 1, 1] }).replace('top:64px', 'top:auto;bottom:140px');
+    shot([H + lerp(1.6, 1.8, S.k), 2.9, lerp(4.6, 4.3, S.k)], [H + 1.6, 3.1, -2.9]);
+    S.h += vig('rgba(61,255,154,.2)') + ready(S, { st: [1, 1, 1, 1, 1] }).replace('left:64px', 'right:64px').replace('top:64px', 'top:auto;bottom:150px');
   },
   (S, W) => { // squad: five out of five ready (park, everyone thumbs up)
     park(S, W); const { C, place, idle, lerp, shot, seg } = W;
     [['hero', 0.4], ['friend', 1.4], ['quiet', 2.4], ['bully', 3.4], ['heroP', 4.4]].forEach(([k, x], i) => { place(C[k], P + x, -1.4 - (i % 2) * 0.5, -0.1 * (x - 2.4)); idle(C[k], S.t, i); if (seg(S.lt, 0.15 * i, 0.15 * i + 0.3) > 0.5) thumbs(C[k]); });
     S.mood = { hero: 'happy', friend: 'happy', quiet: 'happy', bully: 'smug', heroP: 'happy' };
-    shot([P + lerp(1.6, 1.8, S.k), 3.0, lerp(7.4, 7.0, S.k)], [P + 1.6, 2.35, -1.6]);
+    shot([P + lerp(1.2, 1.4, S.k), 3.0, lerp(7.4, 7.0, S.k)], [P + 1.0, 2.35, -1.6]);
     const k = Math.floor(seg(S.lt, 0, 1.0) * 5.01);
     S.h += ready(S, { st: [0, 1, 2, 3, 4].map(i => i < k ? 1 : 0) });
   },
@@ -69,7 +69,7 @@ export const lines = [
     ['friend', 'quiet', 'bully', 'heroP'].forEach((k, i) => idle(C[k], S.t, i)); W.PIZZA.visible = true; W.HATS.friend.visible = true; W.HATS.bully.visible = true;
     C.quiet.armR.sh.rotation.set(0, 0, 2.5); C.heroP.armL.sh.rotation.set(0, 0, -2.5); C.bully.armR.sh.rotation.set(0, 0, 2.4);
     S.mood = { friend: 'happy', quiet: 'happy', bully: 'happy', heroP: 'happy' };
-    shot([H + lerp(-1.0, -1.2, S.k), 2.9, lerp(3.4, 3.0, S.k)], [H - 1.9, 2.5, -3.9]);
+    shot([H + lerp(-0.6, -0.8, S.k), 2.9, lerp(3.4, 3.0, S.k)], [H - 1.2, 2.5, -3.9]);
     S.h += ready(S, { st: [0, 1, 1, 1, 1] }).replace('left:64px', 'right:64px');
   },
   (S, W) => { // hero: ready check. five out of five! (party, fireworks)

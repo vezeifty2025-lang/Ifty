@@ -55,7 +55,7 @@ export const lines = [
     home(S, W, 0.55); couch(S, W); const { C, lerp, shot, seg } = W; sleepy(W, C, 1, S, 0.08); C.dad.armL.sh.rotation.set(0, 0, -0.3); C.dad.armR.sh.rotation.set(0, 0, 0.6);
     C.hero.armL.sh.rotation.set(0, 0, -2.6); C.hero.armR.sh.rotation.set(0, 0, 2.6);
     S.mood = { hero: 'shocked', dad: 'neutral' }; S.look = { hero: [-0.4, 0] };
-    shot([H + lerp(2.0, 2.2, S.k), 2.9, lerp(5.0, 4.6, S.k)], [H + 2.9, 2.75, -2.9]);
+    shot([H + lerp(2.0, 2.2, S.k), 2.7, lerp(4.8, 4.4, S.k)], [H + 2.7, 2.3, -2.9]);
     const q = seg(S.lt, 0.9, 1.3);
     S.h += vig(`rgba(255,40,80,${0.25 + 0.12 * Math.sin(S.t * 12)})`) + stamina(S, { val: 2, clock: '11:50 PM', sub: 'midnight in 10:00' }) + zzz(S, 640, 470) + W.pop('💤 DAD HAS FAINTED', q, 'linear-gradient(90deg,#ff3d5a,#7d3cff)', 770) + (q > 0 && q < 1 ? W.glitch() : '');
   },
