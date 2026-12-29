@@ -53,7 +53,7 @@ const cap = (c, x0, y0, x1, y1, w, ink, fill) => { c.lineCap = 'round'; c.beginP
 // hand poses: finger angles (deg from hand direction), finger lengths, thumb angle, thumb length
 const HANDS = { rest: [[-20, 0, 20], [27, 31, 26], -62, 22], open: [[-34, -3, 28], [42, 47, 41], -84, 38], fist: [[-26, 0, 26], [12, 14, 12], -40, 16], point: [[-8, 14, 30], [50, 12, 10], -50, 18], grip: [[-22, 0, 22], [18, 20, 18], -70, 24], flat: [[-14, 0, 14], [44, 50, 44], -58, 34] };
 function hand(c, x, y, ang, pose, side, ink, sc = 1) {
-  const h = typeof pose === 'string' ? HANDS[pose] : pose, skin = '#f1ebf8'; c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, side * sc); ink /= sc;
+  const h = typeof pose === 'string' ? HANDS[pose] : pose, skin = HANDS.glove || '#f1ebf8'; c.save(); c.translate(x, y); c.rotate(ang); c.scale(sc, side * sc); ink /= sc;
   const th = rad(h[2]); cap(c, 6, -8, 8 + Math.cos(th) * h[3], -12 + Math.sin(th) * h[3], 17, ink, skin);
   c.beginPath(); c.ellipse(12, 0, 25, 25, 0, 0, 7); c.fillStyle = skin; c.fill(); c.strokeStyle = INK; c.lineWidth = ink; c.stroke();
   for (const i of [0, 2, 1]) { const a = rad(h[0][i]), b = -13 + i * 13; cap(c, 20, b, 24 + Math.cos(a) * h[1][i], b + Math.sin(a) * h[1][i], 16, ink, skin); }
@@ -143,7 +143,7 @@ function figure(c, who, P, s) {
   if (wantBody) legs.forEach(doLeg);
   // arms: nearer arm is drawn in front of the torso
   const arm = (k, sd) => { const a = P[k] || {}, S = up(sd * B.shW * nar * (.35 + .65 * Math.abs(cs)) + sn * 10, B.sh + 42), t = a.hand || [S[0] + sd * 34, S[1] + B.armU + B.armL - 26], q = ik(S, t, B.armU, B.armL, a.bend ?? sd * -1), sl = C.sleeve || C.col, sd2 = C.sleeveD || C.dk, wr = q.e, ang = a.ang ?? Math.atan2(wr[1] - q.k[1], wr[0] - q.k[0]), ux = Math.cos(Math.atan2(wr[1] - q.k[1], wr[0] - q.k[0])), uy = Math.sin(Math.atan2(wr[1] - q.k[1], wr[0] - q.k[0])), hs = a.hs || (C.body === 'tall' ? 1.16 : C.body === 'hero' ? 1.02 : .95);
-    hand(c, wr[0] + ux * 10, wr[1] + uy * 10, ang, a.pose || 'rest', a.side ?? sd, ink, hs); const path = limbPath(S, q.k, wr, B.armW, B.armW * .88); c.strokeStyle = INK; c.lineWidth = ink * 1.9; c.stroke(path); c.fillStyle = sl; c.fill(path); c.save(); c.clip(path); c.lineCap = 'round';
+    HANDS.glove = a.glove === undefined ? C.glove : a.glove; hand(c, wr[0] + ux * 10, wr[1] + uy * 10, ang, a.pose || 'rest', a.side ?? sd, ink, hs); HANDS.glove = null; const path = limbPath(S, q.k, wr, B.armW, B.armW * .88); c.strokeStyle = INK; c.lineWidth = ink * 1.9; c.stroke(path); c.fillStyle = sl; c.fill(path); c.save(); c.clip(path); c.lineCap = 'round';
     for (const [o, w, col] of [[15, .52, rgba(sd2, .5)], [21, .28, rgba(sd2, .55)], [-20, .13, rgba(C.sleeve ? '#fff8ea' : C.lt, .32)]]) { c.strokeStyle = col; c.lineWidth = B.armW * w; c.beginPath(); path.mid.forEach((p, i) => i ? c.lineTo(p[0] + o, p[1] + 4) : c.moveTo(p[0] + o, p[1] + 4)); c.stroke(); }
     c.strokeStyle = rgba(sd2, .95); c.lineWidth = 3.2; const kx = q.k[0], ky = q.k[1]; for (const [dx, dy, l] of [[-24, -14, 30], [-8, 12, 34], [10, -22, 22]]) { c.beginPath(); c.moveTo(kx + dx, ky + dy); c.quadraticCurveTo(kx + dx + l * .5, ky + dy + 11, kx + dx + l, ky + dy - 5); c.stroke(); }
     // cuff

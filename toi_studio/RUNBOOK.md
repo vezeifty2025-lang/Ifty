@@ -56,3 +56,9 @@ Add the topic to `research/used_topics.json`, copy the project's `story.js`, `sc
 ## Session notes
 - 2026-12-29: studio created. `projects/janitor` has script and finished voice; it needs shots, thumbnail, upload. It is the first film of the routine.
 - Voice generation can die if the session goes idle; it resumes where it stopped (finished lines are cached). Keep polling in the foreground, at most 10 minutes per command.
+- 2026-12-29 (janitor made, 73 shots, 2:15): start new films with `const Q = require('../../library/kit.js')` (street, runs, big hands, confetti, lip sync via `track(__dirname)`), and copy `shot(name, time, fn)` from `projects/janitor/story.js`. That file also has: flat lockers wall, stairs, library with falling bookcase, school gate, photo wall, car, bench, mop, bucket, wet-floor sign, calendar day cards, pocket watch, old-man versions of the cast. Gloves: `glove:'#ffc93c'` on a CAST entry.
+- `python3 scripts/words.py file` prints every word with its time: use it on `vo.wav` to place cuts inside a line, and on the final mp4 for the 95% word check.
+- `qc.py` needs the project path written as `./projects/NAME`. A render takes about 4.5 minutes. The limiter in `merge.py` is now 0.78 because 0.82 peaked at -0.9 dB.
+- Hands near a seated or front-facing face cover it: keep the hand target outside x +-130 or below y -450. People sitting on a bench: use `groundSit`, not `sit`.
+- TOI check on 2026-12-29: 621K subscribers (vidIQ); the "secretly ... for 10 years" pattern is still its biggest film (41M), latest films are mafia boss student (8.2M) and strongest in school (9.8M).
+- Next film: not school and not a secret helper (used today). Facebook page was still disconnected in Buffer.
