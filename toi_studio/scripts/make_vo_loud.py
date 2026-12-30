@@ -8,6 +8,7 @@ from difflib import SequenceMatcher
 P=sys.argv[1].rstrip('/')+'/';S=json.load(open(P+'script.json'));SR=48000;D=P+'vo_lines/';os.makedirs(D,exist_ok=True)
 R=os.environ.get('VOICE_REFS',os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','refs'))+'/'
 REF=dict(NARR='v10_5',OLD='v10_1',KID='v09_3',BULLY='v09_2',MAN='v10_4')
+REF.update(S.get('refs',{}));PIT=S.get('pitch',{})  # script.json may set "refs":{"NARR":"v10_1"} and "pitch":{"KID":1.18} (varispeed: younger voice)
 NUM={'10':'ten','40':'forty','3:15':'three fifteen','315':'three fifteen','314':'three fourteen','5':'five','8':'eight','10-year':'ten year'}
 def norm(s): s=re.sub(r'[^a-z0-9 ]','',s.lower().replace('-',' ').replace('mister','mr'));return ' '.join(NUM.get(w,w) for w in s.split())
 m=wm=None
@@ -25,6 +26,8 @@ for p in S['phrases']:
     best=(-1,None,'');ex=p.get('ex',.5)
     for e,c,tp in [(ex,.5,.7),(ex,.45,.75),(max(.35,ex-.15),.55,.6),(.4,.6,.5)]:
         y=trim(m.generate(p['en'],audio_prompt_path=R+REF[p.get('who','NARR')]+'.wav',exaggeration=e,cfg_weight=c,temperature=tp)[0].numpy().astype(np.float64),m.sr)
+        k=PIT.get(p.get('who','NARR'),1)
+        if k!=1: y=signal.resample_poly(y,100,int(round(100*k)))
         h=hear(y,m.sr);q=SequenceMatcher(None,norm(h).split(),norm(p['en']).split()).ratio();cps=len(p['en'])/(len(y)/m.sr)
         if cps<7 or cps>21: q-=.15   # dragged or rushed
         if q>best[0]: best=(q,y,h)

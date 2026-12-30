@@ -1,0 +1,292 @@
+{
+ "duration": 132.36666666666667,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "text": "What if the elevator in your building could take you to any age?",
+   "start": 0.12,
+   "end": 3.284
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "text": "Go up, and you grow old. But one boy went up, and never came home.",
+   "start": 3.634,
+   "end": 8.019
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "text": "You just moved in. You are ten. And these buttons look strange.",
+   "start": 8.519,
+   "end": 12.332
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "text": "They are not floors. They are ages!",
+   "start": 12.582,
+   "end": 15.046
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "text": "There is only one rule. Be back before sunset.",
+   "start": 15.546,
+   "end": 18.83
+  },
+  {
+   "id": "05",
+   "who": "NARR",
+   "text": "So, of course, you press thirty.",
+   "start": 19.23,
+   "end": 21.556
+  },
+  {
+   "id": "06",
+   "who": "MAN",
+   "text": "Whoa! I have a beard!",
+   "start": 22.506,
+   "end": 23.905
+  },
+  {
+   "id": "07",
+   "who": "NARR",
+   "text": "You eat ice cream for lunch. You buy the biggest toy in the store.",
+   "start": 24.255,
+   "end": 27.881
+  },
+  {
+   "id": "08",
+   "who": "NARR",
+   "text": "Then your phone rings.",
+   "start": 28.231,
+   "end": 29.811
+  },
+  {
+   "id": "09",
+   "who": "BULLY",
+   "text": "Hey! Your rent is late!",
+   "start": 30.061,
+   "end": 31.366
+  },
+  {
+   "id": "10",
+   "who": "NARR",
+   "text": "Nope. Back to ten.",
+   "start": 31.666,
+   "end": 33.227
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "text": "But as the doors close, an old man comes running.",
+   "start": 33.627,
+   "end": 36.507
+  },
+  {
+   "id": "12",
+   "who": "OLD",
+   "text": "Wait! Please hold the door!",
+   "start": 36.807,
+   "end": 38.816
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "text": "You don't. You are in a hurry.",
+   "start": 39.166,
+   "end": 41.488
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "text": "The next day, you press three. Everybody carries you. Everybody feeds you.",
+   "start": 41.938,
+   "end": 46.133
+  },
+  {
+   "id": "15",
+   "who": "NARR",
+   "text": "Then somebody brings a diaper.",
+   "start": 46.483,
+   "end": 48.52
+  },
+  {
+   "id": "16",
+   "who": "KID",
+   "text": "No! No! No!",
+   "start": 48.87,
+   "end": 50.184
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "text": "And there he is again. The same old man.",
+   "start": 50.534,
+   "end": 53.613
+  },
+  {
+   "id": "18",
+   "who": "OLD",
+   "text": "Please! Hold the door!",
+   "start": 53.913,
+   "end": 55.643
+  },
+  {
+   "id": "19",
+   "who": "NARR",
+   "text": "The doors close. And behind you, there is a poster. Missing. Sam, ten years old.",
+   "start": 56.093,
+   "end": 61.487
+  },
+  {
+   "id": "20",
+   "who": "NARR",
+   "text": "On Sunday, you press eighty.",
+   "start": 61.937,
+   "end": 63.786
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "text": "Your back hurts. Your knees crack. But the whole bus stands up for you.",
+   "start": 64.736,
+   "end": 68.576
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "text": "In the park, you sit down next to him.",
+   "start": 68.976,
+   "end": 70.943
+  },
+  {
+   "id": "23",
+   "who": "OLD",
+   "text": "You pressed eighty, didn't you?",
+   "start": 71.243,
+   "end": 72.663
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "text": "He shows you an old school card. And you know that face.",
+   "start": 73.413,
+   "end": 76.769
+  },
+  {
+   "id": "25",
+   "who": "NARR",
+   "text": "It's the boy from the poster. It's Sam.",
+   "start": 77.119,
+   "end": 79.312
+  },
+  {
+   "id": "26",
+   "who": "OLD",
+   "text": "I only wanted to try it for one day. But I came back late.",
+   "start": 79.862,
+   "end": 83.301
+  },
+  {
+   "id": "27",
+   "who": "OLD",
+   "text": "Now it never opens for me. I need someone to hold the door.",
+   "start": 83.651,
+   "end": 88.174
+  },
+  {
+   "id": "28",
+   "who": "NARR",
+   "text": "Then you look up. The sun is going down.",
+   "start": 88.674,
+   "end": 90.876
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "text": "And now, you are old, too!",
+   "start": 91.226,
+   "end": 93.116
+  },
+  {
+   "id": "30",
+   "who": "NARR",
+   "text": "You run! Well, you try to run.",
+   "start": 93.466,
+   "end": 95.644
+  },
+  {
+   "id": "31",
+   "who": "NARR",
+   "text": "Two old men. Four bad knees. One minute left.",
+   "start": 95.944,
+   "end": 99.181
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "text": "The doors are closing! So you throw your cane.",
+   "start": 99.531,
+   "end": 102.132
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "text": "It sticks! And this time, you hold the door.",
+   "start": 102.432,
+   "end": 105.842
+  },
+  {
+   "id": "34",
+   "who": "NARR",
+   "text": "You press ten. Two old men go in. And two boys walk out.",
+   "start": 106.242,
+   "end": 110.145
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "text": "In the hall, a woman is putting up a new poster. She has done it every week for three years.",
+   "start": 110.595,
+   "end": 115.654
+  },
+  {
+   "id": "36",
+   "who": "KID",
+   "text": "Mom? Sorry I'm late.",
+   "start": 116.054,
+   "end": 117.465
+  },
+  {
+   "id": "37",
+   "who": "NARR",
+   "text": "She drops every single one.",
+   "start": 118.365,
+   "end": 120.188
+  },
+  {
+   "id": "38",
+   "who": "NARR",
+   "text": "The next morning, you are late for school. The doors are closing, and you hear a voice.",
+   "start": 122.088,
+   "end": 126.595
+  },
+  {
+   "id": "39",
+   "who": "KID",
+   "text": "Hey! Hold the door!",
+   "start": 126.895,
+   "end": 128.071
+  },
+  {
+   "id": "40",
+   "who": "NARR",
+   "text": "And from now on, you always do.",
+   "start": 128.421,
+   "end": 130.345
+  }
+ ]
+}

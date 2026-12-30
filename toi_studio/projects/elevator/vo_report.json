@@ -1,0 +1,248 @@
+[
+ {
+  "id": "00",
+  "score": 1.0,
+  "heard": "What if the elevator in your building could take you to any age?",
+  "want": "What if the elevator in your building could take you to any age?"
+ },
+ {
+  "id": "01",
+  "score": 1.0,
+  "heard": "go up and you grow old. But one boy went up and never came home.",
+  "want": "Go up, and you grow old. But one boy went up, and never came home."
+ },
+ {
+  "id": "02",
+  "score": 1.0,
+  "heard": "You just moved in, you are 10, and these buttons look strange.",
+  "want": "You just moved in. You are ten. And these buttons look strange."
+ },
+ {
+  "id": "03",
+  "score": 1.0,
+  "heard": "They are not floors.  They are ages.",
+  "want": "They are not floors. They are ages!"
+ },
+ {
+  "id": "04",
+  "score": 1.0,
+  "heard": "There is only one rule. Be back before sunset.",
+  "want": "There is only one rule. Be back before sunset."
+ },
+ {
+  "id": "05",
+  "score": 0.83,
+  "heard": "So, of course, you press 30.",
+  "want": "So, of course, you press thirty."
+ },
+ {
+  "id": "06",
+  "score": 1.0,
+  "heard": "Whoa, I have a beard.",
+  "want": "Whoa! I have a beard!"
+ },
+ {
+  "id": "07",
+  "score": 1.0,
+  "heard": "You eat ice cream for lunch.  You buy the biggest toy in the store.",
+  "want": "You eat ice cream for lunch. You buy the biggest toy in the store."
+ },
+ {
+  "id": "08",
+  "score": 1.0,
+  "heard": "Then your phone rings.",
+  "want": "Then your phone rings."
+ },
+ {
+  "id": "09",
+  "score": 1.0,
+  "heard": "Hey, your rent is late.",
+  "want": "Hey! Your rent is late!"
+ },
+ {
+  "id": "10",
+  "score": 1.0,
+  "heard": "Nope, back to 10.",
+  "want": "Nope. Back to ten."
+ },
+ {
+  "id": "11",
+  "score": 1.0,
+  "heard": "But as the doors close, an old man comes running.",
+  "want": "But as the doors close, an old man comes running."
+ },
+ {
+  "id": "12",
+  "score": 1.0,
+  "heard": "Wait, please hold the door.",
+  "want": "Wait! Please hold the door!"
+ },
+ {
+  "id": "13",
+  "score": 1.0,
+  "heard": "You don't. You are in a hurry.",
+  "want": "You don't. You are in a hurry."
+ },
+ {
+  "id": "14",
+  "score": 1.0,
+  "heard": "The next day, you press three.  Everybody carries you.  Everybody feeds you.",
+  "want": "The next day, you press three. Everybody carries you. Everybody feeds you."
+ },
+ {
+  "id": "15",
+  "score": 1.0,
+  "heard": "Then somebody brings a diaper.",
+  "want": "Then somebody brings a diaper."
+ },
+ {
+  "id": "16",
+  "score": 1.0,
+  "heard": "No, no, no.",
+  "want": "No! No! No!"
+ },
+ {
+  "id": "17",
+  "score": 1.0,
+  "heard": "And there he is again, the same old man.",
+  "want": "And there he is again. The same old man."
+ },
+ {
+  "id": "18",
+  "score": 1.0,
+  "heard": "Please, hold the door.",
+  "want": "Please! Hold the door!"
+ },
+ {
+  "id": "19",
+  "score": 1.0,
+  "heard": "The doors close and behind you, there is a poster missing Sam,  10 years old.",
+  "want": "The doors close. And behind you, there is a poster. Missing. Sam, ten years old."
+ },
+ {
+  "id": "20",
+  "score": 0.8,
+  "heard": "On Sunday, you press 80.",
+  "want": "On Sunday, you press eighty."
+ },
+ {
+  "id": "21",
+  "score": 1.0,
+  "heard": "your back hurts, your knees crack,  but the whole bus stands up for you.",
+  "want": "Your back hurts. Your knees crack. But the whole bus stands up for you."
+ },
+ {
+  "id": "22",
+  "score": 1.0,
+  "heard": "In the park, you sit down next to him.",
+  "want": "In the park, you sit down next to him."
+ },
+ {
+  "id": "23",
+  "score": 0.65,
+  "heard": "You pressed 80, didn't you?",
+  "want": "You pressed eighty, didn't you?"
+ },
+ {
+  "id": "24",
+  "score": 1.0,
+  "heard": "he shows you an old school card.  And you know that face?",
+  "want": "He shows you an old school card. And you know that face."
+ },
+ {
+  "id": "25",
+  "score": 1.0,
+  "heard": "It's the boy from the poster.  It's Sam.",
+  "want": "It's the boy from the poster. It's Sam."
+ },
+ {
+  "id": "26",
+  "score": 1.0,
+  "heard": "I only wanted to try it for one day, but I came back late.",
+  "want": "I only wanted to try it for one day. But I came back late."
+ },
+ {
+  "id": "27",
+  "score": 1.0,
+  "heard": "Now, it never opens for me.  I need someone to hold the door.",
+  "want": "Now it never opens for me. I need someone to hold the door."
+ },
+ {
+  "id": "28",
+  "score": 1.0,
+  "heard": "Then you look up, the sun is going down.",
+  "want": "Then you look up. The sun is going down."
+ },
+ {
+  "id": "30",
+  "score": 1.0,
+  "heard": "You run? Well, you try to run.",
+  "want": "You run! Well, you try to run."
+ },
+ {
+  "id": "31",
+  "score": 1.0,
+  "heard": "Two old men, four bad knees, one minute left.",
+  "want": "Two old men. Four bad knees. One minute left."
+ },
+ {
+  "id": "32",
+  "score": 1.0,
+  "heard": "The doors are closing, so you throw your cane.",
+  "want": "The doors are closing! So you throw your cane."
+ },
+ {
+  "id": "33",
+  "score": 1.0,
+  "heard": "it sticks, and this time, you hold the door.",
+  "want": "It sticks! And this time, you hold the door."
+ },
+ {
+  "id": "34",
+  "score": 1.0,
+  "heard": "You press 10, two old men go in, and two boys walk out.",
+  "want": "You press ten. Two old men go in. And two boys walk out."
+ },
+ {
+  "id": "35",
+  "score": 1.0,
+  "heard": "In the hall, a woman is putting up a new poster.  She has done it every week for three years.",
+  "want": "In the hall, a woman is putting up a new poster. She has done it every week for three years."
+ },
+ {
+  "id": "36",
+  "score": 1.0,
+  "heard": "Mom, sorry I'm late.",
+  "want": "Mom? Sorry I'm late."
+ },
+ {
+  "id": "37",
+  "score": 1.0,
+  "heard": "She drops every single one.",
+  "want": "She drops every single one."
+ },
+ {
+  "id": "38",
+  "score": 0.94,
+  "heard": "The next morning, you were late for school.  The doors are closing and you hear a voice.",
+  "want": "The next morning, you are late for school. The doors are closing, and you hear a voice."
+ },
+ {
+  "id": "39",
+  "score": 1.0,
+  "heard": "Hey, hold the door!",
+  "want": "Hey! Hold the door!"
+ },
+ {
+  "id": "40",
+  "score": 1.0,
+  "heard": "And from now on, you always do.",
+  "want": "And from now on, you always do."
+ },
+ {
+  "id": "29",
+  "score": 1.0,
+  "heard": "And now, you are old too.",
+  "want": "And now, you are old, too!"
+ }
+]

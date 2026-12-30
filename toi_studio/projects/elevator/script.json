@@ -1,0 +1,302 @@
+{
+ "title": "What If an ELEVATOR Could Take You to ANY AGE?",
+ "lead": 0.12,
+ "tail": 2.0,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "What if the elevator in your building could take you to any age?"
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "Go up, and you grow old. But one boy went up, and never came home."
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "You just moved in. You are ten. And these buttons look strange."
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "They are not floors. They are ages!"
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.4,
+   "en": "There is only one rule. Be back before sunset."
+  },
+  {
+   "id": "05",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.95,
+   "en": "So, of course, you press thirty."
+  },
+  {
+   "id": "06",
+   "who": "MAN",
+   "ex": 0.75,
+   "gap": 0.35,
+   "en": "Whoa! I have a beard!"
+  },
+  {
+   "id": "07",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "You eat ice cream for lunch. You buy the biggest toy in the store."
+  },
+  {
+   "id": "08",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "Then your phone rings."
+  },
+  {
+   "id": "09",
+   "who": "BULLY",
+   "ex": 0.75,
+   "gap": 0.3,
+   "en": "Hey! Your rent is late!"
+  },
+  {
+   "id": "10",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.4,
+   "en": "Nope. Back to ten."
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "But as the doors close, an old man comes running."
+  },
+  {
+   "id": "12",
+   "who": "OLD",
+   "ex": 0.7,
+   "gap": 0.35,
+   "en": "Wait! Please hold the door!"
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.45,
+   "en": "You don't. You are in a hurry."
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "The next day, you press three. Everybody carries you. Everybody feeds you."
+  },
+  {
+   "id": "15",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "Then somebody brings a diaper."
+  },
+  {
+   "id": "16",
+   "who": "KID",
+   "ex": 0.75,
+   "gap": 0.35,
+   "en": "No! No! No!"
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.3,
+   "en": "And there he is again. The same old man."
+  },
+  {
+   "id": "18",
+   "who": "OLD",
+   "ex": 0.65,
+   "gap": 0.45,
+   "en": "Please! Hold the door!"
+  },
+  {
+   "id": "19",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.45,
+   "en": "The doors close. And behind you, there is a poster. Missing. Sam, ten years old."
+  },
+  {
+   "id": "20",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.95,
+   "en": "On Sunday, you press eighty."
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.4,
+   "en": "Your back hurts. Your knees crack. But the whole bus stands up for you."
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.3,
+   "en": "In the park, you sit down next to him."
+  },
+  {
+   "id": "23",
+   "who": "OLD",
+   "ex": 0.5,
+   "gap": 0.75,
+   "en": "You pressed eighty, didn't you?"
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "He shows you an old school card. And you know that face."
+  },
+  {
+   "id": "25",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.55,
+   "en": "It's the boy from the poster. It's Sam."
+  },
+  {
+   "id": "26",
+   "who": "OLD",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "I only wanted to try it for one day. But I came back late."
+  },
+  {
+   "id": "27",
+   "who": "OLD",
+   "ex": 0.55,
+   "gap": 0.5,
+   "en": "Now it never opens for me. I need someone to hold the door."
+  },
+  {
+   "id": "28",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "Then you look up. The sun is going down."
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "And now, you are old, too!"
+  },
+  {
+   "id": "30",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.3,
+   "en": "You run! Well, you try to run."
+  },
+  {
+   "id": "31",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "Two old men. Four bad knees. One minute left."
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "ex": 0.65,
+   "gap": 0.3,
+   "en": "The doors are closing! So you throw your cane."
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.4,
+   "en": "It sticks! And this time, you hold the door."
+  },
+  {
+   "id": "34",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.45,
+   "en": "You press ten. Two old men go in. And two boys walk out."
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.4,
+   "en": "In the hall, a woman is putting up a new poster. She has done it every week for three years."
+  },
+  {
+   "id": "36",
+   "who": "KID",
+   "ex": 0.6,
+   "gap": 0.9,
+   "en": "Mom? Sorry I'm late."
+  },
+  {
+   "id": "37",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 1.9,
+   "en": "She drops every single one."
+  },
+  {
+   "id": "38",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "The next morning, you are late for school. The doors are closing, and you hear a voice."
+  },
+  {
+   "id": "39",
+   "who": "KID",
+   "ex": 0.7,
+   "gap": 0.35,
+   "en": "Hey! Hold the door!"
+  },
+  {
+   "id": "40",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0,
+   "en": "And from now on, you always do."
+  }
+ ],
+ "refs": {
+  "NARR": "v10_1",
+  "OLD": "v10_5",
+  "KID": "v09_2"
+ },
+ "pitch": {
+  "KID": 1.18
+ }
+}
