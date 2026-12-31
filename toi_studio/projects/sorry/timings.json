@@ -1,0 +1,292 @@
+{
+ "duration": 141.33333333333334,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "text": "What if you got arrested, for saying one single word?",
+   "start": 0.12,
+   "end": 3.473
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "text": "That word is sorry. And by the end, the man who banned it has to say it.",
+   "start": 3.823,
+   "end": 8.47
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "text": "In this city, you step on a foot, and you just walk away.",
+   "start": 8.97,
+   "end": 12.445
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "text": "You knock down a wedding cake. You shrug.",
+   "start": 12.695,
+   "end": 15.34
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "text": "Because if that word slips out, the Sorry Police will come.",
+   "start": 15.74,
+   "end": 19.487
+  },
+  {
+   "id": "05",
+   "who": "COP",
+   "text": "Freeze! Did you just say the S word?",
+   "start": 19.787,
+   "end": 21.849
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "text": "Today, you sit on your best friend's guitar.",
+   "start": 22.349,
+   "end": 24.822
+  },
+  {
+   "id": "07",
+   "who": "NARR",
+   "text": "Maya built it herself. It took her a whole year. And she is looking at you.",
+   "start": 25.572,
+   "end": 30.684
+  },
+  {
+   "id": "08",
+   "who": "KID",
+   "text": "I am so, so, so hungry!",
+   "start": 31.084,
+   "end": 32.389
+  },
+  {
+   "id": "09",
+   "who": "NARR",
+   "text": "She walks away. And you don't sleep all night.",
+   "start": 32.789,
+   "end": 35.933
+  },
+  {
+   "id": "10",
+   "who": "NARR",
+   "text": "So in the morning, you run to her house, and you shout it.",
+   "start": 36.383,
+   "end": 39.316
+  },
+  {
+   "id": "11",
+   "who": "KID",
+   "text": "Maya! I'm sorry!",
+   "start": 39.566,
+   "end": 40.717
+  },
+  {
+   "id": "12",
+   "who": "NARR",
+   "text": "The whole street stops.",
+   "start": 41.517,
+   "end": 42.881
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "text": "Ten seconds later, you are in a police van.",
+   "start": 43.231,
+   "end": 45.743
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "text": "You expect a prison full of monsters.",
+   "start": 46.143,
+   "end": 48.365
+  },
+  {
+   "id": "15",
+   "who": "NICE",
+   "text": "Welcome, my friend! Do you want my pillow?",
+   "start": 48.715,
+   "end": 50.855
+  },
+  {
+   "id": "16",
+   "who": "NARR",
+   "text": "These are the kindest people in the whole city.",
+   "start": 51.205,
+   "end": 54.319
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "text": "This man said sorry to a cat. This woman said sorry to a chair.",
+   "start": 54.619,
+   "end": 59.597
+  },
+  {
+   "id": "18",
+   "who": "NARR",
+   "text": "But in the last cell, an old man is fixing a toy boat.",
+   "start": 60.047,
+   "end": 63.592
+  },
+  {
+   "id": "19",
+   "who": "OLD",
+   "text": "When we were boys, I broke my brother's boat. And I was too proud to say it.",
+   "start": 63.892,
+   "end": 68.202
+  },
+  {
+   "id": "20",
+   "who": "OLD",
+   "text": "He never talked to me again.",
+   "start": 68.552,
+   "end": 70.124
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "text": "On his wall, there is a photo. Two little boys, and one boat.",
+   "start": 70.574,
+   "end": 75.026
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "text": "And you know that face. It is on every poster in the city.",
+   "start": 75.376,
+   "end": 78.931
+  },
+  {
+   "id": "23",
+   "who": "NARR",
+   "text": "His brother is the mayor!",
+   "start": 79.431,
+   "end": 80.729
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "text": "He waited forty years to hear one word. It never came. So he banned it for everyone.",
+   "start": 81.279,
+   "end": 86.933
+  },
+  {
+   "id": "25",
+   "who": "NARR",
+   "text": "The next day, you stand in front of him.",
+   "start": 87.533,
+   "end": 89.661
+  },
+  {
+   "id": "26",
+   "who": "MAYOR",
+   "text": "Say you will never use that word again, and you can go home.",
+   "start": 89.961,
+   "end": 92.797
+  },
+  {
+   "id": "27",
+   "who": "NARR",
+   "text": "But you put the little boat on his desk.",
+   "start": 93.197,
+   "end": 95.208
+  },
+  {
+   "id": "28",
+   "who": "KID",
+   "text": "Your brother fixed it. He says he is sorry.",
+   "start": 95.558,
+   "end": 97.592
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "text": "Nobody breathes. The mayor picks up the boat. And his hands are shaking.",
+   "start": 98.392,
+   "end": 103.022
+  },
+  {
+   "id": "30",
+   "who": "NARR",
+   "text": "He walks down to the last cell. Two old men look at each other.",
+   "start": 103.472,
+   "end": 108.006
+  },
+  {
+   "id": "31",
+   "who": "OLD",
+   "text": "I am sorry, little brother.",
+   "start": 108.356,
+   "end": 109.987
+  },
+  {
+   "id": "32",
+   "who": "MAYOR",
+   "text": "I'm sorry, too.",
+   "start": 110.487,
+   "end": 111.316
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "text": "And every alarm in the city goes off!",
+   "start": 111.866,
+   "end": 113.789
+  },
+  {
+   "id": "34",
+   "who": "COP",
+   "text": "Um, sir? You are under arrest.",
+   "start": 114.089,
+   "end": 116.209
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "text": "And the mayor laughs, for the first time in forty years.",
+   "start": 116.659,
+   "end": 121.037
+  },
+  {
+   "id": "36",
+   "who": "NARR",
+   "text": "That night, the word is free. The whole city is outside, saying it.",
+   "start": 121.487,
+   "end": 126.541
+  },
+  {
+   "id": "37",
+   "who": "NARR",
+   "text": "And you? You knock on one door.",
+   "start": 126.941,
+   "end": 129.356
+  },
+  {
+   "id": "38",
+   "who": "KID",
+   "text": "Maya, I'm sorry about your guitar.",
+   "start": 129.656,
+   "end": 131.635
+  },
+  {
+   "id": "39",
+   "who": "GIRL",
+   "text": "It's okay. I'm sorry, too. I sat on your skateboard.",
+   "start": 132.085,
+   "end": 134.568
+  },
+  {
+   "id": "40",
+   "who": "NARR",
+   "text": "Sorry is a hard word. But it's okay is even harder.",
+   "start": 135.468,
+   "end": 139.315
+  }
+ ]
+}

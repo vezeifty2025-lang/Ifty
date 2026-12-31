@@ -1,0 +1,310 @@
+{
+ "title": "What If You Got ARRESTED for Saying SORRY?",
+ "lead": 0.12,
+ "tail": 2.0,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "What if you got arrested, for saying one single word?"
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "That word is sorry. And by the end, the man who banned it has to say it."
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "In this city, you step on a foot, and you just walk away."
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.4,
+   "en": "You knock down a wedding cake. You shrug."
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "Because if that word slips out, the Sorry Police will come."
+  },
+  {
+   "id": "05",
+   "who": "COP",
+   "ex": 0.75,
+   "gap": 0.5,
+   "en": "Freeze! Did you just say the S word?"
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.75,
+   "en": "Today, you sit on your best friend's guitar."
+  },
+  {
+   "id": "07",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.4,
+   "en": "Maya built it herself. It took her a whole year. And she is looking at you."
+  },
+  {
+   "id": "08",
+   "who": "KID",
+   "ex": 0.7,
+   "gap": 0.4,
+   "en": "I am so, so, so hungry!"
+  },
+  {
+   "id": "09",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.45,
+   "en": "She walks away. And you don't sleep all night."
+  },
+  {
+   "id": "10",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.25,
+   "en": "So in the morning, you run to her house, and you shout it."
+  },
+  {
+   "id": "11",
+   "who": "KID",
+   "ex": 0.8,
+   "gap": 0.8,
+   "en": "Maya! I'm sorry!"
+  },
+  {
+   "id": "12",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "The whole street stops."
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.4,
+   "en": "Ten seconds later, you are in a police van."
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "You expect a prison full of monsters."
+  },
+  {
+   "id": "15",
+   "who": "NICE",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "Welcome, my friend! Do you want my pillow?"
+  },
+  {
+   "id": "16",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "These are the kindest people in the whole city."
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.45,
+   "en": "This man said sorry to a cat. This woman said sorry to a chair."
+  },
+  {
+   "id": "18",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.3,
+   "en": "But in the last cell, an old man is fixing a toy boat."
+  },
+  {
+   "id": "19",
+   "who": "OLD",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "When we were boys, I broke my brother's boat. And I was too proud to say it."
+  },
+  {
+   "id": "20",
+   "who": "OLD",
+   "ex": 0.5,
+   "gap": 0.45,
+   "en": "He never talked to me again."
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "On his wall, there is a photo. Two little boys, and one boat."
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.5,
+   "en": "And you know that face. It is on every poster in the city."
+  },
+  {
+   "id": "23",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.55,
+   "en": "His brother is the mayor!"
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.6,
+   "en": "He waited forty years to hear one word. It never came. So he banned it for everyone."
+  },
+  {
+   "id": "25",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "The next day, you stand in front of him."
+  },
+  {
+   "id": "26",
+   "who": "MAYOR",
+   "ex": 0.65,
+   "gap": 0.4,
+   "en": "Say you will never use that word again, and you can go home."
+  },
+  {
+   "id": "27",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "But you put the little boat on his desk."
+  },
+  {
+   "id": "28",
+   "who": "KID",
+   "ex": 0.6,
+   "gap": 0.8,
+   "en": "Your brother fixed it. He says he is sorry."
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.45,
+   "en": "Nobody breathes. The mayor picks up the boat. And his hands are shaking."
+  },
+  {
+   "id": "30",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "He walks down to the last cell. Two old men look at each other."
+  },
+  {
+   "id": "31",
+   "who": "OLD",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "I am sorry, little brother."
+  },
+  {
+   "id": "32",
+   "who": "MAYOR",
+   "ex": 0.5,
+   "gap": 0.55,
+   "en": "I'm sorry, too."
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "ex": 0.65,
+   "gap": 0.3,
+   "en": "And every alarm in the city goes off!"
+  },
+  {
+   "id": "34",
+   "who": "COP",
+   "ex": 0.7,
+   "gap": 0.45,
+   "en": "Um, sir? You are under arrest."
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.45,
+   "en": "And the mayor laughs, for the first time in forty years."
+  },
+  {
+   "id": "36",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.4,
+   "en": "That night, the word is free. The whole city is outside, saying it."
+  },
+  {
+   "id": "37",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "And you? You knock on one door."
+  },
+  {
+   "id": "38",
+   "who": "KID",
+   "ex": 0.55,
+   "gap": 0.45,
+   "en": "Maya, I'm sorry about your guitar."
+  },
+  {
+   "id": "39",
+   "who": "GIRL",
+   "ex": 0.6,
+   "gap": 0.9,
+   "en": "It's okay. I'm sorry, too. I sat on your skateboard."
+  },
+  {
+   "id": "40",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.0,
+   "en": "Sorry is a hard word. But it's okay is even harder."
+  }
+ ],
+ "refs": {
+  "NARR": "v10_5",
+  "OLD": "v10_1",
+  "KID": "v09_2",
+  "GIRL": "v09_2",
+  "MAYOR": "v10_4",
+  "COP": "v09_2",
+  "NICE": "v10_1"
+ },
+ "pitch": {
+  "KID": 1.18,
+  "GIRL": 1.3,
+  "OLD": 0.95,
+  "COP": 0.93,
+  "NICE": 1.07
+ }
+}

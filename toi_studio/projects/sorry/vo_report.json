@@ -1,0 +1,104 @@
+[
+ {
+  "id": "24",
+  "score": 1.0,
+  "heard": "He waited 40 years to hear one word.  It never came, so he banned it for everyone.",
+  "want": "He waited forty years to hear one word. It never came. So he banned it for everyone."
+ },
+ {
+  "id": "25",
+  "score": 1.0,
+  "heard": "The next day, you stand in front of him.",
+  "want": "The next day, you stand in front of him."
+ },
+ {
+  "id": "26",
+  "score": 0.85,
+  "heard": "Say you will never use that word again, and you can go home.",
+  "want": "Say you will never use that word again, and you can go home."
+ },
+ {
+  "id": "27",
+  "score": 1.0,
+  "heard": "but you put the little boat on his desk.",
+  "want": "But you put the little boat on his desk."
+ },
+ {
+  "id": "28",
+  "score": 0.85,
+  "heard": "Your brother fixed it.  He says he is sorry.",
+  "want": "Your brother fixed it. He says he is sorry."
+ },
+ {
+  "id": "29",
+  "score": 1.0,
+  "heard": "Nobody breathes.  The mayor picks up the boat and his hands are shaking.",
+  "want": "Nobody breathes. The mayor picks up the boat. And his hands are shaking."
+ },
+ {
+  "id": "30",
+  "score": 1.0,
+  "heard": "He walks down to the last cell.  Two old men look at each other.",
+  "want": "He walks down to the last cell. Two old men look at each other."
+ },
+ {
+  "id": "31",
+  "score": 1.0,
+  "heard": "I am sorry, little brother.",
+  "want": "I am sorry, little brother."
+ },
+ {
+  "id": "32",
+  "score": 1.0,
+  "heard": "I'm sorry too.",
+  "want": "I'm sorry, too."
+ },
+ {
+  "id": "33",
+  "score": 1.0,
+  "heard": "and every alarm in the city goes off.",
+  "want": "And every alarm in the city goes off!"
+ },
+ {
+  "id": "34",
+  "score": 1.0,
+  "heard": "Um, sir, you are under arrest.",
+  "want": "Um, sir? You are under arrest."
+ },
+ {
+  "id": "35",
+  "score": 1.0,
+  "heard": "and the mayor laughs for the first time in 40 years.",
+  "want": "And the mayor laughs, for the first time in forty years."
+ },
+ {
+  "id": "36",
+  "score": 1.0,
+  "heard": "That night, the word is free.  The whole city is outside saying it.",
+  "want": "That night, the word is free. The whole city is outside, saying it."
+ },
+ {
+  "id": "37",
+  "score": 1.0,
+  "heard": "and you, you knock on one door.",
+  "want": "And you? You knock on one door."
+ },
+ {
+  "id": "38",
+  "score": 1.0,
+  "heard": "Maya, I'm sorry about your guitar.",
+  "want": "Maya, I'm sorry about your guitar."
+ },
+ {
+  "id": "39",
+  "score": 1.0,
+  "heard": "It's okay, I'm sorry too, I sat on your skateboard.",
+  "want": "It's okay. I'm sorry, too. I sat on your skateboard."
+ },
+ {
+  "id": "40",
+  "score": 1.0,
+  "heard": "Sorry is a hard word, but it's okay is even harder.",
+  "want": "Sorry is a hard word. But it's okay is even harder."
+ }
+]
