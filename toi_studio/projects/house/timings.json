@@ -1,0 +1,285 @@
+{
+ "duration": 133.9,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "text": "What if every single thing in your house could talk?",
+   "start": 0.12,
+   "end": 3.285
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "text": "Most of them just complain. But one of them knows a secret about your dad.",
+   "start": 3.635,
+   "end": 7.75
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "text": "It starts on Monday. You hit your alarm clock.",
+   "start": 8.25,
+   "end": 10.921
+  },
+  {
+   "id": "03",
+   "who": "CLOCK",
+   "text": "Hey! What did I ever do to you?",
+   "start": 11.171,
+   "end": 12.784
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "text": "You scream. And then your pillow screams.",
+   "start": 13.184,
+   "end": 15.782
+  },
+  {
+   "id": "05",
+   "who": "PILLOW",
+   "text": "You drool on me! Every single night!",
+   "start": 16.032,
+   "end": 17.653
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "text": "So you run to the bathroom. Big mistake.",
+   "start": 18.103,
+   "end": 20.443
+  },
+  {
+   "id": "07",
+   "who": "TOILET",
+   "text": "Oh, no. Not you again.",
+   "start": 20.693,
+   "end": 22.627
+  },
+  {
+   "id": "08",
+   "who": "NARR",
+   "text": "In the kitchen, the fridge knows everything.",
+   "start": 23.627,
+   "end": 25.809
+  },
+  {
+   "id": "09",
+   "who": "FRIDGE",
+   "text": "I saw you last night. You ate the whole cake.",
+   "start": 26.059,
+   "end": 28.216
+  },
+  {
+   "id": "10",
+   "who": "SOCK",
+   "text": "Has anyone seen my wife? She went into the washing machine.",
+   "start": 28.666,
+   "end": 31.823
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "text": "But by Friday, you love it. The sofa gives back all your coins.",
+   "start": 32.273,
+   "end": 36.095
+  },
+  {
+   "id": "12",
+   "who": "NARR",
+   "text": "And when you steal a cookie, the stairs warn you.",
+   "start": 36.395,
+   "end": 39.451
+  },
+  {
+   "id": "13",
+   "who": "STAIRS",
+   "text": "Mom is coming! Mom is coming!",
+   "start": 39.651,
+   "end": 41.116
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "text": "Only one thing in the house never says a word. The front door.",
+   "start": 41.616,
+   "end": 45.898
+  },
+  {
+   "id": "15",
+   "who": "KID",
+   "text": "Hello, door. Why don't you ever talk?",
+   "start": 46.398,
+   "end": 48.397
+  },
+  {
+   "id": "16",
+   "who": "DOOR",
+   "text": "Because I made a promise. To your dad.",
+   "start": 48.747,
+   "end": 51.825
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "text": "Your dad is the funny one. Every night at six, he comes home singing.",
+   "start": 52.325,
+   "end": 56.2
+  },
+  {
+   "id": "18",
+   "who": "DOOR",
+   "text": "No. He comes home at five.",
+   "start": 56.55,
+   "end": 58.628
+  },
+  {
+   "id": "19",
+   "who": "DOOR",
+   "text": "For one whole hour, he sits outside on the step. Alone.",
+   "start": 59.228,
+   "end": 64.362
+  },
+  {
+   "id": "20",
+   "who": "DOOR",
+   "text": "Then he dries his eyes, and he practices his smile on me.",
+   "start": 64.812,
+   "end": 68.407
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "text": "The whole house goes quiet. Even the fridge.",
+   "start": 69.207,
+   "end": 71.841
+  },
+  {
+   "id": "22",
+   "who": "CASE",
+   "text": "I have been empty for three weeks. He lost his job.",
+   "start": 72.241,
+   "end": 75.006
+  },
+  {
+   "id": "23",
+   "who": "SHOES",
+   "text": "We walked to forty offices. They all said no.",
+   "start": 75.606,
+   "end": 78.182
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "text": "So the next day, at five o'clock, you open the door.",
+   "start": 78.732,
+   "end": 81.468
+  },
+  {
+   "id": "25",
+   "who": "DAD",
+   "text": "Oh! Hey, buddy! I was just looking at the sky.",
+   "start": 81.868,
+   "end": 84.277
+  },
+  {
+   "id": "26",
+   "who": "NARR",
+   "text": "He puts on the big smile. And you sit down next to him.",
+   "start": 84.777,
+   "end": 88.334
+  },
+  {
+   "id": "27",
+   "who": "KID",
+   "text": "You don't have to smile, Dad. Just come home.",
+   "start": 88.684,
+   "end": 90.846
+  },
+  {
+   "id": "28",
+   "who": "NARR",
+   "text": "And your dad, who never cries, holds you and cries.",
+   "start": 91.746,
+   "end": 94.943
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "text": "That night he tells Mom everything. She takes his hand.",
+   "start": 95.443,
+   "end": 98.684
+  },
+  {
+   "id": "30",
+   "who": "TOOLBOX",
+   "text": "Hey, kid! Down here! Open me!",
+   "start": 99.034,
+   "end": 100.905
+  },
+  {
+   "id": "31",
+   "who": "TOOLBOX",
+   "text": "Your dad fixed every one of us. It made him so happy!",
+   "start": 101.305,
+   "end": 104.624
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "text": "So you open a little repair shop. Dad has the hands. And you have the ears.",
+   "start": 105.074,
+   "end": 109.595
+  },
+  {
+   "id": "33",
+   "who": "RADIO",
+   "text": "Ouch! It's my red wire, doctor!",
+   "start": 109.945,
+   "end": 111.607
+  },
+  {
+   "id": "34",
+   "who": "KID",
+   "text": "Dad, try the red wire.",
+   "start": 111.907,
+   "end": 113.43
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "text": "It works! And by spring, the line goes all the way down the street.",
+   "start": 113.88,
+   "end": 118.056
+  },
+  {
+   "id": "36",
+   "who": "NARR",
+   "text": "Now, every night at six, your dad comes home singing. And the door looks at his face.",
+   "start": 118.456,
+   "end": 123.819
+  },
+  {
+   "id": "37",
+   "who": "DOOR",
+   "text": "That smile is real.",
+   "start": 124.169,
+   "end": 125.882
+  },
+  {
+   "id": "38",
+   "who": "NARR",
+   "text": "So everyone in the house is happy. Well, almost everyone.",
+   "start": 126.582,
+   "end": 130.08
+  },
+  {
+   "id": "39",
+   "who": "TOILET",
+   "text": "Not you again.",
+   "start": 130.43,
+   "end": 131.674
+  }
+ ]
+}

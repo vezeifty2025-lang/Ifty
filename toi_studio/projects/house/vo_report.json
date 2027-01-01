@@ -1,0 +1,38 @@
+[
+ {
+  "id": "03",
+  "score": 1.0,
+  "heard": "Hey, what did I ever do to you?",
+  "want": "Hey! What did I ever do to you?"
+ },
+ {
+  "id": "15",
+  "score": 0.85,
+  "heard": "Hello door, why don't you ever talk?",
+  "want": "Hello, door. Why don't you ever talk?"
+ },
+ {
+  "id": "36",
+  "score": 1.0,
+  "heard": "Now, every night at six, your dad comes home singing and the door looks at his face.",
+  "want": "Now, every night at six, your dad comes home singing. And the door looks at his face."
+ },
+ {
+  "id": "37",
+  "score": 1.0,
+  "heard": "That smile is real.",
+  "want": "That smile is real."
+ },
+ {
+  "id": "38",
+  "score": 1.0,
+  "heard": "so everyone in the house is happy.  Well, almost everyone.",
+  "want": "So everyone in the house is happy. Well, almost everyone."
+ },
+ {
+  "id": "39",
+  "score": 1.0,
+  "heard": "not you again.",
+  "want": "Not you again."
+ }
+]

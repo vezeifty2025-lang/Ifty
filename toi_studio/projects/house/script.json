@@ -1,0 +1,317 @@
+{
+ "title": "What If Your HOUSE Told You Your DAD'S SECRET?",
+ "lead": 0.12,
+ "tail": 2.2,
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "What if every single thing in your house could talk?"
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "Most of them just complain. But one of them knows a secret about your dad."
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "It starts on Monday. You hit your alarm clock."
+  },
+  {
+   "id": "03",
+   "who": "CLOCK",
+   "ex": 0.8,
+   "gap": 0.4,
+   "en": "Hey! What did I ever do to you?"
+  },
+  {
+   "id": "04",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.25,
+   "en": "You scream. And then your pillow screams."
+  },
+  {
+   "id": "05",
+   "who": "PILLOW",
+   "ex": 0.7,
+   "gap": 0.45,
+   "en": "You drool on me! Every single night!"
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "So you run to the bathroom. Big mistake."
+  },
+  {
+   "id": "07",
+   "who": "TOILET",
+   "ex": 0.6,
+   "gap": 1.0,
+   "en": "Oh, no. Not you again."
+  },
+  {
+   "id": "08",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "In the kitchen, the fridge knows everything."
+  },
+  {
+   "id": "09",
+   "who": "FRIDGE",
+   "ex": 0.6,
+   "gap": 0.45,
+   "en": "I saw you last night. You ate the whole cake."
+  },
+  {
+   "id": "10",
+   "who": "SOCK",
+   "ex": 0.65,
+   "gap": 0.45,
+   "en": "Has anyone seen my wife? She went into the washing machine."
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.3,
+   "en": "But by Friday, you love it. The sofa gives back all your coins."
+  },
+  {
+   "id": "12",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.2,
+   "en": "And when you steal a cookie, the stairs warn you."
+  },
+  {
+   "id": "13",
+   "who": "STAIRS",
+   "ex": 0.8,
+   "gap": 0.5,
+   "en": "Mom is coming! Mom is coming!"
+  },
+  {
+   "id": "14",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.5,
+   "en": "Only one thing in the house never says a word. The front door."
+  },
+  {
+   "id": "15",
+   "who": "KID",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "Hello, door. Why don't you ever talk?"
+  },
+  {
+   "id": "16",
+   "who": "DOOR",
+   "ex": 0.45,
+   "gap": 0.5,
+   "en": "Because I made a promise. To your dad."
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "Your dad is the funny one. Every night at six, he comes home singing."
+  },
+  {
+   "id": "18",
+   "who": "DOOR",
+   "ex": 0.42,
+   "gap": 0.6,
+   "en": "No. He comes home at five."
+  },
+  {
+   "id": "19",
+   "who": "DOOR",
+   "ex": 0.42,
+   "gap": 0.45,
+   "en": "For one whole hour, he sits outside on the step. Alone."
+  },
+  {
+   "id": "20",
+   "who": "DOOR",
+   "ex": 0.42,
+   "gap": 0.8,
+   "en": "Then he dries his eyes, and he practices his smile on me."
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.4,
+   "en": "The whole house goes quiet. Even the fridge."
+  },
+  {
+   "id": "22",
+   "who": "CASE",
+   "ex": 0.45,
+   "gap": 0.6,
+   "en": "I have been empty for three weeks. He lost his job."
+  },
+  {
+   "id": "23",
+   "who": "SHOES",
+   "ex": 0.5,
+   "gap": 0.55,
+   "en": "We walked to forty offices. They all said no."
+  },
+  {
+   "id": "24",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.4,
+   "en": "So the next day, at five o'clock, you open the door."
+  },
+  {
+   "id": "25",
+   "who": "DAD",
+   "ex": 0.6,
+   "gap": 0.5,
+   "en": "Oh! Hey, buddy! I was just looking at the sky."
+  },
+  {
+   "id": "26",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "He puts on the big smile. And you sit down next to him."
+  },
+  {
+   "id": "27",
+   "who": "KID",
+   "ex": 0.5,
+   "gap": 0.9,
+   "en": "You don't have to smile, Dad. Just come home."
+  },
+  {
+   "id": "28",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.5,
+   "en": "And your dad, who never cries, holds you and cries."
+  },
+  {
+   "id": "29",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "That night he tells Mom everything. She takes his hand."
+  },
+  {
+   "id": "30",
+   "who": "TOOLBOX",
+   "ex": 0.75,
+   "gap": 0.4,
+   "en": "Hey, kid! Down here! Open me!"
+  },
+  {
+   "id": "31",
+   "who": "TOOLBOX",
+   "ex": 0.6,
+   "gap": 0.45,
+   "en": "Your dad fixed every one of us. It made him so happy!"
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.35,
+   "en": "So you open a little repair shop. Dad has the hands. And you have the ears."
+  },
+  {
+   "id": "33",
+   "who": "RADIO",
+   "ex": 0.7,
+   "gap": 0.3,
+   "en": "Ouch! It's my red wire, doctor!"
+  },
+  {
+   "id": "34",
+   "who": "KID",
+   "ex": 0.55,
+   "gap": 0.45,
+   "en": "Dad, try the red wire."
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.4,
+   "en": "It works! And by spring, the line goes all the way down the street."
+  },
+  {
+   "id": "36",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "Now, every night at six, your dad comes home singing. And the door looks at his face."
+  },
+  {
+   "id": "37",
+   "who": "DOOR",
+   "ex": 0.45,
+   "gap": 0.7,
+   "en": "That smile is real."
+  },
+  {
+   "id": "38",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "So everyone in the house is happy. Well, almost everyone."
+  },
+  {
+   "id": "39",
+   "who": "TOILET",
+   "ex": 0.6,
+   "gap": 0,
+   "en": "Not you again."
+  }
+ ],
+ "refs": {
+  "NARR": "v10_1",
+  "KID": "v09_2",
+  "CLOCK": "v09_2",
+  "PILLOW": "v10_4",
+  "TOILET": "v10_5",
+  "FRIDGE": "v10_4",
+  "SOCK": "v10_5",
+  "STAIRS": "v09_2",
+  "DOOR": "v10_5",
+  "CASE": "v10_4",
+  "SHOES": "v09_2",
+  "DAD": "v10_4",
+  "TOOLBOX": "v10_5",
+  "RADIO": "v10_4"
+ },
+ "pitch": {
+  "KID": 1.18,
+  "CLOCK": 1.32,
+  "PILLOW": 1.2,
+  "TOILET": 0.9,
+  "FRIDGE": 0.9,
+  "SOCK": 1.12,
+  "STAIRS": 1.28,
+  "DOOR": 0.87,
+  "CASE": 0.96,
+  "SHOES": 1.06,
+  "TOOLBOX": 1.06,
+  "RADIO": 1.15
+ }
+}
