@@ -1,0 +1,309 @@
+{
+ "title": "What If You STOPPED TIME, But ONE GIRL Kept Moving?",
+ "lead": 0.12,
+ "tail": 2.2,
+ "refs": {
+  "NARR": "v10_5",
+  "KID": "v09_2",
+  "GIRL": "v09_2",
+  "REF": "v10_4",
+  "BAKER": "v10_1",
+  "MAYOR": "v10_4"
+ },
+ "pitch": {
+  "KID": 1.16,
+  "GIRL": 1.32,
+  "REF": 1.06,
+  "BAKER": 0.92,
+  "MAYOR": 0.93
+ },
+ "phrases": [
+  {
+   "id": "00",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "What if you could stop time, with one little click?"
+  },
+  {
+   "id": "01",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "You think you are alone in there. Until you see somebody else, moving."
+  },
+  {
+   "id": "02",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.4,
+   "en": "One day, you find an old watch in the fountain. You press the button."
+  },
+  {
+   "id": "03",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "And everything stops. The birds. The water. The man falling off his bike."
+  },
+  {
+   "id": "04",
+   "who": "KID",
+   "ex": 0.6,
+   "gap": 0.5,
+   "en": "Hello? Anybody?"
+  },
+  {
+   "id": "05",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "Nobody. So, of course, you have some fun."
+  },
+  {
+   "id": "06",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.25,
+   "en": "You score nine goals in one second."
+  },
+  {
+   "id": "07",
+   "who": "REF",
+   "ex": 0.75,
+   "gap": 0.35,
+   "en": "Goal! Goal! Goal! Wait, what?"
+  },
+  {
+   "id": "08",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "You eat the biggest cake in the bakery."
+  },
+  {
+   "id": "09",
+   "who": "BAKER",
+   "ex": 0.7,
+   "gap": 0.35,
+   "en": "Hey! Who ate my cake?"
+  },
+  {
+   "id": "10",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.45,
+   "en": "And on school mornings, you click, and you sleep for ten more hours."
+  },
+  {
+   "id": "11",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.75,
+   "en": "But on Friday, the whole city is frozen. And you hear footsteps."
+  },
+  {
+   "id": "12",
+   "who": "GIRL",
+   "ex": 0.7,
+   "gap": 0.35,
+   "en": "Hey! Watch boy! Catch me!"
+  },
+  {
+   "id": "13",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "A girl is running across the street!"
+  },
+  {
+   "id": "14",
+   "who": "KID",
+   "ex": 0.6,
+   "gap": 0.3,
+   "en": "Who are you? Why aren't you frozen?"
+  },
+  {
+   "id": "15",
+   "who": "GIRL",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "I'm Nora! Race you to the bridge!"
+  },
+  {
+   "id": "16",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.3,
+   "en": "She never answers the question. But she is so much fun."
+  },
+  {
+   "id": "17",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "You jump on the frozen cars. You eat ice cream that never melts."
+  },
+  {
+   "id": "18",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.25,
+   "en": "And she is only angry at one thing."
+  },
+  {
+   "id": "19",
+   "who": "GIRL",
+   "ex": 0.75,
+   "gap": 0.4,
+   "en": "Pigeons! A hundred years of pigeons!"
+  },
+  {
+   "id": "20",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.45,
+   "en": "But every time you start the clock again, she is gone."
+  },
+  {
+   "id": "21",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.7,
+   "en": "So one day, you don't look away. You click. And she turns to stone."
+  },
+  {
+   "id": "22",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "Nora is the statue. The little stone girl in the middle of the square."
+  },
+  {
+   "id": "23",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.5,
+   "en": "You have walked past her your whole life."
+  },
+  {
+   "id": "24",
+   "who": "GIRL",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "I found that watch a hundred years ago. I stopped time too many times."
+  },
+  {
+   "id": "25",
+   "who": "GIRL",
+   "ex": 0.42,
+   "gap": 0.55,
+   "en": "So one day, time stopped me."
+  },
+  {
+   "id": "26",
+   "who": "NARR",
+   "ex": 0.55,
+   "gap": 0.45,
+   "en": "Then she looks at your hand. Two of your fingers are made of stone."
+  },
+  {
+   "id": "27",
+   "who": "GIRL",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "You have to break it. Right now!"
+  },
+  {
+   "id": "28",
+   "who": "KID",
+   "ex": 0.5,
+   "gap": 0.45,
+   "en": "But then you will never move again."
+  },
+  {
+   "id": "29",
+   "who": "GIRL",
+   "ex": 0.42,
+   "gap": 0.5,
+   "en": "I know. But this was the best week in a hundred years."
+  },
+  {
+   "id": "30",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.55,
+   "en": "She climbs back up. She fixes her hair. And she smiles, so she will be a happy statue."
+  },
+  {
+   "id": "31",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.35,
+   "en": "You lift the watch. Your whole arm is turning to stone."
+  },
+  {
+   "id": "32",
+   "who": "NARR",
+   "ex": 0.7,
+   "gap": 0.7,
+   "en": "Smash!"
+  },
+  {
+   "id": "33",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.35,
+   "en": "The birds fly. The water falls. And the man finally falls off his bike."
+  },
+  {
+   "id": "34",
+   "who": "NARR",
+   "ex": 0.42,
+   "gap": 0.6,
+   "en": "But Nora is still stone. Still smiling."
+  },
+  {
+   "id": "35",
+   "who": "NARR",
+   "ex": 0.5,
+   "gap": 0.5,
+   "en": "Then a pigeon lands on her head."
+  },
+  {
+   "id": "36",
+   "who": "GIRL",
+   "ex": 0.8,
+   "gap": 0.4,
+   "en": "Get off my head!"
+  },
+  {
+   "id": "37",
+   "who": "NARR",
+   "ex": 0.6,
+   "gap": 0.35,
+   "en": "The stone cracks! That watch was full of stolen time. And now, she has hers back."
+  },
+  {
+   "id": "38",
+   "who": "MAYOR",
+   "ex": 0.7,
+   "gap": 0.4,
+   "en": "Hey! Who stole my statue?"
+  },
+  {
+   "id": "39",
+   "who": "GIRL",
+   "ex": 0.8,
+   "gap": 0.4,
+   "en": "Pigeon! Run!"
+  },
+  {
+   "id": "40",
+   "who": "NARR",
+   "ex": 0.45,
+   "gap": 0.0,
+   "en": "You never stop time anymore. You two are too busy using it."
+  }
+ ]
+}

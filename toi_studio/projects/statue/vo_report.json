@@ -1,0 +1,68 @@
+[
+ {
+  "id": "30",
+  "score": 1.0,
+  "heard": "She climbs back up, she fixes her hair, and she smiles, so she will be a happy statue.",
+  "want": "She climbs back up. She fixes her hair. And she smiles, so she will be a happy statue."
+ },
+ {
+  "id": "31",
+  "score": 1.0,
+  "heard": "You lift the watch.  Your whole arm is turning to stone.",
+  "want": "You lift the watch. Your whole arm is turning to stone."
+ },
+ {
+  "id": "32",
+  "score": 0.85,
+  "heard": "Smash.",
+  "want": "Smash!"
+ },
+ {
+  "id": "33",
+  "score": 1.0,
+  "heard": "The birds fly, the water falls, and the man finally falls off his bike.",
+  "want": "The birds fly. The water falls. And the man finally falls off his bike."
+ },
+ {
+  "id": "34",
+  "score": 1.0,
+  "heard": "but Nora is still stone, still smiling.",
+  "want": "But Nora is still stone. Still smiling."
+ },
+ {
+  "id": "35",
+  "score": 1.0,
+  "heard": "Then a pigeon lands on her head.",
+  "want": "Then a pigeon lands on her head."
+ },
+ {
+  "id": "36",
+  "score": 0.85,
+  "heard": "Get off my head.",
+  "want": "Get off my head!"
+ },
+ {
+  "id": "37",
+  "score": 1.0,
+  "heard": "The stone cracks.  That watch was full of stolen time.  And now, she has hers back.",
+  "want": "The stone cracks! That watch was full of stolen time. And now, she has hers back."
+ },
+ {
+  "id": "38",
+  "score": 1.0,
+  "heard": "Hey, who stole my statue?",
+  "want": "Hey! Who stole my statue?"
+ },
+ {
+  "id": "39",
+  "score": 1.0,
+  "heard": "Pigeon, run.",
+  "want": "Pigeon! Run!"
+ },
+ {
+  "id": "40",
+  "score": 1.0,
+  "heard": "You never stop time anymore.  You two are too busy using it.",
+  "want": "You never stop time anymore. You two are too busy using it."
+ }
+]
